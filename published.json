@@ -94,5 +94,21 @@
    "instagram",
    "facebook"
   ]
+ },
+ "discogs2026": {
+  "metricool_id": 447879489,
+  "scheduled": "2026-11-30T19:30 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "tags": [
+   "@discogs",
+   "@thewhitestripes",
+   "@ledzeppelin",
+   "@pinkfloyd",
+   "@officialqueenmusic",
+   "@bandcamp"
+  ]
  }
 }

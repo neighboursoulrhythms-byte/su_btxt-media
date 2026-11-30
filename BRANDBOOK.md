@@ -87,3 +87,9 @@ Diego ha aparcado los memes hasta afinarlos. El que más le gustó fue el format
 3. Series fijas sin cara: LA AGENDA (jueves), Lo más caro de Discogs, cartel completo cuando se anuncie un festival.
 4. Retención en reels: gancho en el primer segundo y revisión segundo a segundo, cortando donde caiga el interés.
 5. Noticias de festival: siempre con el cartel completo o con un enlace al programa. Nunca solo el titular.
+
+## Reglas añadidas 30/11 (Diego)
+- Que se entienda a la primera: la fuente o el contexto (p. ej. «Discogs») va en el titular o muy visible en la portada, en todos los posts.
+- Portadas de discos y fotos de artistas: las saca Claude directamente de la página del release/artista en Discogs o de la biografía de Resident Advisor (press kits oficiales). No se pregunta a Diego. Verificar siempre que la imagen corresponde al release/artista exacto.
+- Sin crédito de foto en esos casos ni en las fotos que pasa Diego si él lo indica.
+- Handles: verificarlos en la web oficial o en Wikidata (P2003) antes de etiquetar; si no hay fuente, no se etiqueta.
