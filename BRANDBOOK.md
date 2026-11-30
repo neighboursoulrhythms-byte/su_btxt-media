@@ -93,3 +93,4 @@ Diego ha aparcado los memes hasta afinarlos. El que más le gustó fue el format
 - Portadas de discos y fotos de artistas: las saca Claude directamente de la página del release/artista en Discogs o de la biografía de Resident Advisor (press kits oficiales). No se pregunta a Diego. Verificar siempre que la imagen corresponde al release/artista exacto.
 - Sin crédito de foto en esos casos ni en las fotos que pasa Diego si él lo indica.
 - Handles: verificarlos en la web oficial o en Wikidata (P2003) antes de etiquetar; si no hay fuente, no se etiqueta.
+- VOZ CON ALMA (30/11): nada de fichas informativas. Escribir como alguien que estuvo allí: frases con ritmo, giros de calle, una idea emocional por slide, guiño final. Prohibido: slides de cifras con números gigantes en lima, listas de fechas tipo agenda dentro de un post de noticia, frases tipo "La última: X y Y". El lima solo en 1 palabra del titular. Los datos se meten dentro de frases humanas.
