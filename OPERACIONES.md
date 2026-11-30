@@ -11,9 +11,10 @@
 ## Flujo diario
 1. **07:21 · Culture Radar:** escribe `radar/AAAA-MM-DD.md`.
 2. **07:56 · Rutina de contenido:**
-   - lee `BRANDBOOK.md`, este archivo y el radar del día;
+   - lee `BRANDBOOK.md`, **`VOZ.md` (obligatorio: voz con alma)**, este archivo y el radar del día;
    - propone 2-3 piezas;
-   - pasa cada una por **Creative Sparring** y **Brand Guardian**;
+   - pasa cada una por **Creative Sparring** y **Brand Guardian** (que rechaza todo lo que suene a ficha o a IA según `VOZ.md`);
+   - portadas y fotos de artistas: cógelas de Discogs o RA sin preguntar, verificadas y sin crédito;
    - renderiza con `engine/kit.py` o `engine/v4.py`;
    - enseña a Diego la pieza en imagen y el copy, y espera su OK.
 3. Con el OK, programa en Metricool y lo anota en `published.json`.
