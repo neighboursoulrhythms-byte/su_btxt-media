@@ -47,14 +47,15 @@ Constantes en todas las piezas:
 - **Color:** lima como único acento, en el marcador detrás de 1-3 palabras clave del titular y en el guion bajo. Base negra y blanca.
 - **Tipografía:** titulares en **Bricolage Grotesque 800**, en minúscula normal; textos de interfaz en Inter.
 - **Imagen:** foto o vídeo a sangre, con grano suave. La foto manda.
-- **Look de la casa:** blanco y negro contrastado + titular blanco + marcador lima. Es obligatorio en portadas (T1), en la primera slide de T2 y en todo T4. El color se reserva para las fotos interiores de T2, los memes (T3) y los reels.
-- **Fondo:** negro siempre. No hay fondos crema ni blancos, salvo la franja blanca del meme.
+- **Look de la casa (opción C, 30/11):** portadas T1 y primera slide de T2 en blanco y negro con titular blanco y marcador lima. Es la firma de la casa.
+- **Color:** en las fotos de T4 (radar, sobre fondo negro con caja lima), en el interior de T2, en los memes T3 y en los reels. Así el feed alterna blanco y negro con color y no queda oscuro ni plano.
+- **Fondo:** negro en T4. Blanco solo en la franja del meme.
 
 Plantillas:
 - **T1 Portada:** foto a sangre, titular abajo con marcador lima y etiqueta negra arriba a la derecha (ESPAÑA, DISCO, CLUB…).
 - **T2 Dump:** primera foto con titular corto; el resto, fotos limpias con crédito.
 - **T3 Meme:** formato clásico de meme, con franja blanca arriba, texto negro en minúscula y la foto en color debajo. La marca su_btxt va pequeña, abajo a la derecha. El humor es canalla pero con respeto: sin drogas, sin burlas a personas reales y sin usar fotos de artistas concretos para hacer chiste de ellos.
-- **T4 Radar:** fondo negro, foto en blanco y negro y titular fino numerado («01. …»). Lleva una caja lima con texto negro en mayúsculas, justificado y subrayado, y estrellitas blancas y lima en los márgenes (`engine/v4.py`).
+- **T4 Radar:** fondo negro, foto en color y titular fino numerado («01. …»). Lleva una caja lima con texto negro en mayúsculas, justificado y subrayado, y estrellitas blancas y lima en los márgenes (`engine/v4.py`).
 
 Alternar en el feed: nunca dos posts seguidos con la misma plantilla.
 

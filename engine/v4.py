@@ -8,6 +8,7 @@ W, H = 1080, 1350
 BG = (243, 240, 234)
 INK = (22, 22, 22)
 DARK = True
+MONO = False
 if DARK:
     BG = (12, 12, 12)
     INK = (245, 245, 240)
@@ -29,7 +30,8 @@ def grain(im, amt=5):
 
 def fit(src, size, focus=(0.5, 0.5)):
     from kit import bw
-    return bw(ImageOps.fit(Image.open(src).convert("RGB"), size, Image.LANCZOS, centering=focus))
+    im = ImageOps.fit(Image.open(src).convert("RGB"), size, Image.LANCZOS, centering=focus)
+    return bw(im) if MONO else im
 
 
 def words_wrap(d, text, font, maxw):
