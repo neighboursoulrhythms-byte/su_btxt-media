@@ -73,5 +73,14 @@
  "8": {
   "media_id": "17980700949173897",
   "date": "2026-11-29"
+ },
+ "sonar": {
+  "metricool_id": 447382298,
+  "scheduled": "2026-11-30T13:00 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "note": "programado en Metricool; saltar el recordatorio de las 13:00"
  }
 }
