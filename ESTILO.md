@@ -20,3 +20,10 @@ Parecerse en el tono y el formato, nunca copiar: si cubrimos la misma noticia, o
 
 ## Cadencia
 - 2-3 posts de feed al día (franjas 12:30-14:00 y 19:00-21:00) + stories diarias. LA AGENDA los jueves.
+
+## Formato "radar" (v4, desde 30/11) — motor reels/v4.py
+Para listas y selecciones (agendas, "6 nombres que…", discos, clubs):
+- Titular grande Inter Display regular en MAYÚSCULAS, numerado "01. NOMBRE".
+- Alternar maquetas: A = foto a sangre + franja crema abajo, titular blanco arriba; B = fondo crema, titular negro, foto enmarcada a la izquierda.
+- Caja crema montada sobre la foto con texto en MAYÚSCULAS, justificado y subrayado (2 párrafos cortos).
+- Estrellitas pequeñas en los márgenes, nunca sobre caras. Crédito pequeño abajo-izquierda, su_btxt abajo-derecha.
