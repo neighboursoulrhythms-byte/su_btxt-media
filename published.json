@@ -75,13 +75,8 @@
   "date": "2026-11-29"
  },
  "sonar": {
-  "metricool_id": 447382298,
-  "scheduled": "2026-11-30T13:00 Madrid",
-  "networks": [
-   "instagram",
-   "facebook"
-  ],
-  "note": "programado en Metricool; saltar el recordatorio de las 13:00"
+  "status": "borrado por Diego 30/11 (versión pobre)",
+  "media_id_old": "18121286501090962"
  },
  "primavera": {
   "metricool_id": 447402177,
@@ -91,5 +86,13 @@
    "facebook"
   ],
   "note": "programado en Metricool; saltar el recordatorio del 2/12 13:00"
+ },
+ "sonar_completo": {
+  "metricool_id": 447802391,
+  "scheduled": "2026-11-30T15:15 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ]
  }
 }

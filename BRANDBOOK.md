@@ -77,3 +77,13 @@ Alternar en el feed: nunca dos posts seguidos con la misma plantilla.
 - **Culture Radar** (diario, 07:30): tendencias, memes y conversaciones emergentes → `radar/AAAA-MM-DD.md`.
 - **Brand Guardian:** revisa cada pieza contra este documento antes de proponerla.
 - **Creative Sparring:** cuestiona la primera idea, señala clichés y propone dos ángulos alternativos.
+
+## Memes (en pausa, 30/11)
+Diego ha aparcado los memes hasta afinarlos. El que más le gustó fue el formato de tarjeta blanca tipo post sobre una foto de club a sangre (memes_aparcados/dj_hell_malasana.jpg). No publicar memes sin su OK expreso.
+
+## Controles editoriales extra (30/11, aprobados por Diego)
+1. Razón para seguir: cada pieza responde a «¿por qué seguir a su_btxt y no a RA?», con un ángulo propio, una serie reconocible o un dato que nadie más da.
+2. Ganchos: escribir 8-12 primeras líneas en 4 modos (tensión, persona concreta, bucle abierto, dato contraintuitivo) y elegir la mejor.
+3. Series fijas sin cara: LA AGENDA (jueves), Lo más caro de Discogs, cartel completo cuando se anuncie un festival.
+4. Retención en reels: gancho en el primer segundo y revisión segundo a segundo, cortando donde caiga el interés.
+5. Noticias de festival: siempre con el cartel completo o con un enlace al programa. Nunca solo el titular.
