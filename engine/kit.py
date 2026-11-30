@@ -87,7 +87,9 @@ def lines_of(d, text, f, maxw):
 
 def headline(im, x, y_bottom, text, size, maxw=W - 120, col=WHITE):
     d = ImageDraw.Draw(im); f = F("head", size); lh = int(size * 1.0)
-    ls = lines_of(d, text, f, maxw)
+    ls = []
+    for para in text.split("\n"):
+        ls += lines_of(d, para, f, maxw)
     y = y_bottom - len(ls) * lh
     sp = d.textlength(" ", font=f)
     for line in ls:
@@ -156,4 +158,57 @@ def t3(src, out, post, cred="", focus=(0.5, 0.5), handle="su_btxt"):
     im.paste(p, (0, band))
     if cred:
         dd = ImageDraw.Draw(im); credit(dd, cred, (235, 230, 220))
+    im.save(out, quality=93)
+
+
+# ---------- v5.1: blanco y negro de la casa + meme clásico ----------
+def bw(im, contrast=1.18):
+    from PIL import ImageEnhance
+    g = ImageOps.grayscale(im).convert("RGB")
+    return ImageEnhance.Contrast(g).enhance(contrast)
+
+
+def t1(src, out, title, kicker="", tagtxt="", cred="", focus=(0.5, 0.5), size=96, mono=True):
+    base = fit(src, (W, H), focus)
+    base = bw(base) if mono else warm(base)
+    im = shade(grain(base), bk=0.88)
+    d = ImageDraw.Draw(im); wordmark(d)
+    if tagtxt: tag(d, tagtxt)
+    top = headline(im, 56, H - 120, title, size)
+    if kicker:
+        d.text((58, top - 50), kicker, font=F("ui", 26), fill=(240, 236, 226))
+    credit(d, cred)
+    im.save(out, quality=93)
+
+
+def t2(src, out, label="", cred="", focus=(0.5, 0.5), first=False, title="", mono=None):
+    mono = first if mono is None else mono
+    base = fit(src, (W, H), focus)
+    im = grain(bw(base) if mono else warm(base))
+    if first or cred:
+        im = shade(im, bottom=0.25 if not first else 0.4, bk=0.55 if not first else 0.8)
+    d = ImageDraw.Draw(im); wordmark(d)
+    if label: tag(d, label)
+    if first and title:
+        headline(im, 56, H - 120, title, 84)
+    if cred: credit(d, cred)
+    im.save(out, quality=93)
+
+
+def t3(src, out, post, cred="", focus=(0.5, 0.5)):
+    """meme clásico: franja blanca arriba con el texto, foto debajo, marca pequeña abajo"""
+    im = Image.new("RGB", (W, H), WHITE); d = ImageDraw.Draw(im)
+    f = F("post", 50)
+    ls = []
+    for para in post.split("\n"):
+        ls += [" ".join(w for w, _ in l) for l in lines_of(d, para, f, W - 120)]
+    band = 64 + len(ls) * 64 + 48
+    y = 64
+    for ln in ls:
+        d.text((58, y), ln, font=f, fill=BLACK); y += 64
+    p = grain(warm(fit(src, (W, H - band), focus)), 5)
+    im.paste(p, (0, band))
+    d = ImageDraw.Draw(im)
+    wordmark(d, W - 190, H - 70, WHITE, 32)
+    if cred: d.text((56, H - 62), cred, font=F("uim", 19), fill=(235, 230, 220))
     im.save(out, quality=93)

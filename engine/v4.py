@@ -7,6 +7,12 @@ import numpy as np, random
 W, H = 1080, 1350
 BG = (243, 240, 234)
 INK = (22, 22, 22)
+DARK = True
+if DARK:
+    BG = (12, 12, 12)
+    INK = (245, 245, 240)
+BOX = (212, 255, 58)
+BOXINK = (14, 14, 14)
 ID = "/usr/share/fonts/opentype/inter/"
 
 
@@ -22,7 +28,8 @@ def grain(im, amt=5):
 
 
 def fit(src, size, focus=(0.5, 0.5)):
-    return ImageOps.fit(Image.open(src).convert("RGB"), size, Image.LANCZOS, centering=focus)
+    from kit import bw
+    return bw(ImageOps.fit(Image.open(src).convert("RGB"), size, Image.LANCZOS, centering=focus))
 
 
 def words_wrap(d, text, font, maxw):
@@ -50,7 +57,7 @@ def textbox(im, x, y, w, paras, size=27, pad=22):
     for p in paras:
         blocks.append(words_wrap(d, p.upper(), f, w - 2 * pad))
     hgt = pad * 2 + sum(len(b) for b in blocks) * lh + (len(blocks) - 1) * lh
-    d.rectangle((x, y, x + w, y + hgt), fill=BG)
+    d.rectangle((x, y, x + w, y + hgt), fill=BOX)
     cy = y + pad
     for bi, b in enumerate(blocks):
         for li, ws in enumerate(b):
@@ -59,10 +66,10 @@ def textbox(im, x, y, w, paras, size=27, pad=22):
             gap = d.textlength(" ", font=f) if (last or len(ws) == 1) else (w - 2 * pad - tw) / (len(ws) - 1)
             cx = x + pad
             for t in ws:
-                d.text((cx, cy), t, font=f, fill=INK)
+                d.text((cx, cy), t, font=f, fill=BOXINK)
                 tl = d.textlength(t, font=f)
                 end = cx + tl + (gap if t != ws[-1] else 0)
-                d.line((cx, cy + size + 3, end, cy + size + 3), fill=INK, width=2)
+                d.line((cx, cy + size + 3, end, cy + size + 3), fill=BOXINK, width=2)
                 cx += tl + gap
             cy += lh
         cy += lh
@@ -78,7 +85,7 @@ def star(d, cx, cy, r, col, thin=0.18):
     d.polygon(pts, fill=col)
 
 
-def sparkle(im, seed, n=3, area=None, cols=((255, 255, 255), (240, 170, 190), (250, 215, 90))):
+def sparkle(im, seed, n=3, area=None, cols=((255, 255, 255), (212, 255, 58))):
     rnd = random.Random(seed); d = ImageDraw.Draw(im)
     x0, y0, x1, y1 = area or (40, 160, W - 40, 700)
     for _ in range(n):
@@ -97,7 +104,7 @@ def head(d, x, y, text, size, col, maxw=W - 110):
 
 def mark(d, col):
     from kit import wordmark
-    wordmark(d, W - 175, H - 66, col=(22, 22, 22) if col != (250, 250, 247) else col, size=30)
+    wordmark(d, W - 175, H - 66, col=(245, 245, 240), size=30)
 
 
 def layout_a(src, out, title, paras, credit="", focus=(0.5, 0.5), tsize=96, seed=1, stars=3):
@@ -112,9 +119,9 @@ def layout_a(src, out, title, paras, credit="", focus=(0.5, 0.5), tsize=96, seed
     head(d, 58, 120, title, tsize, (250, 250, 247))
     bw = 560
     hgt = box_h(bw, paras)
-    textbox(im, W - bw - 40, H - 40 - hgt, bw, paras)
+    textbox(im, W - bw - 40, H - 100 - hgt, bw, paras)
     d = ImageDraw.Draw(im)
-    if credit: d.text((40, H - 52), credit, font=F("tiny", 19), fill=(110, 105, 98))
+    if credit: d.text((40, H - 52), credit, font=F("tiny", 19), fill=(160, 160, 155))
     mark(d, INK)
     im.save(out, quality=93)
 
@@ -131,6 +138,6 @@ def layout_b(src, out, title, paras, credit="", focus=(0.5, 0.5), tsize=96, seed
     bw = 470
     textbox(im, W - bw - 40, top + int(ph * 0.22), bw, paras, size=26)
     d = ImageDraw.Draw(im)
-    if credit: d.text((40, H - 52), credit, font=F("tiny", 19), fill=(110, 105, 98))
+    if credit: d.text((40, H - 52), credit, font=F("tiny", 19), fill=(160, 160, 155))
     mark(d, (110, 105, 98))
     im.save(out, quality=93)
