@@ -82,5 +82,14 @@
    "facebook"
   ],
   "note": "programado en Metricool; saltar el recordatorio de las 13:00"
+ },
+ "primavera": {
+  "metricool_id": 447402177,
+  "scheduled": "2026-12-02T13:00 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "note": "programado en Metricool; saltar el recordatorio del 2/12 13:00"
  }
 }
