@@ -236,3 +236,22 @@ def story(src, out, title="", sub="", focus=(0.5, 0.5), sticker="NUEVO POST", cr
         d.text((66, SH - 290), sub, font=F("ui", 34), fill=(240, 236, 226))
     if cred: d.text((66, SH - 210), cred, font=F("uim", 22), fill=(210, 205, 195))
     im.save(out, quality=92)
+
+
+def t3txt(out, post, bg=LIME, small=""):
+    """meme de solo texto (formato 'post de texto' / notas): fondo de color, texto negro grande en minúscula"""
+    im = Image.new("RGB", (W, H), bg); d = ImageDraw.Draw(im)
+    f = F("post", 66)
+    ls = []
+    for para in post.split("\n"):
+        ls += [" ".join(w for w, _ in l) for l in lines_of(d, para, f, W - 150)] + [""]
+    ls = ls[:-1]
+    y = (H - len(ls) * 84) // 2 - 30
+    for ln in ls:
+        d.text((72, y), ln, font=f, fill=BLACK); y += 84
+    wordmark(d, 72, H - 110, BLACK, 36)
+    if bg == LIME:
+        f = F('head', 36); wx = 72 + d.textlength('su', font=f)
+        d.rectangle((wx + 2, H - 110 + 36 * 0.86, wx + 36 * 0.55, H - 110 + 36 * 0.98), fill=BLACK)
+    if small: d.text((W - 72 - d.textlength(small, font=F("uim", 22)), H - 100), small, font=F("uim", 22), fill=(40, 40, 40))
+    im.save(out, quality=93)
