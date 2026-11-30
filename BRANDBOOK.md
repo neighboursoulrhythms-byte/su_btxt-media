@@ -47,8 +47,7 @@ Constantes en todas las piezas:
 - **Color:** lima como único acento, en el marcador detrás de 1-3 palabras clave del titular y en el guion bajo. Base negra y blanca.
 - **Tipografía:** titulares en **Bricolage Grotesque 800**, en minúscula normal; textos de interfaz en Inter.
 - **Imagen:** foto o vídeo a sangre, con grano suave. La foto manda.
-- **Look de la casa (opción C, 30/11):** portadas T1 y primera slide de T2 en blanco y negro con titular blanco y marcador lima. Es la firma de la casa.
-- **Color:** en las fotos de T4 (radar, sobre fondo negro con caja lima), en el interior de T2, en los memes T3 y en los reels. Así el feed alterna blanco y negro con color y no queda oscuro ni plano.
+- **Look de la casa (opción B, elegida por Diego el 30/11):** todo en color. La firma es el wordmark, el marcador lima en el titular y el negro de fondo en el radar.
 - **Fondo:** negro en T4. Blanco solo en la franja del meme.
 
 Plantillas:
@@ -59,9 +58,10 @@ Plantillas:
 
 Alternar en el feed: nunca dos posts seguidos con la misma plantilla.
 
-## 6. Cadencia
+## 6. Cadencia (obligatoria)
 - **Feed:** 2-3 posts al día, en dos franjas: 12:30-14:00 y 19:00-21:00.
-- **Stories:** a diario.
+- **Stories:** 3-4 al día, programadas en Metricool como STORY, con `kit.story()` a 1080×1920: aviso de post nuevo, meme o vídeo, adelanto de LA AGENDA y archivo.
+- **Reels:** mínimo 3 a la semana.
 - **Mezcla semanal orientativa:** 6 noticias, 3 dumps o reels, 3 piezas de conversación o meme, 2 radares (uno es LA AGENDA del jueves) y 1 archivo.
 - **Publicación:** por Metricool, en Instagram y Facebook a la vez.
 

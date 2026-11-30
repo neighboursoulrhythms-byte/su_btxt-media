@@ -168,7 +168,7 @@ def bw(im, contrast=1.18):
     return ImageEnhance.Contrast(g).enhance(contrast)
 
 
-def t1(src, out, title, kicker="", tagtxt="", cred="", focus=(0.5, 0.5), size=96, mono=True):
+def t1(src, out, title, kicker="", tagtxt="", cred="", focus=(0.5, 0.5), size=96, mono=False):
     base = fit(src, (W, H), focus)
     base = bw(base) if mono else warm(base)
     im = shade(grain(base), bk=0.88)
@@ -182,7 +182,7 @@ def t1(src, out, title, kicker="", tagtxt="", cred="", focus=(0.5, 0.5), size=96
 
 
 def t2(src, out, label="", cred="", focus=(0.5, 0.5), first=False, title="", mono=None):
-    mono = first if mono is None else mono
+    mono = False if mono is None else mono
     base = fit(src, (W, H), focus)
     im = grain(bw(base) if mono else warm(base))
     if first or cred:
@@ -212,3 +212,27 @@ def t3(src, out, post, cred="", focus=(0.5, 0.5)):
     wordmark(d, W - 190, H - 70, WHITE, 32)
     if cred: d.text((56, H - 62), cred, font=F("uim", 19), fill=(235, 230, 220))
     im.save(out, quality=93)
+
+
+# ---------- STORIES 1080x1920 ----------
+SW, SH = 1080, 1920
+def story(src, out, title="", sub="", focus=(0.5, 0.5), sticker="NUEVO POST", cred=""):
+    """story vertical: foto a sangre en color, pegatina negra, titular con marcador lima"""
+    base = grain(warm(ImageOps.fit(Image.open(src).convert("RGB"), (SW, SH), Image.LANCZOS, centering=focus)))
+    a = np.asarray(base).astype(np.float32); y = np.linspace(0, 1, SH)[:, None, None]
+    m = np.clip((0.14 - y) / 0.14, 0, 1) * 0.5 + np.clip((y - 0.5) / 0.5, 0, 1) ** 1.4 * 0.85
+    im = Image.fromarray((a * (1 - m)).astype(np.uint8)); d = ImageDraw.Draw(im)
+    wordmark(d, 64, 140, WHITE, 40)
+    if sticker:
+        f = F("ui", 30); tw = d.textlength(sticker, font=f)
+        d.rectangle((64, SH - 760, 64 + tw + 36, SH - 760 + 54), fill=LIME)
+        d.text((82, SH - 760 + 10), sticker, font=f, fill=BLACK)
+    if title:
+        global H
+        H0 = H; H = SH
+        headline(im, 64, SH - 330, title, 92, maxw=SW - 130)
+        H = H0
+    if sub:
+        d.text((66, SH - 290), sub, font=F("ui", 34), fill=(240, 236, 226))
+    if cred: d.text((66, SH - 210), cred, font=F("uim", 22), fill=(210, 205, 195))
+    im.save(out, quality=92)
