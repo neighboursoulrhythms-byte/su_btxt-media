@@ -163,5 +163,22 @@
    "bandcamp",
    "djmagofficial"
   ]
+ },
+ "oxygene_reel": {
+  "key": "oxygene_reel",
+  "metricool_id": 450011772,
+  "uuid": "5025397930436282317",
+  "date": "2026-12-03T18:00:00+01:00",
+  "type": "REEL",
+  "autoPublish": false,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "media": "posts/oxygene/reel3/oxygene_reel_ig.mp4",
+  "tags": [
+   "jeanmicheljarre"
+  ],
+  "audio": "Diego lo añade al publicar (sugerido: Oxygène Part IV)"
  }
 }
