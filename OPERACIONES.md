@@ -28,3 +28,12 @@
 ## Secciones fijas
 - **LA AGENDA su_btxt:** todos los jueves, eventos underground de Madrid y Barcelona, con jazz y soul incluidos. Plantilla T4 radar. Pensada para monetizarse más adelante.
 - **La foto del domingo:** nunca con material de elrow.
+
+## Series y formatos aprobados (2/12)
+- **Discos de la semana** (viernes): Diego a cámara o manos + voz, 3 novedades, tienda distinta cada semana. Sin avatar IA (descartado por Diego el 2/12).
+- **Cumple X años**: aniversario de disco, sello o club con historia y dato propio.
+- **Samples (WhoSampled)**: «De este sample salieron…», «¿Sabías que este sample está en…?», «Los 10 samples más usados». Datos de WhoSampled con fecha de consulta, verificados en Discogs.
+- **Blueprints**: anatomía de sellos, artistas, garitos, ciudades y máquinas (estilo plano técnico).
+- «El árbol» de géneros: descartado por demasiado nicho.
+- Mezcla de formatos: no todo carruseles. Carrusel para lo que se guarda, reel para alcance, imagen única con texto para noticias con buena foto o una cita.
+- Informe de referencia: https://claude.ai/artifact/Q8NpwgFjuVwrUGXQMhoXp5
