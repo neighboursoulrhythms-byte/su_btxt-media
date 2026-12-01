@@ -135,5 +135,17 @@
  "delano": {
   "metricool_id": 449250044,
   "scheduled": "2026-12-01T21:10 Madrid"
+ },
+ "oxygene50": {
+  "metricool_id": 449409081,
+  "scheduled": "2026-12-02T13:00 Madrid"
+ },
+ "story_mondo": {
+  "metricool_id": 449350989,
+  "scheduled": "2026-12-01T18:05 Madrid"
+ },
+ "story_delano": {
+  "metricool_id": 449351027,
+  "scheduled": "2026-12-01T21:15 Madrid"
  }
 }
