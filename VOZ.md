@@ -34,3 +34,15 @@ Diego (30/11): «Muy informativo, pero le falta alma, raza, sangre, swing». La 
 - **Redactor / Rutina diaria:** escribe primero 8-12 aperturas y elige la que tenga más vida. Pasa el texto por la prueba: «¿lo diría un colega en la barra?».
 - **Brand Guardian:** rechaza cualquier pieza que caiga en la lista de prohibidos o que se lea como ficha. Devuélvela con la frase concreta a reescribir.
 - **Creative Sparring:** propone al menos una versión más atrevida del titular y del cierre.
+
+## Claridad y español nativo (1/12)
+- El lector no deduce nada: qué pasa, quién es (contexto), por qué importa, qué cambia para él. Si es una herramienta, primero el problema y luego la solución.
+- Titular y subtítulo con gancho que se entiendan solos. Títulos de slide que digan algo.
+- Orden, cohesión y conectores naturales. Si hace falta, se desarrolla más el texto.
+- Nunca calcar el inglés de la fuente: leer, cerrar la fuente y contarlo como un nativo.
+- Ejemplo: post extensión Bandcamp v2 (posts/bandcamp_ext).
+
+## Somos prescriptores (1/12, para siempre)
+- su_btxt opina y recomienda con criterio propio. Nunca decir ni insinuar que nos basamos en listas o selecciones de otros medios ("leímos las listas", "según X").
+- Las listas ajenas se usan solo como investigación interna, jamás se citan como fuente de nuestra selección.
+- Wording de listas propias: «El top 10 de su_btxt», «Nuestros discos del año».
