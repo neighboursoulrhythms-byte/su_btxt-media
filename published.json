@@ -147,5 +147,21 @@
  "story_delano": {
   "metricool_id": 449351027,
   "scheduled": "2026-12-01T21:15 Madrid"
+ },
+ "bandcamp_ext": {
+  "key": "bandcamp_ext",
+  "metricool_id": 449803938,
+  "uuid": "6821684591753579111",
+  "date": "2026-12-01T21:10:00+01:00",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "media": "posts/bandcamp_ext/v2/s1-s4.jpg",
+  "tags": [
+   "tammo8000",
+   "bandcamp",
+   "djmagofficial"
+  ]
  }
 }
