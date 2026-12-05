@@ -60,3 +60,6 @@ Datos: apuntados en @resident_advisor el 5/12 por la mañana; no son entradas ve
 - RA reventa a precio original: página oficial «Pay face-value, no more» (ra.co/tickets/resale).
 - Nochevieja (fichas de RA leídas a las 10:25): Output NYD 1/1/2027 13:00-21:00 en Bosc Tancat/Diverbosc (Hawtin; Red Axes, Shonky, Ivan Smagghe). East End Dubs extENDed NYE en Esferic (31/12). Loud-Contact NYE+NYD, 24 h en «Andami Secret Vila», ubicación TBA (Onur Özer, Francesco Del Garda). PLAYGIRL NYD 1/1 en Club Magno. Mulero: 1/1, 18:00-06:00, 40 €, agotado, cola de reventa activa, 327 apuntados, «NO PHONES ON OUR DANCEFLOOR». Plus One x Studio76 NYE, TBA (Tolkachev, Svreca). Sigh Club NYE en Cadavra (DMX Krew). Resto de apuntados: radar de esta mañana (RA).
 - Handles (Wikidata P2003, consulta de las 10:26): richiehawtin, redaxesofficial, oscarmulerooficial, resident_advisor. Sin P2003: Hyperdub, Burial, East End Dubs, Onur Özer, DMX Krew, Ivan Smagghe (no se etiquetan).
+
+## Cierre (5/12, 12:31)
+Sin OK de Diego antes de las 12:30: no se programa nada hoy. Las piezas quedan en el repo por si se recuperan otro día (la de Nochevieja y la de reventa siguen vigentes).
