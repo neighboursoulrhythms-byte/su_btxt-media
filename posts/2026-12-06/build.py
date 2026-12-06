@@ -27,8 +27,9 @@ def rekordbox():
            kicker="rekordbox 7.3 · actualización gratuita", tagtxt="CABINA", cred="Vídeo: I AM JOHANNES", size=86, focus=(0.38, 0.5))
     note(o + "/s2.jpg",
          "Preparas las listas en casa, llegas al club, metes el USB y la cabina no las encuentra.",
-         "Le ha pasado a medio gremio. rekordbox guardaba en el USB dos formatos de biblioteca, Device Library y "
-         "OneLibrary, y no siempre iban a la par: lo que tenías en uno podía no estar en el otro.", seed=3)
+         "Le ha pasado a medio gremio. rekordbox guardaba lo que exportabas al USB en dos formatos de biblioteca, "
+         "Device Library y OneLibrary, y cada equipo lee uno de los dos. Así que el mismo USB podía enseñar "
+         "listas distintas según el reproductor.", seed=3)
     c3 = frame("IMG_4005.mp4", 41, TMP + "/r3.jpg")
     v4.layout_a(c3, o + "/s3.jpg", "LA 7.3 LOS\nSINCRONIZA",
                 ["Desde la versión 7.3.0, que es gratis, rekordbox mantiene los dos formatos iguales en el USB.",
@@ -47,14 +48,15 @@ def smagghe():
            kicker="The Sound Society · lunes 7/12 · Village Underground", tagtxt="BARCELONA", cred=ARCH, size=80)
     c2 = frame("84963a6c-bf8fc158-945d-44cd-9d8b-9f0358f9a73b.mp4", 14, TMP + "/m2.jpg")
     v4.layout_b(c2, o + "/s2.jpg", "UN EQUIPO DE\nSONIDO DE\nPOBLENOU",
-                ["The Sound Society es un colectivo de Poblenou que se ha construido su propio equipo de sonido, "
-                 "inspirado en el del Paradise Garage de Nueva York.",
-                 "Mañana lo instala en Village Underground Barcelona: 14.000 vatios, de 23:00 a 6:00."],
+                ["Aniol y Arnau, dos amigos de la universidad, lo construyeron a mano en Poblenou mirando al "
+                 "Paradise Garage de Nueva York, el club de Larry Levan.",
+                 "Sonó por primera vez en noviembre de 2024. Hoy tiene seis vías y más de 14.000 vatios."],
                 credit=ARCH, tsize=74, seed=6)
     note(o + "/s3.jpg",
-         "Ivan Smagghe y Vladimir Ivkovic, juntos toda la noche. Aquí nadie viene a escuchar los temas de siempre.",
-         "Lunes 7/12, de 23:00 a 6:00, en Village Underground Barcelona. Entrada a 18 € en Resident Advisor.\n"
-         "Ve con tapones: el equipo es la otra mitad del cartel.", seed=7)
+         "Smagghe viene de Rough Trade París y de Black Strobe. Ivkovic, del Salon des Amateurs de Düsseldorf. "
+         "Juntos, siete horas sin red.",
+         "Lunes 7/12, de 23:00 a 6:00, en Village Underground Barcelona (L'Hospitalet). 18 € según la ficha de RA, +21.\n"
+         "Aquí se busca calidez, no volumen.", seed=7)
 
 
 def stories():
