@@ -66,3 +66,6 @@ Fuentes: Mixmag España y @resident_advisor. Imágenes de archivo de su_btxt.
 - Mixmag España: Aniol y Arnau, Poblenou, primera vez en noviembre de 2024, seis vías, más de 14.000 vatios; Smagghe (Rough Trade París, Black Strobe), Ivkovic (Salon des Amateurs, Offen Music), «MA» de Smagghe & Cross en Offen (2017). ✔ Añadido como contexto.
 - AlphaTheta (aviso oficial, 3/12): 7.3.0 gratuita, sincroniza OneLibrary y Device Library, CDJ-3000X (OneLibrary) y CDJ-3000 (Device Library). ✔ Slide 2 afinada: cada equipo lee uno de los dos formatos.
 - Handles: Wikidata bloquea el acceso automático; RA no es fuente admitida para handles. Se mantiene solo @resident_advisor.
+
+## Cierre (6/12, 12:31)
+Sin OK de Diego antes de las 12:30: no se programa nada hoy. Las piezas quedan en el repo. La de rekordbox sigue vigente; la de Smagghe caduca mañana y la de AEREA vale hasta el viernes 11.
