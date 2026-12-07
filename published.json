@@ -1,184 +1,193 @@
 {
- "1": {
-  "media_id": "17947055490091708",
-  "date": "2026-11-28"
- },
- "11": {
-  "media_id": "17892305043653131",
-  "date": "2026-11-28"
- },
- "4": {
-  "media_id": "18117901196331348",
-  "date": "2026-11-28"
- },
- "5": {
-  "media_id": "18000302268021000",
-  "date": "2026-11-28"
- },
- "2": {
-  "media_id": "17919487716521077",
-  "date": "2026-11-28"
- },
- "3": {
-  "media_id": "17897062569680808",
-  "date": "2026-11-28"
- },
- "6": {
-  "media_id": "18422428654080841",
-  "date": "2026-11-28"
- },
- "14": {
-  "media_id": "18117928067614899",
-  "date": "2026-11-28",
-  "tags": [
-   "@resident_advisor"
+  "1": {
+    "media_id": "17947055490091708",
+    "date": "2026-11-28"
+  },
+  "11": {
+    "media_id": "17892305043653131",
+    "date": "2026-11-28"
+  },
+  "4": {
+    "media_id": "18117901196331348",
+    "date": "2026-11-28"
+  },
+  "5": {
+    "media_id": "18000302268021000",
+    "date": "2026-11-28"
+  },
+  "2": {
+    "media_id": "17919487716521077",
+    "date": "2026-11-28"
+  },
+  "3": {
+    "media_id": "17897062569680808",
+    "date": "2026-11-28"
+  },
+  "6": {
+    "media_id": "18422428654080841",
+    "date": "2026-11-28"
+  },
+  "14": {
+    "media_id": "18117928067614899",
+    "date": "2026-11-28",
+    "tags": [
+      "@resident_advisor"
+    ]
+  },
+  "10": {
+    "media_id": "18085370042356773",
+    "date": "2026-11-28",
+    "collaborators": [
+      "glastofest"
+    ]
+  },
+  "16": {
+    "media_id": "18186045166435675",
+    "date": "2026-11-28",
+    "collaborators": [
+      "mostrabcn"
+    ],
+    "tags": [
+      "@resident_advisor"
+    ]
+  },
+  "oaks": {
+    "media_id": "17965413267000828",
+    "date": "2026-11-29",
+    "collaborators": [
+      "hectoroaks"
+    ]
+  },
+  "talabot": {
+    "media_id": "18020907371746891",
+    "date": "2026-11-29",
+    "collaborators": [
+      "john_talabot",
+      "ad93rec"
+    ]
+  },
+  "7": {
+    "media_id": "18131029654846280",
+    "date": "2026-11-29"
+  },
+  "8": {
+    "media_id": "17980700949173897",
+    "date": "2026-11-29"
+  },
+  "sonar": {
+    "status": "borrado por Diego 30/11 (versión pobre)",
+    "media_id_old": "18121286501090962"
+  },
+  "primavera": {
+    "metricool_id": 447402177,
+    "scheduled": "2026-12-02T13:00 Madrid",
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "note": "programado en Metricool; saltar el recordatorio del 2/12 13:00"
+  },
+  "sonar_completo": {
+    "metricool_id": 447802391,
+    "scheduled": "2026-11-30T15:15 Madrid",
+    "networks": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  "discogs2026": {
+    "metricool_id": 447879489,
+    "scheduled": "2026-11-30T19:30 Madrid",
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "tags": [
+      "@discogs",
+      "@thewhitestripes",
+      "@ledzeppelin",
+      "@pinkfloyd",
+      "@officialqueenmusic",
+      "@bandcamp"
+    ]
+  },
+  "gruta77": {
+    "metricool_id": 447902306,
+    "scheduled": "2026-11-30T21:30 Madrid",
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "tags": [
+      "@gruta_77",
+      "@mamaladilla",
+      "@elsenorquetemolesta"
+    ]
+  },
+  "ombra": {
+    "metricool_id": 449205708,
+    "scheduled": "2026-12-01T13:00 Madrid"
+  },
+  "mondo_puente": {
+    "metricool_id": 449249975,
+    "scheduled": "2026-12-01T18:00 Madrid"
+  },
+  "delano": {
+    "metricool_id": 449250044,
+    "scheduled": "2026-12-01T21:10 Madrid"
+  },
+  "oxygene50": {
+    "metricool_id": 449409081,
+    "scheduled": "2026-12-02T13:00 Madrid"
+  },
+  "story_mondo": {
+    "metricool_id": 449350989,
+    "scheduled": "2026-12-01T18:05 Madrid"
+  },
+  "story_delano": {
+    "metricool_id": 449351027,
+    "scheduled": "2026-12-01T21:15 Madrid"
+  },
+  "bandcamp_ext": {
+    "key": "bandcamp_ext",
+    "metricool_id": 449975026,
+    "uuid": "6821684591753579111",
+    "date": "2026-12-01T21:10:00+01:00",
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "media": "posts/bandcamp_ext/v2/s1-s4.jpg",
+    "tags": [
+      "tammo8000",
+      "bandcamp",
+      "djmagofficial"
+    ]
+  },
+  "oxygene_reel": {
+    "key": "oxygene_reel",
+    "metricool_id": 450011772,
+    "uuid": "5025397930436282317",
+    "date": "2026-12-03T18:00:00+01:00",
+    "type": "REEL",
+    "autoPublish": false,
+    "networks": [
+      "instagram",
+      "facebook"
+    ],
+    "media": "posts/oxygene/reel3/oxygene_reel_ig.mp4",
+    "tags": [
+      "jeanmicheljarre"
+    ],
+    "audio": "Diego lo añade al publicar (sugerido: Oxygène Part IV)"
+  },
+  "posts": [
+    {
+      "id": 458316236,
+      "slug": "soundsociety",
+      "date": "2026-12-07T20:43",
+      "format": "single",
+      "media": "posts/2026-12-07/soundsociety/v2/s1.jpg"
+    }
   ]
- },
- "10": {
-  "media_id": "18085370042356773",
-  "date": "2026-11-28",
-  "collaborators": [
-   "glastofest"
-  ]
- },
- "16": {
-  "media_id": "18186045166435675",
-  "date": "2026-11-28",
-  "collaborators": [
-   "mostrabcn"
-  ],
-  "tags": [
-   "@resident_advisor"
-  ]
- },
- "oaks": {
-  "media_id": "17965413267000828",
-  "date": "2026-11-29",
-  "collaborators": [
-   "hectoroaks"
-  ]
- },
- "talabot": {
-  "media_id": "18020907371746891",
-  "date": "2026-11-29",
-  "collaborators": [
-   "john_talabot",
-   "ad93rec"
-  ]
- },
- "7": {
-  "media_id": "18131029654846280",
-  "date": "2026-11-29"
- },
- "8": {
-  "media_id": "17980700949173897",
-  "date": "2026-11-29"
- },
- "sonar": {
-  "status": "borrado por Diego 30/11 (versión pobre)",
-  "media_id_old": "18121286501090962"
- },
- "primavera": {
-  "metricool_id": 447402177,
-  "scheduled": "2026-12-02T13:00 Madrid",
-  "networks": [
-   "instagram",
-   "facebook"
-  ],
-  "note": "programado en Metricool; saltar el recordatorio del 2/12 13:00"
- },
- "sonar_completo": {
-  "metricool_id": 447802391,
-  "scheduled": "2026-11-30T15:15 Madrid",
-  "networks": [
-   "instagram",
-   "facebook"
-  ]
- },
- "discogs2026": {
-  "metricool_id": 447879489,
-  "scheduled": "2026-11-30T19:30 Madrid",
-  "networks": [
-   "instagram",
-   "facebook"
-  ],
-  "tags": [
-   "@discogs",
-   "@thewhitestripes",
-   "@ledzeppelin",
-   "@pinkfloyd",
-   "@officialqueenmusic",
-   "@bandcamp"
-  ]
- },
- "gruta77": {
-  "metricool_id": 447902306,
-  "scheduled": "2026-11-30T21:30 Madrid",
-  "networks": [
-   "instagram",
-   "facebook"
-  ],
-  "tags": [
-   "@gruta_77",
-   "@mamaladilla",
-   "@elsenorquetemolesta"
-  ]
- },
- "ombra": {
-  "metricool_id": 449205708,
-  "scheduled": "2026-12-01T13:00 Madrid"
- },
- "mondo_puente": {
-  "metricool_id": 449249975,
-  "scheduled": "2026-12-01T18:00 Madrid"
- },
- "delano": {
-  "metricool_id": 449250044,
-  "scheduled": "2026-12-01T21:10 Madrid"
- },
- "oxygene50": {
-  "metricool_id": 449409081,
-  "scheduled": "2026-12-02T13:00 Madrid"
- },
- "story_mondo": {
-  "metricool_id": 449350989,
-  "scheduled": "2026-12-01T18:05 Madrid"
- },
- "story_delano": {
-  "metricool_id": 449351027,
-  "scheduled": "2026-12-01T21:15 Madrid"
- },
- "bandcamp_ext": {
-  "key": "bandcamp_ext",
-  "metricool_id": 449975026,
-  "uuid": "6821684591753579111",
-  "date": "2026-12-01T21:10:00+01:00",
-  "networks": [
-   "instagram",
-   "facebook"
-  ],
-  "media": "posts/bandcamp_ext/v2/s1-s4.jpg",
-  "tags": [
-   "tammo8000",
-   "bandcamp",
-   "djmagofficial"
-  ]
- },
- "oxygene_reel": {
-  "key": "oxygene_reel",
-  "metricool_id": 450011772,
-  "uuid": "5025397930436282317",
-  "date": "2026-12-03T18:00:00+01:00",
-  "type": "REEL",
-  "autoPublish": false,
-  "networks": [
-   "instagram",
-   "facebook"
-  ],
-  "media": "posts/oxygene/reel3/oxygene_reel_ig.mp4",
-  "tags": [
-   "jeanmicheljarre"
-  ],
-  "audio": "Diego lo añade al publicar (sugerido: Oxygène Part IV)"
- }
 }
