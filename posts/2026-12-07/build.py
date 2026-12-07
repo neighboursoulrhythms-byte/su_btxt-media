@@ -24,7 +24,7 @@ def frame(video, t, out):
 def selected():
     o = OUT + "/selected"; os.makedirs(o, exist_ok=True)
     c = frame(TENT, 8, TMP + "/s0.jpg")
-    kit.t1(c, o + "/s1.jpg", "Selected Records cumple 18 años y lo celebra con 14 horas de *vinilo*",
+    kit.t1(c, o + "/s1.jpg", "Selected Records cumple 18 años y lo celebra con 15 horas de *vinilo*",
            kicker="Sello de Madrid · sábado 12/12 · Lasociaciøn", tagtxt="MADRID", cred=ARCH, size=84, focus=(0.45, 0.6))
     c2 = frame("IMG_3952.mp4", 5, TMP + "/s2.jpg")
     v4.layout_b(c2, o + "/s2.jpg", "AQUÍ SOLO\nSUENAN\nDISCOS",
@@ -50,12 +50,12 @@ def laps():
          "Lo caro de empezar a producir nunca fue el talento. Era la máquina.",
          "LAPS será la primera biblioteca de instrumentos electrónicos de Francia. Abre el 4 de enero de 2027 en "
          "Saint-Denis, a las afueras de París, y la monta el equipo del festival Phonetics. "
-         "La idea es la de una biblioteca de toda la vida: te llevas el equipo prestado y, cuando acabas, lo devuelves.",
+         "La idea es la de una biblioteca de toda la vida: pides el equipo prestado y, cuando acabas, lo devuelves.",
          seed=10)
     c3 = frame("5f0a52df-19b6c6fa-1553-4cb5-9491-817db681aecd.mp4", 20, TMP + "/l3.jpg")
     v4.layout_a(c3, o + "/s3.jpg", "500 M² PARA\nAPRENDER",
-                ["Además del préstamo, habrá talleres de técnica de sonido, estudios, residencias y una sala de conciertos. "
-                 "Y abajo, café audiófilo y tienda de discos.",
+                ["Además del préstamo, habrá talleres de técnica de sonido y producción, estudios de grabación y de radio, residencias y sala de conciertos. "
+                 "Y un café audiófilo con tienda de instrumentos y discos.",
                  "La primera residencia, de audio espacial con Ambrio, arranca a mediados de marzo.",
                  "Fuente: DJ Mag (2/12)."],
                 credit=ARCH, tsize=84, seed=11)
@@ -69,7 +69,7 @@ def stories():
     im = Image.open(o + "/st1_1030.jpg"); d = ImageDraw.Draw(im)
     d.text((66, 1920 - 250), "Nigabba, all night long. Invitación hasta la 1:30.", font=kit.F("ui", 34), fill=(240, 236, 226))
     im.save(o + "/st1_1030.jpg", quality=92)
-    kit.story(TMP + "/s0.jpg", o + "/st2_1305.jpg", title="18 años de Selected, 14 horas de *vinilo*",
+    kit.story(TMP + "/s0.jpg", o + "/st2_1305.jpg", title="18 años de Selected, 15 horas de *vinilo*",
               sub="Post nuevo.", sticker="NUEVO POST", cred="Imagen de archivo", focus=(0.45, 0.6))
     f3 = frame("IMG_4586.mp4", 4, TMP + "/st3.jpg")
     kit.story(f3, o + "/st3_1935.jpg", title="Esta semana, la pista viene con *normas*",

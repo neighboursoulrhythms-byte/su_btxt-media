@@ -77,7 +77,7 @@ def s3(im, d, lt):
 
 def s4(im, d, lt):
     small(d, "MADRID · ESTA NOCHE", 905, col=LIME, size=34)
-    head(im, "Y en El Sol, justo lo contrario: «No DRESSCODE | Respect».", 1330, 88, lt)
+    head(im, "Y en El Sol, justo lo contrario: «No DRESSCODE».", 1330, 88, lt)
     if lt > 0.5: small(d, "Mad Rave, gratis con invitación hasta la 1:30.", 1390, size=36)
 
 
