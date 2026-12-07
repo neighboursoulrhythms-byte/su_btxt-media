@@ -183,11 +183,12 @@
   },
   "posts": [
     {
-      "id": 458316236,
+      "id": 458319180,
       "slug": "soundsociety",
       "date": "2026-12-07T20:43",
       "format": "single",
-      "media": "posts/2026-12-07/soundsociety/v2/s1.jpg"
+      "media": "posts/2026-12-07/soundsociety/v2/s1.jpg",
+      "status": "draft (cancelado, titular en revisión)"
     }
   ]
 }
