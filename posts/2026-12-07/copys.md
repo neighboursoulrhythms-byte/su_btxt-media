@@ -76,3 +76,6 @@ Fuente: @djmagofficial (2/12). Imágenes de archivo de su_btxt.
 - RA 2589853: Mad Rave x Piranha, Sala El Sol, 7/12 23:59-06:00, invitaciones hasta la 1:30. Texto literal: «No DRESSCODE | Respect & Mad Rave». ✔ Corregido: el copy cita la frase completa y el reel se queda en «No DRESSCODE».
 - DJ Mag (2/12): «Visitors will be able to borrow equipment»; 500 m²; 4/1/2027; seis años de desarrollo; talleres de ingeniería de sonido y producción; estudios de grabación y de radio; tienda de instrumentos y vinilo; residencia con Ambrio desde mediados de marzo. ✔ Corregido: «te llevas» → «pides el equipo prestado» (no dice si es para casa).
 - Handles: @laps_library (enlazado por DJ Mag) y @redmoon_techno (enlazado en RA) no cuentan como fuente admitida: sin etiqueta.
+
+## Cierre (7/12, 12:31)
+Sin OK de Diego antes de las 12:30: no se programa nada hoy. Las piezas quedan en el repo, verificadas a las 10:30. Selected Records y LAPS siguen vigentes (el showcase es el sábado 12/12 y LAPS abre el 4/1). El reel de las normas caduca esta noche en su parte de Mad Rave; sin esa escena vale hasta el sábado.
