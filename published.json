@@ -189,6 +189,21 @@
       "format": "single",
       "media": "posts/2026-12-07/soundsociety/v4/s1.jpg",
       "status": "scheduled"
+    },
+    {
+      "id": 459122145,
+      "slug": "aerea",
+      "date": "2026-12-08T13:00",
+      "format": "single",
+      "media": "posts/2026-12-08/aerea/v3/s1.jpg"
+    },
+    {
+      "id": 459122366,
+      "slug": "burial_shy_occult",
+      "date": "2026-12-08T21:00",
+      "format": "reel",
+      "media": "posts/2026-12-08/burial/v2/burial_reel_ig.mp4",
+      "note": "autoPublish false: Diego añade música"
     }
   ]
 }
