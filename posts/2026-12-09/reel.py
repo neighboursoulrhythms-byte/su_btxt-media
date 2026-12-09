@@ -60,36 +60,42 @@ CR_X = "Imagen de archivo de su_btxt"
 
 
 def s1(im, d, lt):
-    small(d, "DETROIT · DEMANDA A UNA IA", 975, col=LIME, size=34)
-    head(im, "Detroit contra la *máquina*", 1400, 120, lt)
-    if lt > 0.5: small(d, "Carl Craig se suma a la demanda contra Suno.", 1460, size=38)
+    small(d, "DETROIT · LA DEMANDA CONTRA SUNO", 905, col=LIME, size=34)
+    head(im, "Escribías «Carl Craig» y una IA te hacía la *canción*", 1400, 100, lt)
+    if lt > 0.5: small(d, "Es lo que denuncia la demanda a la que se acaba de sumar.", 1460, size=36)
 
 
 def s2(im, d, lt):
-    head(im, "Suno es una IA que te hace una canción a partir de una frase escrita.", 1380, 84, lt)
+    small(d, "DETROIT", 975, col=LIME, size=34)
+    head(im, "Él empezó grabando cintas en casa, con una pletina doble.", 1380, 90, lt)
 
 
 def s3(im, d, lt):
-    head(im, "La demanda acusa a Suno de usar nombres, voces e identidades de músicos sin permiso.", 1330, 80, lt)
-    if lt > 0.6: small(d, "Demanda colectiva en un tribunal federal de EE. UU.", 1390, size=34)
-    if lt > 0.6: small(d, "Carl Craig es uno de los 20 demandantes con nombre.", 1436, size=34)
+    head(im, "Una de esas cintas llegó a Derrick May. En 1991 ya tenía sello propio: Planet E.", 1380, 80, lt)
 
 
 def s4(im, d, lt):
-    head(im, "Media vida haciendo techno con máquinas. Con esta, no.", 1380, 96, lt)
+    head(im, "Ahora es uno de los 20 demandantes con nombre contra Suno.", 1330, 88, lt)
+    if lt > 0.6: small(d, "La demanda acusa a Suno de usar nombres, voces e", 1390, size=33)
+    if lt > 0.6: small(d, "identidades de músicos sin permiso. Aún no hay sentencia.", 1434, size=33)
 
 
 def s5(im, d, lt):
+    head(im, "Media vida haciendo techno con máquinas. Con esta, no.", 1380, 98, lt)
+
+
+def s6(im, d, lt):
     small(d, "BARCELONA · SÁBADO 20/2", 905, col=LIME, size=34)
-    head(im, "En diez semanas, Carl Craig toca en la *Monumental* con Mike Banks.", 1380, 96, lt)
+    head(im, "En diez semanas, Carl Craig toca en la *Monumental* con Mike Banks.", 1380, 92, lt)
     if lt > 0.6: small(d, "SOUNDIT abre 2027 con Detroit. Fuente: Resident Advisor (8/12).", 1440, size=30)
 
 
-scene("84963a6c-bf8fc158-945d-44cd-9d8b-9f0358f9a73b.mp4", 18.0, 3.2, s1, CR_X)
-scene("IMG_4008.mp4", 12.0, 3.6, s2, CR_X)
-scene("IMG_4009.mp4", 13.0, 4.4, s3, CR_X)
-scene("54c0b005-ac0ecb37-46e1-4342-b756-4cf992fbd68f.mp4", 12.0, 3.4, s4, CR_X)
-scene("154613d9-bf4f65c0-28e6-494e-ab4b-27d2d953e8db.mp4", 12.0, 3.8, s5, CR_X)
+scene("84963a6c-bf8fc158-945d-44cd-9d8b-9f0358f9a73b.mp4", 18.0, 3.6, s1, CR_X)
+scene("e87969ee-2ec29c00-7c9b-472c-a661-1740f886198c.mp4", 20.0, 2.9, s2, CR_X)
+scene("IMG_4008.mp4", 12.0, 3.4, s3, CR_X)
+scene("IMG_4009.mp4", 13.0, 3.5, s4, CR_X)
+scene("54c0b005-ac0ecb37-46e1-4342-b756-4cf992fbd68f.mp4", 12.0, 2.7, s5, CR_X)
+scene("154613d9-bf4f65c0-28e6-494e-ab4b-27d2d953e8db.mp4", 12.0, 3.6, s6, CR_X)
 
 
 def render(out, stills=None):

@@ -2,42 +2,47 @@
 
 Mezcla: 2 España (Kobosil en IFEMA, antiguo KGB de Gràcia) + 1 internacional con ángulo España (Carl Craig, que toca en Barcelona en febrero). Plantillas: T1 + nota → reel → T4 + nota. Meme: solo como story opcional (memes en pausa desde el 30/11; sale únicamente con OK expreso).
 
-## 13:00 · Kobosil, toda la noche en IFEMA · carrusel 2 (POST) · España
-Archivos: kobosil/s1.jpg, kobosil/s2.jpg
-Etiquetas en imagen: s1 @kobosil y FRONT OF HOUSE solo si se verifican en RA o web oficial a las 10:25 (si no, sin etiqueta)
+## 13:00 · Kobosil, toda la noche en IFEMA · carrusel 4 (POST) · España · ✅ OK de Diego (pide más info)
+Archivos: kobosil/s1.jpg … s4.jpg
+Etiquetas en imagen (s1): @kobosil (Instagram enlazado en su perfil de RA ✔), @soyfffea (pedido por Diego), promotor FRONT OF HOUSE (handle PENDIENTE de verificar en Xceed)
 
-🇪🇸/ Un all night long suele ser cosa de club: un DJ, la luz baja y toda la noche para contar una historia. Kobosil lo va a hacer en un pabellón de IFEMA.
+🇪🇸/ El 44 no es un número cualquiera. Era el código postal de Neukölln, el barrio de Berlín donde nació Max Kobosil en 1991. Hoy es el nombre de su noche propia, y viene a Madrid.
 
-El residente de Berghain trae su formato 44 al Pabellón 7 de IFEMA Madrid la noche del sábado 29 de mayo de 2027. Él solo, de principio a fin. Lo presenta FRONT OF HOUSE y es para mayores de 18.
+44 | Kobosil All Night Long llega al Pabellón 7 de IFEMA la noche del sábado 29 de mayo de 2027. Él solo, de principio a fin, sin teloneros ni b2b. Kobosil pisó Berghain por primera vez con 18 años y acabó siendo residente del club entre 2014 y 2019. Su techno es rápido y no pide permiso.
 
-Faltan más de cinco meses y en Xceed, la ticketera oficial, ya están agotados los tramos de 20, 40 y 50 €. Queda el último, a 60 €.
+44 ya ha pasado por Nueva York, Múnich, Hamburgo, Ciudad de México o Bogotá. Madrid es su estreno aquí y, por ahora, la única fecha en España con este formato.
 
-Ve haciendo piernas.
+Y la gente no ha esperado. En Xceed, la ticketera oficial, ya están agotados los tramos de 20, 40 y 50 €, y se vende el último, a 60 €. Según la organización, solo el primero superó las 6.000 entradas. Es para mayores de 18.
 
-🇬🇧/ Kobosil plays an all night long at IFEMA Madrid (Pavilion 7) on Saturday 29 May 2027. Three ticket tiers already gone.
+Un all night long suele ser cosa de club, con la luz baja y paciencia. Este va a necesitar un pabellón entero. Ve haciendo piernas.
 
-Fuente: Xceed (9/12). Imagen de archivo de su_btxt.
+🇬🇧/ «44» was the old postcode of Neukölln, Kobosil's Berlin neighbourhood. Now it's his own night: all night long, solo, at IFEMA Madrid on 29 May 2027.
+
+@kobosil · [@promotor] · @soyfffea
+Fuentes: Xceed y All Music Spain (8/12). Imágenes de archivo de su_btxt.
 #subtxt #techno #madrid
 
-## 19:30 · Carl Craig contra Suno · REEL 18,4 s (sin audio) · Internacional con ángulo España
+## 19:30 · «Escribías Carl Craig y una IA te hacía la canción» · REEL 19,7 s (sin audio) · Internacional con ángulo España · ✅ OK de Diego (pide más gancho y narrativa)
 Archivo: reel/reel.mp4 (portada: reel/cover.jpg)
-Etiquetas en el reel: @resident_advisor (+ Carl Craig y SOUNDIT si se verifican a las 10:25)
+Etiquetas en el reel: @resident_advisor (+ Carl Craig y SOUNDIT solo si aparece cuenta verificada)
 Tema sugerido (ponerlo a mano con Reemplazar audio): Paperclip People (Carl Craig) – «Throw»
 
-🇪🇸/ Detroit hizo techno con máquinas. Ahora una de sus figuras se planta ante una.
+🇪🇸/ Escribías «Carl Craig» en una caja de texto y una máquina te devolvía una canción. Eso es, según la demanda, lo que hacía Suno con su nombre.
 
-Carl Craig es uno de los 20 demandantes con nombre de la demanda colectiva contra Suno, la IA que genera canciones a partir de un texto. La encabeza el cantautor Jason Isbell, la versión ampliada se presentó el 24 de noviembre en un tribunal federal de Massachusetts y acusa a Suno de explotar los nombres, las voces y la identidad de músicos sin su permiso. Sus representantes se lo han confirmado a Resident Advisor. Por ahora es una acusación, sin sentencia.
+Para entender por qué escuece hay que volver a Detroit. Carl Craig nació allí en 1969 y se enganchó a la electrónica escuchando a Derrick May en la radio. Empezó grabando en casa, con una pletina doble de casete, y una de esas cintas acabó en manos del propio May. En 1991 ya tenía sello, Planet E. Desde entonces ha firmado como Paperclip People, 69 o Innerzone Orchestra, ha llevado el techno de Detroit a Deutsche Grammophon junto a Moritz von Oswald y ha colgado su música en museos. Media vida haciendo que las máquinas suenen a alguien.
 
-Y lo tendremos cerca. El sábado 20 de febrero abre la temporada de SOUNDIT en la Plaza Monumental de Barcelona, en una noche dedicada a Detroit, con Mike Banks a su lado. Comparten cartel Octave One (live), HERMETICA y Klara Missyle.
+Ahora es uno de los 20 demandantes con nombre de la demanda colectiva contra Suno, la IA que fabrica canciones a partir de un texto. La encabeza el cantautor Jason Isbell, y en ella están también David Lowery, Ezra Furman y Phil Elverum. La versión ampliada se presentó el 24 de noviembre en un tribunal federal de Massachusetts y acusa a Suno de explotar los nombres, las voces y la identidad de los músicos sin su consentimiento. Sus representantes se lo han confirmado a Resident Advisor. De momento es una acusación, sin sentencia.
+
+Y lo tendremos cerca. El sábado 20 de febrero, de 15:00 a 22:00, SOUNDIT abre su temporada en la Plaza Monumental de Barcelona con una tarde dedicada a Detroit: Carl Craig y Mike Banks en un directo híbrido, Octave One en vivo, HERMETICA y Klara Missyle. Entradas desde 18 €, según RA.
 
 Hay máquinas que suenan a alguien. Y otras que se quieren quedar con ese alguien.
 
-🇬🇧/ Carl Craig joins the class action against AI music generator Suno. On 20 Feb he opens SOUNDIT's 2027 season at Barcelona's Monumental with Mike Banks.
+🇬🇧/ Carl Craig joins the class action against AI music generator Suno, which allegedly made music using his name as a prompt. On 20 Feb he opens SOUNDIT's season at Barcelona's Monumental with Mike Banks.
 
 Fuente: @resident_advisor (8/12). Imágenes de archivo de su_btxt.
 #subtxt #techno #detroit
 
-## 21:30 · El antiguo KGB de Gràcia, otra vez sin futuro · carrusel 3 (POST) · España
+## 21:30 · El antiguo KGB de Gràcia · ❌ NO aprobado por Diego (9/12): no se programa
 Archivos: kgb/s1.jpg … s3.jpg
 Etiquetas en imagen: ninguna salvo cuentas verificadas a las 10:25
 

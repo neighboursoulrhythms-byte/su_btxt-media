@@ -30,11 +30,26 @@ def kobosil():
            kicker="44 · all night long · sábado 29 de mayo de 2027", tagtxt="MADRID", cred=ARCH, size=88,
            focus=(0.5, 0.55))
     note(o + "/s2.jpg",
+         "44 era el código postal de su barrio.",
+         "Max Kobosil nació en 1991 en Neukölln, Berlín. Entró por primera vez en Berghain con 18 años y acabó "
+         "siendo residente del club entre 2014 y 2019.\n"
+         "En 2021 bautizó su marca con el número 44, el antiguo código postal de Neukölln. Hoy 44 es también su "
+         "noche propia: sin teloneros ni b2b, él solo de principio a fin.", seed=4)
+    c3 = frame("IMG_6732.mp4", 25, TMP + "/k3.jpg")
+    v4.layout_a(c3, o + "/s3.jpg", "DE NEUKÖLLN\nAL PABELLÓN 7",
+                ["44 ya ha pasado por Nueva York, Múnich, Hamburgo, Gante, Róterdam, Ciudad de México, Santiago "
+                 "de Chile, Bogotá y São Paulo.",
+                 "Madrid es su estreno aquí y, por ahora, la única fecha en España de este formato. Será en el "
+                 "Pabellón 7 de IFEMA, la noche del sábado 29 de mayo de 2027."],
+                credit=ARCH, tsize=92, seed=15)
+    note(o + "/s5.jpg",
          "Faltan cinco meses y medio y ya no quedan entradas de 20, 40 ni de 50 euros.",
-         "Kobosil, residente de Berghain, trae su formato 44 al Pabellón 7 de IFEMA Madrid: él solo, de principio "
-         "a fin. Lo presenta FRONT OF HOUSE y es para mayores de 18.\n"
-         "En Xceed, la ticketera oficial, los tres primeros tramos están agotados y se vende el último, a 60 €.\n"
-         "Un all night long suele ser cosa de club, con la luz baja y paciencia. Este va a necesitar un pabellón entero.", seed=4)
+         "En Xceed, la ticketera oficial, los tres primeros tramos están agotados y se vende el último, a 60 €. "
+         "Según la organización, solo el primero superó las 6.000 entradas. Es para mayores de 18 y lo presenta "
+         "FRONT OF HOUSE.\n"
+         "Un all night long suele ser cosa de club, con la luz baja y paciencia. Este va a necesitar un pabellón "
+         "entero.", seed=5)
+    os.replace(o + "/s5.jpg", o + "/s4.jpg")
 
 
 def kgb():
