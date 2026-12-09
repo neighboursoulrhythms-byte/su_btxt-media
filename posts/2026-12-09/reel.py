@@ -60,42 +60,68 @@ CR_X = "Imagen de archivo de su_btxt"
 
 
 def s1(im, d, lt):
-    small(d, "DETROIT · LA DEMANDA CONTRA SUNO", 905, col=LIME, size=34)
+    small(d, "LA DEMANDA CONTRA SUNO", 905, col=LIME, size=34)
     head(im, "Escribías «Carl Craig» y una IA te hacía la *canción*", 1400, 100, lt)
-    if lt > 0.5: small(d, "Es lo que denuncia la demanda a la que se acaba de sumar.", 1460, size=36)
+    if lt > 0.5: small(d, "Eso alega la demanda a la que él se acaba de sumar.", 1460, size=36)
 
 
 def s2(im, d, lt):
-    small(d, "DETROIT", 975, col=LIME, size=34)
-    head(im, "Él empezó grabando cintas en casa, con una pletina doble.", 1380, 90, lt)
+    small(d, "DETROIT · 1969", 975, col=LIME, size=34)
+    head(im, "Antes, un chaval de Detroit que tocaba la guitarra y escuchaba a Derrick May en la radio.", 1380, 78, lt)
 
 
 def s3(im, d, lt):
-    head(im, "Una de esas cintas llegó a Derrick May. En 1991 ya tenía sello propio: Planet E.", 1380, 80, lt)
+    head(im, "Grababa en casa con una pletina doble de casete. Una de esas cintas llegó al propio May.", 1380, 80, lt)
 
 
 def s4(im, d, lt):
-    head(im, "Ahora es uno de los 20 demandantes con nombre contra Suno.", 1330, 88, lt)
-    if lt > 0.6: small(d, "La demanda acusa a Suno de usar nombres, voces e", 1390, size=33)
-    if lt > 0.6: small(d, "identidades de músicos sin permiso. Aún no hay sentencia.", 1434, size=33)
+    small(d, "1991", 975, col=LIME, size=34)
+    head(im, "En 1991 ya tenía su propio sello, Planet E.", 1380, 92, lt)
+    if lt > 0.5: small(d, "Por ahí pasarían Moodymann o Kevin Saunderson.", 1440, size=34)
 
 
 def s5(im, d, lt):
-    head(im, "Media vida haciendo techno con máquinas. Con esta, no.", 1380, 98, lt)
+    head(im, "En Inglaterra pinchaban su «Bug in the Bassbin» a 45 rpm. El drum'n'bass tomó nota.", 1380, 80, lt)
 
 
 def s6(im, d, lt):
+    head(im, "Llevó Detroit a Deutsche Grammophon y a las salas de un museo.", 1380, 90, lt)
+    if lt > 0.5: small(d, "«Recomposed» (2008) y «Party/After-Party» en Dia:Beacon (2020).", 1440, size=30)
+
+
+def s7(im, d, lt):
+    small(d, "SUNO", 975, col=LIME, size=34)
+    head(im, "Suno hace canciones con IA a partir de una frase escrita.", 1380, 92, lt)
+    if lt > 0.5: small(d, "Dice tener más de 100 millones de usuarios.", 1440, size=34)
+
+
+def s8(im, d, lt):
+    small(d, "24 DE NOVIEMBRE", 905, col=LIME, size=34)
+    head(im, "Carl Craig es ya uno de los 20 demandantes con nombre.", 1330, 92, lt)
+    if lt > 0.5: small(d, "No va de copyright. Va de nombre, voz e identidad.", 1390, size=34)
+    if lt > 0.5: small(d, "Suno dice que la demanda no tiene base. No hay sentencia.", 1436, size=30)
+
+
+def s9(im, d, lt):
+    head(im, "Media vida haciendo que las máquinas suenen a alguien. Con esta, no.", 1380, 92, lt)
+
+
+def s10(im, d, lt):
     small(d, "BARCELONA · SÁBADO 20/2", 905, col=LIME, size=34)
     head(im, "En diez semanas, Carl Craig toca en la *Monumental* con Mike Banks.", 1380, 92, lt)
-    if lt > 0.6: small(d, "SOUNDIT abre 2027 con Detroit. Fuente: Resident Advisor (8/12).", 1440, size=30)
+    if lt > 0.6: small(d, "SOUNDIT abre 2027 con Detroit. Fuentes: RA, Hypebot.", 1440, size=30)
 
 
 scene("84963a6c-bf8fc158-945d-44cd-9d8b-9f0358f9a73b.mp4", 18.0, 3.6, s1, CR_X)
-scene("e87969ee-2ec29c00-7c9b-472c-a661-1740f886198c.mp4", 20.0, 2.9, s2, CR_X)
+scene("e87969ee-2ec29c00-7c9b-472c-a661-1740f886198c.mp4", 20.0, 3.6, s2, CR_X)
 scene("IMG_4008.mp4", 12.0, 3.4, s3, CR_X)
-scene("IMG_4009.mp4", 13.0, 3.5, s4, CR_X)
-scene("54c0b005-ac0ecb37-46e1-4342-b756-4cf992fbd68f.mp4", 12.0, 2.7, s5, CR_X)
-scene("154613d9-bf4f65c0-28e6-494e-ab4b-27d2d953e8db.mp4", 12.0, 3.6, s6, CR_X)
+scene("4ccbc5f3-ccdf5887-4e12-45a1-87ce-fd23182b33b4.mp4", 10.0, 2.8, s4, CR_X)
+scene("IMG_1701.mp4", 15.0, 3.4, s5, CR_X)
+scene("37f7cbf9-518ecd77-59c7-4891-8415-53813905a9a9.mp4", 10.0, 3.2, s6, CR_X)
+scene("f1eae73b-55ce05e6-79c9-43e5-baf2-76ed3ba135f8.mp4", 5.0, 2.9, s7, CR_X)
+scene("IMG_4009.mp4", 13.0, 3.8, s8, CR_X)
+scene("54c0b005-ac0ecb37-46e1-4342-b756-4cf992fbd68f.mp4", 12.0, 3.0, s9, CR_X)
+scene("154613d9-bf4f65c0-28e6-494e-ab4b-27d2d953e8db.mp4", 12.0, 3.6, s10, CR_X)
 
 
 def render(out, stills=None):

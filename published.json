@@ -204,6 +204,39 @@
       "format": "reel",
       "media": "posts/2026-12-08/burial/v2/burial_reel_ig.mp4",
       "note": "autoPublish false: Diego añade música"
+    },
+    {
+      "id": "18111654287526255",
+      "slug": "kobosil_44_ifema",
+      "date": "2026-12-09T10:25",
+      "format": "carousel",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "media": "posts/2026-12-09/kobosil/s1-s4.jpg",
+      "tags": [
+        "kobosil",
+        "soyfffea"
+      ],
+      "note": "publicado al momento por petición de Diego; Metricool desconectado; sin Facebook"
+    },
+    {
+      "id": "18111992255308247",
+      "slug": "story_kobosil",
+      "date": "2026-12-09T10:26",
+      "format": "story",
+      "via": "windsor",
+      "media": "posts/2026-12-09/stories/st2_1305.jpg",
+      "tags": [
+        "kobosil"
+      ]
+    },
+    {
+      "slug": "carl_craig_suno_reel",
+      "status": "entregado a Diego para subir a mano con música",
+      "media": "posts/2026-12-09/reel/su_btxt_carl_craig_suno.mp4",
+      "copy": "posts/2026-12-09/reel/copy_carl_craig.txt"
     }
   ]
 }

@@ -22,24 +22,26 @@ Un all night long suele ser cosa de club, con la luz baja y paciencia. Este va a
 Fuentes: Xceed y All Music Spain (8/12). Imágenes de archivo de su_btxt.
 #subtxt #techno #madrid
 
-## 19:30 · «Escribías Carl Craig y una IA te hacía la canción» · REEL 19,7 s (sin audio) · Internacional con ángulo España · ✅ OK de Diego (pide más gancho y narrativa)
-Archivo: reel/reel.mp4 (portada: reel/cover.jpg)
-Etiquetas en el reel: @resident_advisor (+ Carl Craig y SOUNDIT solo si aparece cuenta verificada)
-Tema sugerido (ponerlo a mano con Reemplazar audio): Paperclip People (Carl Craig) – «Throw»
+## Carl Craig · REEL 33,3 s (sin audio) · lo sube Diego con música · ✅ OK (v3: más historia y contexto)
+Archivo: reel/su_btxt_carl_craig_suno.mp4 (portada: reel/cover.jpg)
+Etiquetas en el reel: @resident_advisor (Carl Craig y SOUNDIT sin cuenta verificada: sin etiqueta)
+Tema sugerido: Paperclip People (Carl Craig) – «Throw» (1994)
 
-🇪🇸/ Escribías «Carl Craig» en una caja de texto y una máquina te devolvía una canción. Eso es, según la demanda, lo que hacía Suno con su nombre.
+🇪🇸/ Escribías «Carl Craig» en una caja de texto y una máquina te devolvía una canción. Eso es, según la demanda, lo que permitía Suno con su nombre. Y él ha decidido plantarse.
 
-Para entender por qué escuece hay que volver a Detroit. Carl Craig nació allí en 1969 y se enganchó a la electrónica escuchando a Derrick May en la radio. Empezó grabando en casa, con una pletina doble de casete, y una de esas cintas acabó en manos del propio May. En 1991 ya tenía sello, Planet E. Desde entonces ha firmado como Paperclip People, 69 o Innerzone Orchestra, ha llevado el techno de Detroit a Deutsche Grammophon junto a Moritz von Oswald y ha colgado su música en museos. Media vida haciendo que las máquinas suenen a alguien.
+Para entender por qué escuece hay que volver a Detroit. Carl Craig nació allí en 1969, tocaba la guitarra y le cambió la vida escuchar a Derrick May en la radio. Empezó a grabar en casa con una pletina doble de casete, y una de esas cintas acabó en manos del propio May.
 
-Ahora es uno de los 20 demandantes con nombre de la demanda colectiva contra Suno, la IA que fabrica canciones a partir de un texto. La encabeza el cantautor Jason Isbell, y en ella están también David Lowery, Ezra Furman y Phil Elverum. La versión ampliada se presentó el 24 de noviembre en un tribunal federal de Massachusetts y acusa a Suno de explotar los nombres, las voces y la identidad de los músicos sin su consentimiento. Sus representantes se lo han confirmado a Resident Advisor. De momento es una acusación, sin sentencia.
+En 1991 ya tenía sello, Planet E. Firmó como Paperclip People o Innerzone Orchestra, y en Inglaterra pinchaban su «Bug in the Bassbin» a 45 revoluciones hasta convertirlo en semilla del drum'n'bass. Luego llevó Detroit a Deutsche Grammophon y a un museo, el Dia:Beacon. Media vida enseñando a las máquinas a sonar a alguien.
 
-Y lo tendremos cerca. El sábado 20 de febrero, de 15:00 a 22:00, SOUNDIT abre su temporada en la Plaza Monumental de Barcelona con una tarde dedicada a Detroit: Carl Craig y Mike Banks en un directo híbrido, Octave One en vivo, HERMETICA y Klara Missyle. Entradas desde 18 €, según RA.
+El contexto: Suno hace canciones completas a partir de una frase y dice tener más de 100 millones de usuarios. Las grandes discográficas la demandaron en 2024 por copyright. Esta demanda va de otra cosa, de identidad. La empezó el cantautor Jason Isbell en agosto y el 24 de noviembre se amplió en un tribunal federal de Boston con 16 nombres más, entre ellos The Chicks y el propio Craig. Acusa a Suno de explotar nombres, voces e identidades de músicos sin su consentimiento. Suno dice que no tiene fundamento. No hay sentencia.
+
+Y lo tendremos cerca: el sábado 20 de febrero abre la temporada de SOUNDIT en la Plaza Monumental de Barcelona, una tarde dedicada a Detroit, en directo híbrido con Mike Banks. Con Octave One (live), HERMETICA y Klara Missyle.
 
 Hay máquinas que suenan a alguien. Y otras que se quieren quedar con ese alguien.
 
-🇬🇧/ Carl Craig joins the class action against AI music generator Suno, which allegedly made music using his name as a prompt. On 20 Feb he opens SOUNDIT's season at Barcelona's Monumental with Mike Banks.
+🇬🇧/ Carl Craig joins the class action against Suno over artists' names, voices and identities. On 20 Feb he plays Barcelona's Monumental with Mike Banks.
 
-Fuente: @resident_advisor (8/12). Imágenes de archivo de su_btxt.
+Fuentes: @resident_advisor y Hypebot. Imágenes de archivo de su_btxt.
 #subtxt #techno #detroit
 
 ## 21:30 · El antiguo KGB de Gràcia · ❌ NO aprobado por Diego (9/12): no se programa
