@@ -301,8 +301,15 @@
     },
     {
       "slug": "gta_vi",
-      "status": "programado 21:30 (send_later, Windsor)",
-      "media": "posts/2026-12-12/gta/s1-s4.jpg"
+      "status": "publicado",
+      "media": "posts/2026-12-12/gta/s1-s4.jpg",
+      "id": "18416130604093612",
+      "date": "2026-12-12T21:30",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "tags": []
     },
     {
       "slug": "pacho_bassement",
