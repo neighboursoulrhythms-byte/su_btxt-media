@@ -237,6 +237,54 @@
       "status": "entregado a Diego para subir a mano con música",
       "media": "posts/2026-12-09/reel/su_btxt_carl_craig_suno.mp4",
       "copy": "posts/2026-12-09/reel/copy_carl_craig.txt"
+    },
+    {
+      "id": "18212380411371402",
+      "slug": "barcelona_esta_noche",
+      "date": "2026-12-12T11:33",
+      "format": "carousel",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "media": "posts/2026-12-12/barcelona/s1-s4.jpg",
+      "tags": [
+        "resident_advisor",
+        "future.666",
+        "hitchmusic",
+        "nahoomie"
+      ]
+    },
+    {
+      "id": "18111258965202948",
+      "slug": "domingo_sunday_service_villanos",
+      "date": "2026-12-12T11:34",
+      "format": "carousel",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "media": "posts/2026-12-12/domingo/s1-s3.jpg",
+      "tags": []
+    },
+    {
+      "slug": "basoa_bbk_2027",
+      "status": "programado 17:00 (send_later, Windsor)",
+      "media": "posts/2026-12-12/basoa/s1-s4.jpg"
+    },
+    {
+      "slug": "youtube_ia",
+      "status": "programado 19:30 (send_later, Windsor)",
+      "media": "posts/2026-12-12/ia/s1-s3.jpg"
+    },
+    {
+      "slug": "gta_vi",
+      "status": "programado 21:30 (send_later, Windsor)",
+      "media": "posts/2026-12-12/gta/s1-s4.jpg"
+    },
+    {
+      "slug": "pacho_bassement",
+      "status": "descartado por Diego 12/12"
     }
   ]
 }
