@@ -269,8 +269,21 @@
     },
     {
       "slug": "basoa_bbk_2027",
-      "status": "programado 17:00 (send_later, Windsor)",
-      "media": "posts/2026-12-12/basoa/s1-s4.jpg"
+      "status": "publicado",
+      "media": "posts/2026-12-12/basoa/s1-s4.jpg",
+      "id": "17959537134037180",
+      "date": "2026-12-12T17:00",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "tags": [
+        "bilbaobbklive",
+        "olofdreijer",
+        "hiroko__yamamura",
+        "mikeservito",
+        "nicolaslutz__"
+      ]
     },
     {
       "slug": "youtube_ia",
