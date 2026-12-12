@@ -287,8 +287,17 @@
     },
     {
       "slug": "youtube_ia",
-      "status": "programado 19:30 (send_later, Windsor)",
-      "media": "posts/2026-12-12/ia/s1-s3.jpg"
+      "status": "publicado",
+      "media": "posts/2026-12-12/ia/s1-s3.jpg",
+      "id": "18082906244769377",
+      "date": "2026-12-12T19:30",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "tags": [
+        "resident_advisor"
+      ]
     },
     {
       "slug": "gta_vi",
