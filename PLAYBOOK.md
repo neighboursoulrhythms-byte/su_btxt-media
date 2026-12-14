@@ -18,6 +18,8 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 - Formato 3:4 (1080×1440) para fotos y carruseles nuevos.
 
 ## 3. Copy
+- **El caption no repite las slides (Diego, 15/12).** Lo que está en las imágenes no se vuelve a contar en el texto: el caption aporta otra capa (contexto, quién está detrás, la lectura propia, un dato que no cabe en las slides).
+- Largo: 400-700 caracteres. Lo justo para retener sin cansar; más solo en el Índice si el método lo pide.
 - Primera línea = gancho con palabras que la gente busca (artista, club, ciudad, «techno Madrid»).
 - 400-900 caracteres por defecto. Más largo solo si la historia lo pide.
 - Hashtags: 1-2 específicos + #subtxt (máximo 3; Instagram limita a 5 y los posts con muchos hashtags rinden menos).
