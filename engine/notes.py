@@ -40,10 +40,11 @@ CLOSERS = {
     # título con marca, texto pequeño
     "A": ("Lo que hay debajo del *titular.*", "Música entre líneas.\nSíguenos: @su_btxt"),
     "B": ("Música entre *líneas.*", "La letra pequeña de la música de club.\nSíguenos: @su_btxt"),
+    "D": ("Música entre *líneas.*", "Lo que hay debajo del titular.\nSíguenos: @su_btxt"),
     "C": ("La letra *pequeña* de la música de club.", "Música entre líneas.\nSíguenos: @su_btxt"),
 }
 
 
-def closer(out, option="A", seed=99):
+def closer(out, option="D", seed=99):
     big, small = CLOSERS[option]
-    note(out, big, small, seed=seed, size=92, top=380)
+    note(out, big, small, seed=seed, size=128, top=470)

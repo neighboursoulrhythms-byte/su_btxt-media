@@ -52,7 +52,9 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 
 ## 7b. Marcador lima (Diego, 15/12)
 - Una palabra (o dos seguidas) en lima en el titular de CADA slide con titular: portada, notas y cierre. Nunca más de una marca por slide. Con *palabra.* (el punto dentro del asterisco).
-- Motor: engine/notes.py → notes.note() (nota crema con marca) y notes.closer() (slide final fija).
+- Motor: engine/notes.py → notes.note() (nota crema con marca) y notes.closer() (slide final fija, opción D por defecto).
+- **Slide final fija (Diego, 15/12):** «Música entre **líneas.**» en grande (128 px, «líneas.» en lima) + en pequeño «Lo que hay debajo del titular.» y «Síguenos: @su_btxt». `notes.closer(out)`.
+- **Tamaños (rendimiento en móvil):** titular de portada 60-68 px en kit.t1 (size=64), máximo 3 líneas, solo en el tercio inferior: la foto tiene que verse. Antetítulo 26 px. Titular de nota 70-80 px; texto de nota 36 px. Nada por debajo de 30 px en el texto que se tiene que leer.
 
 ## 8. Índice su_btxt (Diego, 14/12): 1 informe propio a la semana, como LA AGENDA
 - Va los martes a las 19:30. Si no hay datos sólidos, se mueve al miércoles, pero no se salta la semana.

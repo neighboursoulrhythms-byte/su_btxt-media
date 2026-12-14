@@ -62,6 +62,7 @@ Referentes: la crónica y la columna de la prensa musical española (Nando Cruz,
 ## Llamada a seguir (Diego, 14/12)
 - Claim (guiño al nombre y a la bio «Música entre líneas · Lo que hay debajo del titular»): «La letra pequeña de la música de club.» Nunca explicar cómo se lee su_btxt. Nunca «no te pierdas la próxima».
 - Caption: cierre corto antes del inglés, p. ej. «La letra pequeña de la música de club, en @su_btxt.» (variantes: «Lo que hay debajo del titular, en @su_btxt.»).
-- Carruseles: última slide fija (nota crema): título «La letra pequeña de la música de club.» + «Contexto, nombres y lo que no sale en el flyer. Síguenos en @su_btxt.»
+- Carruseles: última slide fija con notes.closer(): «Música entre líneas.» en grande + «Lo que hay debajo del titular.» y «Síguenos: @su_btxt» en pequeño.
+- Cierre del caption: «Lo que hay debajo del titular, en @su_btxt.» (o variante).
 - Precisión: nunca plurales o generalizaciones que la fuente no dice (Leipzig: un club, ost:end, no «clubs»).
 - Reels: rótulo final de 1 s con «Síguenos: @su_btxt».
