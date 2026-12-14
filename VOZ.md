@@ -60,6 +60,8 @@ Referentes: la crónica y la columna de la prensa musical española (Nando Cruz,
 - Nada de anglicismos innecesarios ni de calcos del inglés de la fuente.
 
 ## Llamada a seguir (Diego, 14/12)
-- Caption: antes de la línea en inglés, una frase corta para seguir, variando la fórmula: «Síguenos en @su_btxt para no perderte la próxima», «Si te interesa esto, en @su_btxt hay más cada día», etc.
-- Carruseles: última slide fija «Esto es su_btxt.» + «Lo que pasa en la pista y alrededor, contado con nombres, fechas y opinión. Síguenos para no perderte la próxima.» (nota crema).
+- Claim (guiño al nombre y a la bio «Música entre líneas · Lo que hay debajo del titular»): «La letra pequeña de la música de club.» Nunca explicar cómo se lee su_btxt. Nunca «no te pierdas la próxima».
+- Caption: cierre corto antes del inglés, p. ej. «La letra pequeña de la música de club, en @su_btxt.» (variantes: «Lo que hay debajo del titular, en @su_btxt.»).
+- Carruseles: última slide fija (nota crema): título «La letra pequeña de la música de club.» + «Contexto, nombres y lo que no sale en el flyer. Síguenos en @su_btxt.»
+- Precisión: nunca plurales o generalizaciones que la fuente no dice (Leipzig: un club, ost:end, no «clubs»).
 - Reels: rótulo final de 1 s con «Síguenos: @su_btxt».
