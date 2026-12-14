@@ -58,6 +58,7 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 - Motor: engine/notes.py → notes.note() (nota crema con marca) y notes.closer() (slide final fija, opción D por defecto).
 - **Slide final fija (Diego, 15/12):** «Música entre **líneas.**» en grande (128 px, «líneas.» en lima) + en pequeño «Lo que hay debajo del titular.» y «Síguenos: @su_btxt». `notes.closer(out)`.
 - **Tamaños (rendimiento en móvil):** titular de portada 60-68 px en kit.t1 (size=64), máximo 3 líneas, solo en el tercio inferior: la foto tiene que verse. Antetítulo 26 px. Titular de nota 70-80 px; texto de nota 36 px. Nada por debajo de 30 px en el texto que se tiene que leer.
+- **Criterio, no plantilla (Diego, 15/12):** el titular pequeño en el tercio inferior es para cuando la foto lo merece (nítida, con luz, con algo que contar). Si la foto o el vídeo son flojos (oscuros, borrosos, planos, sin protagonista), primero se busca una imagen mejor (prensa del artista o la sala, portada, flyer, banco libre). Si no la hay, el titular manda: más grande (80-96 px), con más sombra o sobre fondo, y la imagen pasa a textura. Cada pieza se ajusta a como mejor quede, mirando el render antes de publicar.
 
 ## 8. Índice su_btxt (Diego, 14/12): 1 informe propio a la semana, como LA AGENDA
 - Va los martes a las 19:30. Si no hay datos sólidos, se mueve al miércoles, pero no se salta la semana.
