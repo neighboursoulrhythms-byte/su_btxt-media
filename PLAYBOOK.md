@@ -50,8 +50,14 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 - Fuentes válidas: portadas y fotos de prensa de Discogs y RA (sin crédito, regla del 30/11), webs oficiales y presskits (con crédito), Wikimedia Commons, Unsplash y Pexels (con crédito del autor), banco de Diego (sin crédito).
 - Limitación técnica actual: la shell no puede descargar de esas webs. Ver OPERACIONES.md.
 
+## 7b. Marcador lima (Diego, 15/12)
+- Una palabra (o dos seguidas) en lima en el titular de CADA slide con titular: portada, notas y cierre. Nunca más de una marca por slide. Con *palabra.* (el punto dentro del asterisco).
+- Motor: engine/notes.py → notes.note() (nota crema con marca) y notes.closer() (slide final fija).
+
 ## 8. Índice su_btxt (Diego, 14/12): 1 informe propio a la semana, como LA AGENDA
 - Va los martes a las 19:30. Si no hay datos sólidos, se mueve al miércoles, pero no se salta la semana.
-- Datos recogidos por nosotros (RA vía Alexandria ra-co, Discogs, webs de salas y festivales), con fecha de consulta y metodología en una slide final. Numerado: «Índice su_btxt Nº 02», «Nº 03»…
+- **Datos 100 % verificados y reales. No se inventa, no se estima sin decirlo, no se redondea a favor del titular.** Cada cifra sale de un dato recogido y guardado (CSV en posts/AAAA-MM-DD/<slug>/datos/).
+- **Barrido exhaustivo y agresivo**: todas las páginas del listado de RA del periodo (no una muestra), todas las ciudades del estudio, y cruce con la web de la sala o la ticketera cuando haya dudas. Anotar cuántos registros se miraron, cuántos se descartaron y por qué.
+- **Fuentes y método siempre a la vista**: una o dos slides finales con «Cómo lo hemos medido» (fuentes, fechas de consulta, criterio, tamaño de la muestra, límites). Aunque el carrusel llegue a 10 slides. Numerado: «Índice su_btxt Nº 02», «Nº 03»…
 - Formato: carrusel de 5-7 slides con gráfico claro (portada con foto real + cifra o titular con gancho) o reel de datos con el gancho en el fotograma 0. Siempre una lectura propia.
 - Banco de ideas en INDICES.md. Anotar cada uno publicado.
