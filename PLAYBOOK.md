@@ -4,6 +4,7 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 
 ## 1. Que no parezca IA
 - Escribe como una persona que sale: frases concretas, nombres, lugares, fechas, opinión propia. Nada de fórmulas ni plantillas repetidas.
+- Resident Advisor se escribe siempre «RA». No hace falta citarlo (ni en el texto ni en el crédito de foto): basta con que nosotros sepamos la fuente y los datos sean reales.
 - Nunca «vía RA», «según RA», «Fuente: Resident Advisor» ni citas de medios como origen de la noticia. Somos prescriptores: la información la contamos nosotros. Solo se cita el **origen de las fotos** (Discogs, prensa del artista, banco gratuito).
 - Nunca «Imagen(es) de archivo de su_btxt», «no son de X», «no es de esta fiesta». Ni en el copy ni en la imagen.
 - Sin «🇪🇸/» delante del texto. La línea en inglés «🇬🇧/ …» sí, corta.
