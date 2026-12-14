@@ -1,0 +1,15 @@
+# Índice su_btxt · banco de informes propios
+
+Publicado:
+- Nº 01 · ¿Cuánto cuesta un día de festival en 2027? (€/día de abono, mediana 51 €). Reel subtext_indice.
+
+Siguientes (en orden de prioridad; datos de RA salvo que se indique):
+- Nº 02 · Lo que cuesta una noche de club en Madrid y en Barcelona: precio medio y mediano de la entrada más barata a la venta en las fiestas del finde (RA, área Madrid 41 y Barcelona 20). Cuántas son gratis, cuántas pasan de 30 €.
+- Nº 03 · Los DJs que más pinchan en España este mes: artistas que más se repiten en las fiestas de RA de Madrid, Barcelona, Valencia y Bilbao.
+- Nº 04 · A qué hora se cierra: hora de cierre media por ciudad y cuántas fiestas pasan de las 6:00.
+- Nº 05 · Cuántas mujeres y personas no binarias hay en las cabinas del finde (% de line-ups, con metodología clara y sin señalar a nadie).
+- Nº 06 · Lo más caro de Discogs del mes en electrónica española (Discogs, ventas del mes).
+- Nº 07 · El tardeo gana terreno: cuántas fiestas empiezan antes de las 20:00 frente a hace un año (RA, mismo finde del año anterior).
+- Nº 08 · Qué sellos españoles han sacado más vinilo este año (Discogs).
+- Nº 09 · Lo que cuesta un abono de festival por artista del cartel (€ por nombre).
+- Nº 10 · Resumen del año su_btxt: lo más guardado y compartido de la cuenta (Insights).

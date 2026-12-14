@@ -35,7 +35,7 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 | Día | Feed (hora) | Formato |
 |---|---|---|
 | Lun | 19:30 | Reel (lo que dejó el finde / noticia de la semana) |
-| Mar | 19:30 | Carrusel corto o foto única (disco, sello, noticia) |
+| Mar | 19:30 | **ÍNDICE su_btxt** (informe con datos propios, carrusel corto o reel de datos). Obligatorio 1 por semana |
 | Mié | 19:30 | Reel (artista que viene, historia en 20 s) |
 | Jue | 18:30 | LA AGENDA del finde (carrusel corto Madrid + Barcelona) |
 | Vie | 19:30 | Reel (discos de la semana / previa) |
@@ -49,3 +49,9 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 ## 7. Banco de imágenes
 - Fuentes válidas: portadas y fotos de prensa de Discogs y RA (sin crédito, regla del 30/11), webs oficiales y presskits (con crédito), Wikimedia Commons, Unsplash y Pexels (con crédito del autor), banco de Diego (sin crédito).
 - Limitación técnica actual: la shell no puede descargar de esas webs. Ver OPERACIONES.md.
+
+## 8. Índice su_btxt (Diego, 14/12): 1 informe propio a la semana, como LA AGENDA
+- Va los martes a las 19:30. Si no hay datos sólidos, se mueve al miércoles, pero no se salta la semana.
+- Datos recogidos por nosotros (RA vía Alexandria ra-co, Discogs, webs de salas y festivales), con fecha de consulta y metodología en una slide final. Numerado: «Índice su_btxt Nº 02», «Nº 03»…
+- Formato: carrusel de 5-7 slides con gráfico claro (portada con foto real + cifra o titular con gancho) o reel de datos con el gancho en el fotograma 0. Siempre una lectura propia.
+- Banco de ideas en INDICES.md. Anotar cada uno publicado.
