@@ -66,33 +66,40 @@ CR_X = "Imágenes de archivo de su_btxt · no son de Cadavra"
 
 def s1(im, d, lt):
     small(d, "MADRID · JUEVES 17/12", 870, col=LIME, size=34)
-    head(im, "Este jueves, *Detroit* suena en el centro de Madrid", 1420, 104, lt)
+    head(im, "El DJ de *Drexciya* pincha este jueves en Madrid", 1420, 104, lt)
+    if lt > 0.5: small(d, "DJ Stingray 313, en ANFANG (Cadavra)", 1480, size=36)
 
 
 def s2(im, d, lt):
-    head(im, "DJ Stingray 313. Electro rápido, sin un segundo de respiro.", 1330, 90, lt)
-    if lt > 0.5: small(d, "En ANFANG, en Cadavra (Madrid)", 1390, size=36)
+    small(d, "DETROIT · 1987", 975, col=LIME, size=34)
+    head(im, "Sacó sus primeros discos en Detroit en 1987.", 1330, 96, lt)
+    if lt > 0.5: small(d, "Luego, Urban Tribe, en el sello de Carl Craig.", 1390, size=36)
 
 
 def s3(im, d, lt):
-    head(im, "Con él, Dani Surco, Tremūl, ISA y Lukas Klötz.", 1330, 96, lt)
-    if lt > 0.5: small(d, "Recomendado por Resident Advisor esta semana", 1390, size=34)
+    head(im, "Acabó siendo el DJ oficial de gira de Drexciya.", 1330, 96, lt)
+    if lt > 0.5: small(d, "El dúo de electro de James Stinson y Gerald Donald.", 1390, size=34)
 
 
 def s4(im, d, lt):
-    head(im, "Entradas de 11 a 20 €.", 1330, 110, lt)
-    if lt > 0.5: small(d, "Precios de la ficha de RA. Solo mayores de 18.", 1390, size=34)
+    head(im, "Pasamontañas puesto y electro a una velocidad que no perdona.", 1380, 92, lt)
 
 
 def s5(im, d, lt):
+    head(im, "Con él, Dani Surco, Tremūl, ISA y Lukas Klötz.", 1330, 96, lt)
+    if lt > 0.5: small(d, "De 23:59 a 5:30. Desde 12 €. Mayores de 18.", 1390, size=36)
+
+
+def s6(im, d, lt):
     head(im, "Un jueves de los que se cuentan el *viernes.*", 1400, 108, lt)
 
 
-scene(V1, 20.0, 3.2, s1, CR_X)
+scene(V1, 20.0, 3.4, s1, CR_X)
 scene(V2, 40.0, 3.2, s2, CR_X)
-scene(V3, 10.0, 3.0, s3, CR_X)
-scene(V4, 30.0, 3.0, s4, CR_X)
-scene(V5, 15.0, 3.2, s5, CR_X)
+scene(V3, 10.0, 3.2, s3, CR_X)
+scene("IMG_4009.mp4", 13.0, 3.0, s4, CR_X)
+scene(V4, 30.0, 3.2, s5, CR_X)
+scene(V5, 15.0, 3.2, s6, CR_X)
 
 
 def render(out, stills=None):
