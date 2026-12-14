@@ -341,7 +341,15 @@
     },
     {
       "slug": "premio_ruido",
-      "status": "programado 14/12 19:30 (send_later, Windsor)"
+      "status": "publicado",
+      "id": "17962661298260959",
+      "date": "2026-12-14T19:30",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "media": "posts/2026-12-14/ruido/s1-s3.jpg",
+      "tags": []
     },
     {
       "slug": "leipzig_tanklager",
