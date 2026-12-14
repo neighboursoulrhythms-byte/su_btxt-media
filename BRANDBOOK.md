@@ -94,3 +94,10 @@ Diego ha aparcado los memes hasta afinarlos. El que más le gustó fue el format
 - Sin crédito de foto en esos casos ni en las fotos que pasa Diego si él lo indica.
 - Handles: verificarlos en la web oficial o en Wikidata (P2003) antes de etiquetar; si no hay fuente, no se etiqueta.
 - VOZ CON ALMA (30/11): nada de fichas informativas. Escribir como alguien que estuvo allí: frases con ritmo, giros de calle, una idea emocional por slide, guiño final. Prohibido: slides de cifras con números gigantes en lima, listas de fechas tipo agenda dentro de un post de noticia, frases tipo "La última: X y Y". El lima solo en 1 palabra del titular. Los datos se meten dentro de frases humanas.
+
+## Reglas de Diego (14/12)
+- Sin bandera de España en los copys: el texto en español va sin «🇪🇸/». Se mantiene solo la línea en inglés «🇬🇧/ …».
+- Nunca escribir «Imagen(es) de archivo de su_btxt», «no son de X», «no es de esta fiesta» ni nada parecido, ni en el copy ni en la imagen. Esas partes sobran.
+- No repetir el mismo garito en dos posts seguidos o cercanos (p. ej. dos de Cadavra el mismo día).
+- Textos siempre humanizados y desarrollados; etiquetar artistas y clubs con cuentas verificadas.
+- Diego ha pedido publicación automática sin pedir OK (12/12 y 14/12).

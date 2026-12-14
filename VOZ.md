@@ -46,3 +46,6 @@ Diego (30/11): «Muy informativo, pero le falta alma, raza, sangre, swing». La 
 - su_btxt opina y recomienda con criterio propio. Nunca decir ni insinuar que nos basamos en listas o selecciones de otros medios ("leímos las listas", "según X").
 - Las listas ajenas se usan solo como investigación interna, jamás se citan como fuente de nuestra selección.
 - Wording de listas propias: «El top 10 de su_btxt», «Nuestros discos del año».
+
+## 14/12 (Diego)
+- Sin «🇪🇸/» al principio del copy. Sin líneas de «Imagen de archivo…» ni «no son de…», ni en el texto ni en la foto.

@@ -15,7 +15,7 @@ meme_story = b4.meme_story
 OUT = os.path.dirname(os.path.abspath(__file__))
 TMP = "/tmp/claude-0/d1213"; os.makedirs(TMP, exist_ok=True)
 VID = "/home/claude/banco/videos/"
-ARCH = "Imagen de archivo de su_btxt · no es de esta fiesta"
+ARCH = ""
 
 
 def frame(video, t, out):
