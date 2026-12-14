@@ -353,7 +353,7 @@
     },
     {
       "slug": "leipzig_tanklager",
-      "status": "sustituido por leipzig_v2: Diego tiene que borrarlo a mano en la app (Windsor no puede borrar)",
+      "status": "borrado por Diego en la app (15/12)",
       "id": "18115814570091316",
       "date": "2026-12-14T21:30",
       "via": "windsor",
@@ -375,7 +375,7 @@
       ],
       "media": "posts/2026-12-14/leipzig_v2/s1-s3.jpg",
       "tags": [],
-      "status": "sustituido por leipzig_v3: Diego tiene que borrarlo a mano"
+      "status": "borrado por Diego en la app (15/12)"
     },
     {
       "id": "18113970065227776",
