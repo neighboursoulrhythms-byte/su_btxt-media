@@ -10,6 +10,7 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 - Cada pieza tiene algo propio: opinión, dato nuestro (Índice su_btxt), comparación, ranking propio.
 
 ## 2. Formatos (variar, nunca la misma plantilla seguida)
+- **REGLA FIJA (Diego, 14/12): la portada de todo post de feed lleva una FOTO real.** Nunca una portada solo de texto (nota crema o fondo negro). Las notas de texto van como slide 2 o siguientes.
 - **Reels: 3-4 por semana.** El gancho está en el **fotograma 0**: el texto principal ya visible desde el primer frame (sin animación de entrada en la primera escena), 3-6 palabras grandes, en la zona central 3:4. Primer plano de acción (pista, cabina, luz), nunca logo. 15-45 s; hasta 90 s si la historia lo pide.
 - **Foto única**: cuando la imagen se sostiene sola (directo potente, portada de disco, anuncio). Sin plantilla, como mucho una línea de texto.
 - **Carrusel de fotos** (photo dump o portadas en cuadrícula) con crédito de fotos en el caption.
