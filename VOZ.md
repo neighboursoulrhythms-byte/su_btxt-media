@@ -49,3 +49,17 @@ Diego (30/11): «Muy informativo, pero le falta alma, raza, sangre, swing». La 
 
 ## 14/12 (Diego)
 - Sin «🇪🇸/» al principio del copy. Sin líneas de «Imagen de archivo…» ni «no son de…», ni en el texto ni en la foto.
+
+## Prensa musical española como referencia (Diego, 14/12)
+Referentes: la crónica y la columna de la prensa musical española (Nando Cruz, Javier Blánquez, Óscar Broc, Luis Lles, Darío Prieto, Fernando Fuentes y afines). No se imita a nadie: se toma el oficio.
+- Abrir con una frase que plantee una tensión o un dato con chispa, no con el titular de la nota de prensa. Ej.: «En Leipzig van a gastar 733.000 euros de dinero público en limpiar un suelo».
+- Frase corta de remate después de una larga. Ironía seca, nada de exclamaciones.
+- Contexto como lo contaría un periodista: el dato concreto (año, metros, euros, nombre propio) dentro de la frase, nunca en ficha.
+- Un párrafo final de lectura propia: qué significa, qué cambia. Opinión breve y argumentada, sin moralina.
+- Titulares de slide que se entiendan solos y tengan giro («Casi setenta años guardando gasóleo. Ahora quieren que guarde noches»).
+- Nada de anglicismos innecesarios ni de calcos del inglés de la fuente.
+
+## Llamada a seguir (Diego, 14/12)
+- Caption: antes de la línea en inglés, una frase corta para seguir, variando la fórmula: «Síguenos en @su_btxt para no perderte la próxima», «Si te interesa esto, en @su_btxt hay más cada día», etc.
+- Carruseles: última slide fija «Esto es su_btxt.» + «Lo que pasa en la pista y alrededor, contado con nombres, fechas y opinión. Síguenos para no perderte la próxima.» (nota crema).
+- Reels: rótulo final de 1 s con «Síguenos: @su_btxt».
