@@ -374,6 +374,19 @@
         "instagram"
       ],
       "media": "posts/2026-12-14/leipzig_v2/s1-s3.jpg",
+      "tags": [],
+      "status": "sustituido por leipzig_v3: Diego tiene que borrarlo a mano"
+    },
+    {
+      "id": "18113970065227776",
+      "slug": "leipzig_v3",
+      "date": "2026-12-15",
+      "format": "carousel",
+      "via": "windsor",
+      "networks": [
+        "instagram"
+      ],
+      "media": "posts/2026-12-14/leipzig_v3/s1-s3.jpg",
       "tags": []
     }
   ]
