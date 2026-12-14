@@ -1,0 +1,50 @@
+# su_btxt · PLAYBOOK de rendimiento (v1 · 14/12/2026)
+
+Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sobre BRANDBOOK.md cuando choquen. Cualquier rutina lo lee antes de proponer o publicar.
+
+## 1. Que no parezca IA
+- Escribe como una persona que sale: frases concretas, nombres, lugares, fechas, opinión propia. Nada de fórmulas ni plantillas repetidas.
+- Nunca «vía RA», «según RA», «Fuente: Resident Advisor» ni citas de medios como origen de la noticia. Somos prescriptores: la información la contamos nosotros. Solo se cita el **origen de las fotos** (Discogs, prensa del artista, banco gratuito).
+- Nunca «Imagen(es) de archivo de su_btxt», «no son de X», «no es de esta fiesta». Ni en el copy ni en la imagen.
+- Sin «🇪🇸/» delante del texto. La línea en inglés «🇬🇧/ …» sí, corta.
+- Cada pieza tiene algo propio: opinión, dato nuestro (Índice su_btxt), comparación, ranking propio.
+
+## 2. Formatos (variar, nunca la misma plantilla seguida)
+- **Reels: 3-4 por semana.** El gancho está en el **fotograma 0**: el texto principal ya visible desde el primer frame (sin animación de entrada en la primera escena), 3-6 palabras grandes, en la zona central 3:4. Primer plano de acción (pista, cabina, luz), nunca logo. 15-45 s; hasta 90 s si la historia lo pide.
+- **Foto única**: cuando la imagen se sostiene sola (directo potente, portada de disco, anuncio). Sin plantilla, como mucho una línea de texto.
+- **Carrusel de fotos** (photo dump o portadas en cuadrícula) con crédito de fotos en el caption.
+- **Carrusel corto y guardable**: 5-7 slides, una idea por slide, menos de ~25 palabras por slide. Guías del finde, listas, rankings, precios. La portada promete lo que se guarda.
+- Formato 3:4 (1080×1440) para fotos y carruseles nuevos.
+
+## 3. Copy
+- Primera línea = gancho con palabras que la gente busca (artista, club, ciudad, «techno Madrid»).
+- 400-900 caracteres por defecto. Más largo solo si la historia lo pide.
+- Hashtags: 1-2 específicos + #subtxt (máximo 3; Instagram limita a 5 y los posts con muchos hashtags rinden menos).
+- Cierre: remate humano o invitación a guardar/enviar («guárdalo para el finde», «mándaselo a quien…»). Nada de «dale like».
+- Etiquetar siempre artistas, clubs y promotoras con cuenta verificada (en el texto y en la imagen). En cuentas pequeñas, mencionar a otros da más alcance.
+
+## 4. Ritmo (decide la rutina)
+- **1 post de feed al día**, nunca ráfagas de 4-5. Mínimo 6 a la semana.
+- Horas por defecto (Madrid): 19:30 entre semana, 13:00 sábado y domingo; las guías del finde, jueves a las 18:30. Revisar cada 4 semanas con Insights.
+- No repetir el mismo club o promotora en dos posts seguidos o cercanos.
+- Publicación automática (Diego, 12 y 14/12): no se pide OK. Diego recibe aviso de lo publicado.
+- Tener siempre 2 piezas de reserva sin fecha (archivo, listas) para días flojos.
+
+## 5. Semana tipo
+| Día | Feed (hora) | Formato |
+|---|---|---|
+| Lun | 19:30 | Reel (lo que dejó el finde / noticia de la semana) |
+| Mar | 19:30 | Carrusel corto o foto única (disco, sello, noticia) |
+| Mié | 19:30 | Reel (artista que viene, historia en 20 s) |
+| Jue | 18:30 | LA AGENDA del finde (carrusel corto Madrid + Barcelona) |
+| Vie | 19:30 | Reel (discos de la semana / previa) |
+| Sáb | 13:00 | Foto única o carrusel de fotos |
+| Dom | 13:00 | Reel o lista guardable |
+
+## 6. Reels y música
+- La API no permite audio con licencia. Mientras Metricool esté desconectado, el reel sale con un beat original de su_btxt.
+- Con Metricool reconectado: reels en modo «notificación» (autoPublish false). A Diego le llega un aviso al móvil, abre Instagram con el vídeo y el copy listos, elige música y publica. Un minuto.
+
+## 7. Banco de imágenes
+- Fuentes válidas: portadas y fotos de prensa de Discogs y RA (sin crédito, regla del 30/11), webs oficiales y presskits (con crédito), Wikimedia Commons, Unsplash y Pexels (con crédito del autor), banco de Diego (sin crédito).
+- Limitación técnica actual: la shell no puede descargar de esas webs. Ver OPERACIONES.md.

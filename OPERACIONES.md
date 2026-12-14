@@ -37,3 +37,9 @@
 - «El árbol» de géneros: descartado por demasiado nicho.
 - Mezcla de formatos: no todo carruseles. Carrusel para lo que se guarda, reel para alcance, imagen única con texto para noticias con buena foto o una cita.
 - Informe de referencia: https://claude.ai/artifact/Q8NpwgFjuVwrUGXQMhoXp5
+
+## 14/12 · Cambios de Diego
+- Leer PLAYBOOK.md (reglas de rendimiento y estilo) antes de proponer o publicar.
+- Publicación automática, sin pedir OK. 1 post de feed al día, 3-4 reels a la semana.
+- Metricool desconectado desde el 9/12: se publica con Windsor (solo Instagram). Windsor publica al momento (no programa): usar recordatorios programados a la hora de cada post.
+- Banco de imágenes: la shell no llega a i.discogs.com, images.ra.co, upload.wikimedia.org, images.unsplash.com ni images.pexels.com. Si el administrador añade esos dominios al acceso de red de Claude, se construye el banco en su_btxt-banco/prensa/.
