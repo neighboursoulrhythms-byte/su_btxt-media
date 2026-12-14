@@ -388,6 +388,13 @@
       ],
       "media": "posts/2026-12-14/leipzig_v3/s1-s3.jpg",
       "tags": []
+    },
+    {
+      "slug": "indice02_precio_noche",
+      "status": "programado 15/12 19:30 (send_later, Windsor)",
+      "media": "posts/2026-12-15/indice02/s1-s6.jpg",
+      "caption": "posts/2026-12-15/indice02/caption.txt",
+      "datos": "posts/2026-12-15/indice02/datos/fiestas_finde_18-20dic.csv"
     }
   ]
 }
