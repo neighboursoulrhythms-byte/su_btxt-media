@@ -42,4 +42,4 @@
 - Leer PLAYBOOK.md (reglas de rendimiento y estilo) antes de proponer o publicar.
 - Publicación automática, sin pedir OK. 1 post de feed al día, 3-4 reels a la semana.
 - Metricool desconectado desde el 9/12: se publica con Windsor (solo Instagram). Windsor publica al momento (no programa): usar recordatorios programados a la hora de cada post.
-- Banco de imágenes: la shell no llega a i.discogs.com, images.ra.co, upload.wikimedia.org, images.unsplash.com ni images.pexels.com. Si el administrador añade esos dominios al acceso de red de Claude, se construye el banco en su_btxt-banco/prensa/.
+- Banco de imágenes (14/12, 23:30): Diego activó «Cualquier sitio web» en claude.ai → Ajustes → Capacidades → Sitios web permitidos. La shell ya descarga fotos de prensa (probado: images.ra.co y static.ra.co dan JPEG reales; discogs, wikimedia y mixmag responden). Usar User-Agent de navegador; Wikimedia pide un User-Agent propio con contacto. Guardar las fotos de prensa en su_btxt-banco/prensa/ o en la carpeta del post, con su crédito en un .txt al lado.
