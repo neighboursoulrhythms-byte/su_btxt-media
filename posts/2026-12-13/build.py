@@ -73,7 +73,7 @@ def cartel(out):
             d.ellipse((58 + wa + 16, y + 18, 58 + wa + 30, y + 32), fill=LIME)
         d.text((60, y + 48), "«" + t + "»", font=fb, fill=(200, 196, 186))
         y += 85
-    d.text((58, H - 98), "Por orden alfabético. Gala: 10 de febrero de 2027, Madrid. Fuente: PAM vía Que.es, 11/12.",
+    d.text((58, H - 98), "Por orden alfabético. Gala: 10 de febrero de 2027, Madrid. Lo vota la asociación PAM.",
            font=F("uim", 21), fill=(160, 156, 146))
     im.save(out, quality=93)
 

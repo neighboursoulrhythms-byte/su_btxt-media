@@ -28,8 +28,7 @@ def leipzig():
          "En Leipzig van a gastar 733.000 € de dinero público en limpiar un suelo. Para que se pueda bailar encima.",
          "Tanklager West fue un depósito de combustible de 1923 a 1990. Hoy ya tiene un club dentro, ost:end, "
          "y quiere ser un espacio de 10.000 m² para clubs, arte y empresas creativas.\n"
-         "La Unión Europea y el estado de Sajonia pagan el 77 % de lo que cuesta sanear la tierra.\n"
-         "Fuente: Resident Advisor (10/12).", seed=41)
+         "La Unión Europea y el estado de Sajonia pagan el 77 % de lo que cuesta sanear la tierra.", seed=41)
 
 
 def ruido():
