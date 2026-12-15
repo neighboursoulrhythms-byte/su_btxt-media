@@ -4,7 +4,7 @@ Publicado:
 - Nº 01 · ¿Cuánto cuesta un día de festival en 2027? (€/día de abono, mediana 51 €). Reel subtext_indice.
 
 Siguientes (en orden de prioridad; datos de RA salvo que se indique):
-- [REHACIENDO con todo 2026 · 19:30 si está listo, si no miércoles 16/12] Nº 02 · Lo que cuesta una noche de club en Madrid y en Barcelona: precio medio y mediano de la entrada más barata a la venta en las fiestas del finde (RA, área Madrid 41 y Barcelona 20). Cuántas son gratis, cuántas pasan de 30 €.
+- [REHACIENDO con todo 2026 · pasa al MIÉRCOLES 16/12 19:30 (15/12: Firecrawl sin créditos, barrido sin hacer; ver datos/anual/PLAN.md). Si el barrido anual no cabe en los créditos, plan B: mismo método por meses con muestra completa de diciembre y declararlo en «Cómo lo hemos medido»] Nº 02 · Lo que cuesta una noche de club en Madrid y en Barcelona: precio medio y mediano de la entrada más barata a la venta en las fiestas del finde (RA, área Madrid 41 y Barcelona 20). Cuántas son gratis, cuántas pasan de 30 €.
 - Nº 03 · Los DJs que más pinchan en España este mes: artistas que más se repiten en las fiestas de RA de Madrid, Barcelona, Valencia y Bilbao.
 - Nº 04 · A qué hora se cierra: hora de cierre media por ciudad y cuántas fiestas pasan de las 6:00.
 - Nº 05 · Cuántas mujeres y personas no binarias hay en las cabinas del finde (% de line-ups, con metodología clara y sin señalar a nadie).
