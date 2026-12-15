@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, "/home/claude/media/engine")
 import kit, notes
-kit.W, kit.H = 1080, 1440; notes.W, notes.H = 1080, 1440
+kit.W, kit.H = 1080, 1350; notes.W, notes.H = 1080, 1350  # la API de Instagram no acepta 3:4 (mín. 4:5)
 from PIL import ImageDraw
 CR = "Foto: Fernando Beat / PAM"
 

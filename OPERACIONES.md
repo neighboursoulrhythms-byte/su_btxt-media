@@ -43,3 +43,6 @@
 - Publicación automática, sin pedir OK. 1 post de feed al día, 3-4 reels a la semana.
 - Metricool desconectado desde el 9/12: se publica con Windsor (solo Instagram). Windsor publica al momento (no programa): usar recordatorios programados a la hora de cada post.
 - Banco de imágenes (14/12, 23:30): Diego activó «Cualquier sitio web» en claude.ai → Ajustes → Capacidades → Sitios web permitidos. La shell ya descarga fotos de prensa (probado: images.ra.co y static.ra.co dan JPEG reales; discogs, wikimedia y mixmag responden). Usar User-Agent de navegador; Wikimedia pide un User-Agent propio con contacto. Guardar las fotos de prensa en su_btxt-banco/prensa/ o en la carpeta del post, con su crédito en un .txt al lado.
+
+## 15/12 · Formato que acepta la API
+- Windsor/Instagram solo acepta imágenes entre 4:5 y 1.91:1. El 3:4 (1080×1440) del PLAYBOOK se rechaza: renderizar fotos y carruseles a 1080×1350 (4:5), que es lo más vertical que admite.
