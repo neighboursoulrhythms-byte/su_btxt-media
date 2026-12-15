@@ -16,3 +16,14 @@ Al final comprobar: filas por ciudad vs total_results; si faltan >2 %, repasar p
 Limpieza (igual que el Nº 02 de finde): excluir sin precio, festivales (is_festival), cancelados, no-fiestas, duplicados.
 Métrica: mediana del precio de partida (primer número de cost_display; "0"/"Free"/"Gratis" = 0).
 Extras con narrativa fin de año: mes a mes, Nochevieja/Año Nuevo 2026 (1/1) vs Nochevieja 2026 (31/12, ya a la venta), top caras.
+
+## 15/12 10:35 · estado
+- Reintento con Firecrawl: HTTP 402 otra vez («out of credits»). Los créditos diarios vuelven el 16/12 hacia las 10:20 (Madrid) y ni siquiera llegaron para un lote de 20 páginas (100 créditos reservados): el barrido anual (244 páginas, ~1.220 créditos) no cabe en el cupo diario.
+- La consulta directa a RA desde la shell la bloqueó auto mode (15/12 08:00).
+- Páginas hechas: solo Madrid p2. Faltan Madrid p1 y p3-87 y Barcelona p1-157.
+
+## Plan B para el miércoles 16/12 (necesita decisión de Diego)
+1. Diego recarga créditos de Firecrawl (o amplía el plan) → barrido completo el miércoles por la mañana, Índice a las 19:30.
+2. Diego permite la consulta directa a RA desde la shell → mismo barrido sin Firecrawl.
+3. Si no hay nada de lo anterior: Índice de la semana con un periodo que quepa en los créditos del día (p. ej. diciembre completo en Madrid y Barcelona, ~10-12 páginas por ciudad), declarado en «Cómo lo hemos medido». Nunca presentarlo como «todo 2026».
+- No se publica la versión del finde 18-20/12 (Diego, 15/12 00:20).
