@@ -398,7 +398,7 @@
   },
   {
    "slug": "periodismo_musical_pam",
-   "status": "programado 15/12 19:30 (send_later, Windsor)",
+   "status": "publicado",
    "date": "2026-12-15T19:30",
    "format": "carousel",
    "via": "windsor",
@@ -410,7 +410,8 @@
    "tags": [
     "pam_periodistas"
    ],
-   "note": "Martes: Índice Nº 02 anual pasa al miércoles 16/12 (Firecrawl sin créditos 15/12 por la mañana; el barrido anual no se pudo hacer)"
+   "note": "Martes: Índice Nº 02 anual pasa al miércoles 16/12 (Firecrawl sin créditos 15/12 por la mañana; el barrido anual no se pudo hacer)",
+   "id": "18406835296164670"
   }
  ]
 }
