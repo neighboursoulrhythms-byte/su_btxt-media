@@ -27,3 +27,8 @@ Extras con narrativa fin de año: mes a mes, Nochevieja/Año Nuevo 2026 (1/1) vs
 2. Diego permite la consulta directa a RA desde la shell → mismo barrido sin Firecrawl.
 3. Si no hay nada de lo anterior: Índice de la semana con un periodo que quepa en los créditos del día (p. ej. diciembre completo en Madrid y Barcelona, ~10-12 páginas por ciudad), declarado en «Cómo lo hemos medido». Nunca presentarlo como «todo 2026».
 - No se publica la versión del finde 18-20/12 (Diego, 15/12 00:20).
+
+## 15/12 10:40 UTC · avance (sesión en vivo)
+- Hechas Madrid p1–p6 (300 de 4.325). raw/mad_b1.tsv (TSV: city,page,id,date,start,cost,attending,venue,festival,status,title) + ra_2026.tsv (p2).
+- Créditos agotados otra vez tras 25 créditos: la cuota diaria no da para 245 páginas (~1.220 créditos). Recarga ~09:20 UTC.
+- Extraer: la respuesta grande queda en workspace -> firecrawl bash con jq -r ... @tsv; si la salida es grande se guarda en tool-results; si es pequeña, grab.py la saca del transcript.
