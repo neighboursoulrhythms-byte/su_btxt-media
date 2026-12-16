@@ -1,0 +1,106 @@
+{
+ "nye26_Madrid": {
+  "listed": 36,
+  "excl": {
+   "sin precio en RA": 14
+  },
+  "n": 22,
+  "med": 20.0,
+  "mean": 27.1,
+  "free": 1,
+  "le10": 1,
+  "gt30": 7,
+  "ge30": 9,
+  "ge40": 5,
+  "ge50": 2,
+  "max": 50.0,
+  "q1": 20.0,
+  "q3": 37.0
+ },
+ "nye26_Barcelona": {
+  "listed": 47,
+  "excl": {
+   "sin precio en RA": 14,
+   "duplicado": 2
+  },
+  "n": 31,
+  "med": 20.0,
+  "mean": 26.0,
+  "free": 2,
+  "le10": 5,
+  "gt30": 9,
+  "ge30": 14,
+  "ge40": 8,
+  "ge50": 4,
+  "max": 55.0,
+  "q1": 15.0,
+  "q3": 40.0
+ },
+ "nye25_Madrid": {
+  "listed": 31,
+  "excl": {
+   "sin precio en RA": 12
+  },
+  "n": 19,
+  "med": 25.0,
+  "mean": 28.9,
+  "free": 1,
+  "le10": 1,
+  "gt30": 7,
+  "ge30": 9,
+  "ge40": 3,
+  "ge50": 2,
+  "max": 55.0,
+  "q1": 20.0,
+  "q3": 35.0
+ },
+ "nye25_Barcelona": {
+  "listed": 73,
+  "excl": {
+   "sin precio en RA": 22,
+   "duplicado": 1
+  },
+  "n": 50,
+  "med": 20.0,
+  "mean": 23.4,
+  "free": 10,
+  "le10": 14,
+  "gt30": 11,
+  "ge30": 14,
+  "ge40": 10,
+  "ge50": 7,
+  "max": 110.0,
+  "q1": 10.0,
+  "q3": 30.0
+ },
+ "finde_Madrid": {
+  "listed": 78,
+  "n": 50,
+  "med": 15.0,
+  "mean": 12.8,
+  "free": 12,
+  "le10": 14,
+  "gt30": 1,
+  "ge30": 1,
+  "ge40": 0,
+  "ge50": 0,
+  "max": 35.0,
+  "q1": 3.75,
+  "q3": 18.0
+ },
+ "finde_Barcelona": {
+  "listed": 80,
+  "n": 51,
+  "med": 12.0,
+  "mean": 11.4,
+  "free": 10,
+  "le10": 23,
+  "gt30": 0,
+  "ge30": 0,
+  "ge40": 0,
+  "ge50": 0,
+  "max": 25.0,
+  "q1": 6.0,
+  "q3": 18.0
+ }
+}
