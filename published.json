@@ -415,7 +415,7 @@
   },
   {
    "slug": "indice02_nochevieja",
-   "status": "programado 16/12 19:30 (send_later, Windsor)",
+   "status": "publicado",
    "date": "2026-12-16T19:30",
    "format": "carousel",
    "via": "windsor",
@@ -426,7 +426,8 @@
    "caption": "posts/2026-12-16/captions/indice02_nochevieja.txt",
    "tags": [],
    "datos": "posts/2026-12-16/indice02_nochevieja/datos/nochevieja_ra.csv",
-   "note": "Índice Nº 02 (semana 14-20/12). Versión anual 2026 aparcada: los créditos diarios de Firecrawl no dan para el barrido (ver posts/2026-12-15/indice02/datos/anual/PLAN.md). Moog Club como portada, sin etiqueta (handle no verificado)."
+   "note": "Índice Nº 02 (semana 14-20/12). Versión anual 2026 aparcada: los créditos diarios de Firecrawl no dan para el barrido (ver posts/2026-12-15/indice02/datos/anual/PLAN.md). Moog Club como portada, sin etiqueta (handle no verificado).",
+   "id": "18229757734347035"
   }
  ]
 }
