@@ -428,6 +428,28 @@
    "datos": "posts/2026-12-16/indice02_nochevieja/datos/nochevieja_ra.csv",
    "note": "Índice Nº 02 (semana 14-20/12). Versión anual 2026 aparcada: los créditos diarios de Firecrawl no dan para el barrido (ver posts/2026-12-15/indice02/datos/anual/PLAN.md). Moog Club como portada, sin etiqueta (handle no verificado).",
    "id": "18229757734347035"
+  },
+  {
+   "slug": "la_agenda_17dic",
+   "status": "programado 18:30 (recordatorio en sesión, Windsor)",
+   "date": "2026-12-17T18:30",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-17/agenda/s1-s7.jpg",
+   "caption": "posts/2026-12-17/captions/agenda.txt",
+   "tags": [
+    "mykkiblanco",
+    "paramidaaa",
+    "roman_fluegel",
+    "marinaherlop",
+    "mindagainst",
+    "boysnoize",
+    "dennisferrerofficial"
+   ],
+   "note": "LA AGENDA 17-20/12: 14 fechas Madrid + 14 Barcelona (RA, listados del 17/12 y datos del 15/12). Portada Horse Meat Disco (Commons, CC BY-SA 4.0). Verificación de los eventos solo del 15/12 a las 10:30."
   }
  ]
 }
