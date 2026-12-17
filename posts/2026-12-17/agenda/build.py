@@ -44,13 +44,13 @@ mad1 = ["Jue 17 · Skin Club · La Casita con Mykki Blanco, SPICY LAB y Ezekiel"
         "Vie 18 · Sala Villanos · Horse Meat Disco, Sama Yax y Onelia",
         "Vie 18 · Cadavra · bloom con Bambi, zizi K, Gala, Daldomi y Blue Terrain",
         "Vie 18 · LFO · La Unity Vol. 2 con Emi Koto, Groovemami, Luska y Elena Megi",
-        "Vie 18 · Goya Social Club · Baila Ritmo con Tom Nolan y Diego Terán. Gratis"]
+        "Vie 18 · Goya Social Club · Baila Ritmo con Tom Nolan y Diego Terán. Gratis hasta la 1:30"]
 mad2 = ["Vie 18 · Lugar por anunciar · ÉNFASIS con Anika Kunst, Angela Grief, Dzeko b2b Baldman, KATIA, Marcos F y Xorpel",
         "Sáb 19 · Specka · Halley Club con Roman Flügel y David Ponziano. Entradas solo en puerta",
         "Sáb 19 · Mondo · Pablo Bozzi, Gerardo Niva y Yesca",
-        "Sáb 19 · Lasociaciøn · Barro Showcase, especial 20 años de Nöle",
+        "Sáb 19 · Lasociaciøn · Barro Showcase, especial 20 años de Nöle, con Nöle, Ricardo Morales y Amperia",
         "Sáb 19 · High Club Room · Tortilla con Depaart, desde las 18:30",
-        "Dom 20 · Nubel · Sunday Service, desde las 17:00. Gratis"]
+        "Dom 20 · Nubel · Sunday Service con Jay Luna y Hugo Carter, desde las 17:00. Gratis"]
 bcn1 = ["Jue 17 · Bridge 48 · Rituals con Rabent, Tetric, MENTA y Nandes",
         "Jue 17 · Macarena Club · Funk D'Void & Friends",
         "Jue 17 · El Pumarejo · Marina Herlop",
@@ -61,10 +61,10 @@ bcn1 = ["Jue 17 · Bridge 48 · Rituals con Rabent, Tetric, MENTA y Nandes",
 bcn2 = ["Vie 18 · 303 Audiophile Bar · El Bassline con Silat Beksi, PiNG y John Karam",
         "Vie 18 · Les Enfants Brillants · Arapu, toda la noche",
         "Sáb 19 · Plaza Monumental · Cierre de SOUNDIT con Boys Noize, Safety Trance y Sofy Suars b2b Tiyumii, desde las 16:00",
-        "Sáb 19 · Seaseaclub · Fiesta de Navidad con Ana Alves, Alex Pott y más, desde las 17:00. Entradas gratis",
-        "Sáb 19 · Razzmatazz · BMT / Human con Efdemin",
-        "Sáb 19 · Nitsa · Hotties / Zilzal con DjRUM",
-        "Dom 20 · Luz de Gas · Dennis Ferrer, desde las 19:00. 10 €"]
+        "Sáb 19 · Seaseaclub · Fiesta de Navidad con Ana Alves, Alex Pott y más, desde las 17:00. Gratis si entras antes de las 19:00",
+        "Sáb 19 · Razzmatazz · BMT / Human con Efdemin, Psyk y Anika Kunst b2b Tasha",
+        "Sáb 19 · Nitsa · Zilzal con DjRUM, 00970 & Dakn y TNTC b2b Opoku, en la sala Astin",
+        "Dom 20 · Luz de Gas · Dennis Ferrer, desde las 19:00. Desde 13 € antes de las 21:00"]
 
 agenda_slide(FR + "/m1.jpg", "s2.jpg", "MADRID", "JUEVES Y VIERNES", mad1, seed=5)
 agenda_slide(FR + "/m2.jpg", "s3.jpg", "MADRID", "VIERNES, SÁBADO Y DOMINGO", mad2, seed=6)
@@ -74,7 +74,7 @@ agenda_slide(FR + "/b2.jpg", "s5.jpg", "BARCELONA", "VIERNES, SÁBADO Y DOMINGO"
 notes.note("s6.jpg", "Si solo sales una noche, que sea una de *estas.*",
            "En Barcelona, Suso Saiz el viernes en Casa Montjuïc. A las 20:30, que es hora de concierto y no de club, y así llegas a cenar.\n"
            "En Madrid, Roman Flügel el sábado en Specka. No hay venta anticipada: las entradas, solo en puerta.\n"
-           "Y el domingo, Dennis Ferrer en Luz de Gas por 10 €. House de Nueva York para despedir el finde.",
+           "Y el domingo, Dennis Ferrer en Luz de Gas a las siete de la tarde, por 13 € si entras antes de las nueve. House de Nueva York para despedir el finde.",
            seed=9, size=70)
 notes.closer("s7.jpg")
 
