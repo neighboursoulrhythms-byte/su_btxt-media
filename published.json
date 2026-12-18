@@ -469,7 +469,7 @@
   },
   {
    "slug": "mulero_berghain",
-   "status": "programado (send_later trig_013utEdABWm9Et7ZiqpwzJXZ)",
+   "status": "publicado",
    "date": "2026-12-18T19:30",
    "format": "reel",
    "via": "windsor",
@@ -483,7 +483,8 @@
     "oscarmulerooficial"
    ],
    "datos": "posts/2026-12-18/mulero_berghain/datos/espanoles.csv",
-   "note": "Viernes reel. Datos propios sobre Klubnacht ID (consulta 18/12, JSON del 17/12): Mulero 18 apariciones en 17 noches, el español que más sale."
+   "note": "Viernes reel. Datos propios sobre Klubnacht ID (consulta 18/12, JSON del 17/12): Mulero 18 apariciones en 17 noches, el español que más sale.",
+   "id": "18105542153550585"
   }
  ]
 }
