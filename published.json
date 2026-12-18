@@ -466,6 +466,24 @@
    ],
    "note": "LA AGENDA 17-20/12: 14 fechas Madrid + 14 Barcelona (RA, listados del 17/12 y datos del 15/12). Portada Horse Meat Disco (Commons, CC BY-SA 4.0). Verificación de los eventos solo del 15/12 a las 10:30.",
    "id": "18081880445775271"
+  },
+  {
+   "slug": "mulero_berghain",
+   "status": "programado (send_later trig_013utEdABWm9Et7ZiqpwzJXZ)",
+   "date": "2026-12-18T19:30",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-18/mulero_berghain/su_btxt_mulero_berghain_audio.mp4",
+   "caption": "posts/2026-12-18/captions/mulero_berghain.txt",
+   "audio": "beat original sintetizado por su_btxt",
+   "tags": [
+    "oscarmulerooficial"
+   ],
+   "datos": "posts/2026-12-18/mulero_berghain/datos/espanoles.csv",
+   "note": "Viernes reel. Datos propios sobre Klubnacht ID (consulta 18/12, JSON del 17/12): Mulero 18 apariciones en 17 noches, el español que más sale."
   }
  ]
 }
