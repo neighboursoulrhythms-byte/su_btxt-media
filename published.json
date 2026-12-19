@@ -485,6 +485,25 @@
    "datos": "posts/2026-12-18/mulero_berghain/datos/espanoles.csv",
    "note": "Viernes reel. Datos propios sobre Klubnacht ID (consulta 18/12, JSON del 17/12): Mulero 18 apariciones en 17 noches, el español que más sale.",
    "id": "18105542153550585"
+  },
+  {
+   "slug": "classic_malagueta",
+   "status": "programado (recordatorio send_later 13:00, publica con Windsor)",
+   "date": "2026-12-19T13:00",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-19/classic_malagueta/s1-s6.jpg",
+   "caption": "posts/2026-12-19/captions/classic_malagueta.txt",
+   "tags": [
+    "classicmalagueta",
+    "feeltheagata",
+    "judithnaess"
+   ],
+   "trigger": "trig_01V32YUSm5WTaHKAFbQwn1Lt",
+   "note": "Sábado: carrusel de fotos. Nuevo club en Málaga (España). Datos de la presentación del club recogida por HIGHXTAR 18/12; fotos @judithnaess con crédito. Ojo: agregadores (taquilla/hoymalaga) listan conciertos como «Sala Marte» en C. San Nicolás 2; relación no aclarada, no se afirma nada de eso."
   }
  ]
 }
