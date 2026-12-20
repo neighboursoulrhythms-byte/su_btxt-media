@@ -46,7 +46,8 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 | Dom | 13:00 | Reel o lista guardable |
 
 ## 6. Reels y música
-- La API no permite audio con licencia. Mientras Metricool esté desconectado, el reel sale con un beat original de su_btxt.
+- La API no permite audio con licencia ni elegir canciones de la biblioteca de Instagram. Mientras Metricool esté desconectado, el reel sale con una base original de su_btxt.
+- **Música distinta en cada reel (Diego, 20/12: «no pongas siempre esa música, es horrible; algo más techno»).** Prohibido el beat único de `reels2.make_audio`. Usar `engine/techno.py` → `make_track(wav, duración)`: techno de verdad (dub, rumble, acid o perc), con estilo, tempo, tonalidad y patrones nuevos cada vez, nunca el mismo estilo dos reels seguidos; queda apuntado en `reels/musica_usada.json`. Anotar estilo y semilla en published.json («audio»). Mandar siempre el .mp4 a Diego por si quiere ponerle una canción de la app con «Reemplazar audio».
 - Con Metricool reconectado: reels en modo «notificación» (autoPublish false). A Diego le llega un aviso al móvil, abre Instagram con el vídeo y el copy listos, elige música y publica. Un minuto.
 
 ## 7. Banco de imágenes
