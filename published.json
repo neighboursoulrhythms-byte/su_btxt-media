@@ -505,6 +505,27 @@
    "trigger": "trig_01V32YUSm5WTaHKAFbQwn1Lt",
    "note": "Sábado: carrusel de fotos. Nuevo club en Málaga (España). Datos de la presentación del club recogida por HIGHXTAR 18/12; fotos @judithnaess con crédito. Ojo: agregadores (taquilla/hoymalaga) listan conciertos como «Sala Marte» en C. San Nicolás 2; relación no aclarada, no se afirma nada de eso.",
    "id": "18668053984018215"
+  },
+  {
+   "slug": "bunkers_despedida",
+   "status": "programado",
+   "date": "2026-12-20T13:00",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-20/bunkers/su_btxt_bunkers_audio.mp4",
+   "cover": "posts/2026-12-20/bunkers/cover.jpg",
+   "caption": "posts/2026-12-20/captions/bunkers.txt",
+   "audio": "beat original sintetizado por su_btxt",
+   "tags": [
+    "bunkers.collective",
+    "skyra4yt",
+    "mar.iona"
+   ],
+   "datos": "posts/2026-12-20/bunkers/datos/bunkers_ra_noches.csv",
+   "note": "Domingo reel (3.º de la semana). Bunkers Collective, 5 años y última noche 26/12 en Lasociaciøn. Datos propios de la API pública de RA (20/12): 25 fichas desde 02/12/2021, 12 en Lasociaciøn, 5 en Siroco, apuntados 41 -> 309. Handles: bunkers.collective (enlace del promotor en la ficha), skyra4yt y mar.iona (perfiles de artista en RA). Lasociaciøn sin handle verificado. Soundhall en Lasociaciøn (24/12) va solo como línea en LA AGENDA."
   }
  ]
 }
