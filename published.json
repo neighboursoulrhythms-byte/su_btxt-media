@@ -528,6 +528,26 @@
    "note": "Domingo reel (3.º de la semana). Bunkers Collective, 5 años y última noche 26/12 en Lasociaciøn. Datos propios de la API pública de RA (20/12): 25 fichas desde 02/12/2021, 12 en Lasociaciøn, 5 en Siroco, apuntados 41 -> 309. Handles: bunkers.collective (enlace del promotor en la ficha), skyra4yt y mar.iona (perfiles de artista en RA). Lasociaciøn sin handle verificado. Soundhall en Lasociaciøn (24/12) va solo como línea en LA AGENDA.",
    "trigger": "trig_012dpjWrLS6nnqsGVXYjSFXJ",
    "id": "18049528865826576"
+  },
+  {
+   "slug": "deskomunal_ultimo_concierto",
+   "status": "programado",
+   "date": "2026-12-21T17:30",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-21/deskomunal/su_btxt_deskomunal_audio.mp4",
+   "cover": "posts/2026-12-21/deskomunal/cover.jpg",
+   "caption": "posts/2026-12-21/captions/deskomunal.txt",
+   "audio": "base original su_btxt (engine/techno.py, dub, semilla 173890, 122,3 bpm)",
+   "tags": [
+    "deskomunalcoop",
+    "anna.andreu_"
+   ],
+   "datos": "posts/2026-12-21/deskomunal/datos/FUENTES.md",
+   "note": "Lunes reel. Adelantado a las 17:30 porque el concierto es a las 20:00. No decir que la sala desaparece: se va el equipo y buscan relevo. Metricool sigue desconectado (hay que reconectarlo)."
   }
  ]
 }
