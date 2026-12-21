@@ -55,6 +55,7 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
   - **Encaje con el post:** techno (Mulero, Berghain, clubs de techno), house, electro/acid, disco, funk, soul o jazz según de qué hable la pieza. `musica.elegir("techno")` ya evita repetir tema o artista reciente; `musica.mezclar(video, pista, salida)`.
   - **Sin crédito en el caption (Diego, 21/12).** Los CC BY exigen atribución: va en pequeño (22-24 px, gris) en el rótulo final del reel con `pista["credito"]`. Los CC0, sin nada.
 - **Bases propias (`engine/techno.py`):** techno variado (dub, rumble, acid, perc), nunca el mismo estilo dos veces seguidas; prohibido el beat único de `reels2.make_audio`.
+- **Tema del reel (Diego, 21/12, todos los reels):** Instagram pide al subir un reel «Tema: explica de qué va tu vídeo» para saber a quién enseñárselo. Cada reel lleva un texto de tema de 1-2 frases con las palabras que busca su público (artista, club, ciudad, género). Ej.: «Techno en Madrid: Bunkers Collective, colectivo de dub techno, se despide en Lasociaciøn». Se guarda en `posts/AAAA-MM-DD/captions/<slug>_tema.txt` y en published.json («tema»). La API no tiene ese campo: en los reels que publicamos nosotros, esas palabras van en la primera línea del caption; en los de Diego, el tema va en su aviso para pegarlo.
 - Todo uso queda en `reels/musica_usada.json` y en el campo «audio» de published.json.
 
 ## 7. Banco de imágenes
