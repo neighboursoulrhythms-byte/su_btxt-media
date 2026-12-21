@@ -1,0 +1,4716 @@
+{
+ "actualizado": "2026-12-21",
+ "nota": "Excerpts de 70 s (loudnorm -12 LUFS) en musica/<género>/. Solo CC0 y CC BY (sin NC, ND ni SA). CC BY exige crédito: va en pequeño en el rótulo final del reel, nunca en el caption (Diego, 21/12). CC0 sin crédito.",
+ "pistas": [
+  {
+   "id": "290723",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Soul Run",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/boom-bap-bop/soul-run/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 189,
+   "bpm": 110.0,
+   "beat_strength": 0.097,
+   "rms": 0.354,
+   "excerpt": "musica/soul-rb/soul-rb_290723.m4a",
+   "excerpt_start_s": 95.9,
+   "credito": "Ketsa – «Soul Run» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290704",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Electronic",
+    "Pop",
+    "Soul-RB"
+   ],
+   "title": "Megalo Man",
+   "artist": "NoKings XXX",
+   "url": "https://freemusicarchive.org/music/nokings-xxx/megalo-man/megalo-man/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 188,
+   "bpm": 136.0,
+   "beat_strength": 0.28,
+   "rms": 0.342,
+   "excerpt": "musica/electronic/electronic_290704.m4a",
+   "excerpt_start_s": 105.9,
+   "credito": "NoKings XXX – «Megalo Man» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290114",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Nights in Begium",
+   "artist": "L'Esprit d'Sfign",
+   "url": "https://freemusicarchive.org/music/lesprit-dsfign/nights-in-belgium/nights-in-begium/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 194,
+   "bpm": 112.3,
+   "beat_strength": 0.321,
+   "rms": 0.27,
+   "excerpt": "musica/electronic/electronic_290114.m4a",
+   "excerpt_start_s": 28.0,
+   "credito": "L'Esprit d'Sfign – «Nights in Begium» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289242",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Flawed and Flawless",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/flawed-and-flawless/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 201,
+   "bpm": 107.7,
+   "beat_strength": 0.178,
+   "rms": 0.333,
+   "excerpt": "musica/soul-rb/soul-rb_289242.m4a",
+   "excerpt_start_s": 65.9,
+   "credito": "Ketsa – «Flawed and Flawless» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "288284",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Pop",
+    "Soul-RB"
+   ],
+   "title": "Autumn Is the Time to Let Go",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/autumn-is-the-time-to-let-go/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 213,
+   "bpm": 129.2,
+   "beat_strength": 0.054,
+   "rms": 0.317,
+   "excerpt": "musica/soul-rb/soul-rb_288284.m4a",
+   "excerpt_start_s": 109.9,
+   "credito": "Ketsa – «Autumn Is the Time to Let Go» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "288283",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Revolving Evolving",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/revolving-evolving/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 173,
+   "bpm": 120.2,
+   "beat_strength": 0.148,
+   "rms": 0.314,
+   "excerpt": "musica/soul-rb/soul-rb_288283.m4a",
+   "excerpt_start_s": 49.9,
+   "credito": "Ketsa – «Revolving Evolving» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287714",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Knowing This",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/knowing-this/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 195,
+   "bpm": 89.1,
+   "beat_strength": 0.067,
+   "rms": 0.339,
+   "excerpt": "musica/soul-rb/soul-rb_287714.m4a",
+   "excerpt_start_s": 28.0,
+   "credito": "Ketsa – «Knowing This» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287650",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Blues",
+    "Soul-RB"
+   ],
+   "title": "Karmic Flames",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/karmic-flames/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 243,
+   "bpm": 94.0,
+   "beat_strength": 0.213,
+   "rms": 0.353,
+   "excerpt": "musica/soul-rb/soul-rb_287650.m4a",
+   "excerpt_start_s": 165.8,
+   "credito": "Ketsa – «Karmic Flames» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287623",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Fix Yourself",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/fix-yourself/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 195,
+   "bpm": 110.0,
+   "beat_strength": 0.371,
+   "rms": 0.339,
+   "excerpt": "musica/soul-rb/soul-rb_287623.m4a",
+   "excerpt_start_s": 115.8,
+   "credito": "Ketsa – «Fix Yourself» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287613",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Carrying the Load",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/carrying-the-load/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 205,
+   "bpm": 152.0,
+   "beat_strength": 0.128,
+   "rms": 0.349,
+   "excerpt": "musica/soul-rb/soul-rb_287613.m4a",
+   "excerpt_start_s": 119.8,
+   "credito": "Ketsa – «Carrying the Load» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287473",
+   "genre": "soul",
+   "fma_genres": [
+    "Jazz",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soul-RB"
+   ],
+   "title": "So Many Miles",
+   "artist": "NoKings XXX",
+   "url": "https://freemusicarchive.org/music/nokings-xxx/too-cool-for-school/so-many-miles/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 205,
+   "bpm": 152.0,
+   "beat_strength": 0.036,
+   "rms": 0.17,
+   "excerpt": "musica/soul-rb/soul-rb_287473.m4a",
+   "excerpt_start_s": 119.8,
+   "credito": "NoKings XXX – «So Many Miles» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287471",
+   "genre": "soul",
+   "fma_genres": [
+    "Jazz",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soul-RB"
+   ],
+   "title": "Miles Between",
+   "artist": "NoKings XXX",
+   "url": "https://freemusicarchive.org/music/nokings-xxx/too-cool-for-school/miles-between/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 213,
+   "bpm": 117.5,
+   "beat_strength": 0.113,
+   "rms": 0.211,
+   "excerpt": "musica/soul-rb/soul-rb_287471.m4a",
+   "excerpt_start_s": 135.8,
+   "credito": "NoKings XXX – «Miles Between» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287263",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Trend Setter",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/trend-setter/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 188,
+   "bpm": 92.3,
+   "beat_strength": 0.057,
+   "rms": 0.35,
+   "excerpt": "musica/soul-rb/soul-rb_287263.m4a",
+   "excerpt_start_s": 22.0,
+   "credito": "Ketsa – «Trend Setter» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287261",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Soul Agent",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/soul-agent/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 172,
+   "bpm": 112.3,
+   "beat_strength": 0.095,
+   "rms": 0.291,
+   "excerpt": "musica/soul-rb/soul-rb_287261.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Ketsa – «Soul Agent» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287128",
+   "genre": "soul",
+   "fma_genres": [
+    "Jazz",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Jazz",
+    "Soul-RB"
+   ],
+   "title": "Bad Way",
+   "artist": "Pierce Murphy",
+   "url": "https://freemusicarchive.org/music/Pierce_Murphy/life-is-a-fine-line/bad-way/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 338,
+   "bpm": 94.0,
+   "beat_strength": 0.078,
+   "rms": 0.32,
+   "excerpt": "musica/soul-rb/soul-rb_287128.m4a",
+   "excerpt_start_s": 189.7,
+   "credito": "Pierce Murphy – «Bad Way» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287129",
+   "genre": "soul",
+   "fma_genres": [
+    "Jazz",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Jazz",
+    "Soul-RB"
+   ],
+   "title": "Life Is A Fine Line",
+   "artist": "Pierce Murphy",
+   "url": "https://freemusicarchive.org/music/Pierce_Murphy/life-is-a-fine-line/life-is-a-fine-line/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 191,
+   "bpm": 152.0,
+   "beat_strength": 0.045,
+   "rms": 0.285,
+   "excerpt": "musica/soul-rb/soul-rb_287129.m4a",
+   "excerpt_start_s": 109.9,
+   "credito": "Pierce Murphy – «Life Is A Fine Line» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287134",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk",
+    "Jazz",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Funk",
+    "Jazz",
+    "Soul-RB"
+   ],
+   "title": "What A Sight To Not See",
+   "artist": "Pierce Murphy",
+   "url": "https://freemusicarchive.org/music/Pierce_Murphy/life-is-a-fine-line/what-a-sight-to-not-see/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 222,
+   "bpm": 99.4,
+   "beat_strength": 0.127,
+   "rms": 0.342,
+   "excerpt": "musica/funk/funk_287134.m4a",
+   "excerpt_start_s": 123.8,
+   "credito": "Pierce Murphy – «What A Sight To Not See» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "222600",
+   "genre": "disco",
+   "fma_genres": [
+    "Disco"
+   ],
+   "page_genres": [
+    "Disco",
+    "Instrumental",
+    "Pop"
+   ],
+   "title": "We used To Dance",
+   "artist": "HoliznaCC0",
+   "url": "https://freemusicarchive.org/music/holiznacc0/waves-of-nostalgia-2/we-used-to-dance/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 214,
+   "bpm": 112.3,
+   "beat_strength": 0.384,
+   "rms": 0.177,
+   "excerpt": "musica/disco/disco_222600.m4a",
+   "excerpt_start_s": 115.8,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290115",
+   "genre": "electronic",
+   "fma_genres": [
+    "Chill-out",
+    "Electronic"
+   ],
+   "page_genres": [
+    "Chill-out",
+    "Instrumental"
+   ],
+   "title": "Lucid Sky",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/lucid-sky/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 201,
+   "bpm": 147.7,
+   "beat_strength": 0.175,
+   "rms": 0.367,
+   "excerpt": "musica/electronic/electronic_290115.m4a",
+   "excerpt_start_s": 61.9,
+   "credito": "1000 Handz – «Lucid Sky» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289980",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soundtrack"
+   ],
+   "title": "Skyfall",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-ambientbackground-scores/skyfall/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 184,
+   "bpm": 143.6,
+   "beat_strength": 0.11,
+   "rms": 0.208,
+   "excerpt": "musica/electronic/electronic_289980.m4a",
+   "excerpt_start_s": 97.9,
+   "credito": "1000 Handz – «Skyfall» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289802",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Instrumental"
+   ],
+   "title": "Shogun",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-drum-bass-instrumentals/shogun/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 185,
+   "bpm": 90.7,
+   "beat_strength": 0.132,
+   "rms": 0.288,
+   "excerpt": "musica/electronic/electronic_289802.m4a",
+   "excerpt_start_s": 28.0,
+   "credito": "1000 Handz – «Shogun» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "266660",
+   "genre": "techno",
+   "fma_genres": [
+    "Techno"
+   ],
+   "page_genres": [
+    "Electronic",
+    "Techno"
+   ],
+   "title": "Crossed Eyes",
+   "artist": "Colorcast",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/crossed-eyes/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 212,
+   "bpm": 114.8,
+   "beat_strength": 0.291,
+   "rms": 0.211,
+   "excerpt": "musica/techno/techno_266660.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Colorcast – «Crossed Eyes» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "266661",
+   "genre": "techno",
+   "fma_genres": [
+    "House",
+    "Techno"
+   ],
+   "page_genres": [
+    "Electronic",
+    "House",
+    "Techno"
+   ],
+   "title": "The song that never ends",
+   "artist": "Colorcast",
+   "url": "https://freemusicarchive.org/music/colorcast/laptop-music/the-song-that-never-ends/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 634,
+   "bpm": 132.5,
+   "beat_strength": 0.727,
+   "rms": 0.177,
+   "excerpt": "musica/techno/techno_266661.m4a",
+   "excerpt_start_s": 213.7,
+   "credito": "Colorcast – «The song that never ends» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "265732",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Big Love",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/big-love-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 136,
+   "bpm": 126.0,
+   "beat_strength": 0.52,
+   "rms": 0.382,
+   "excerpt": "musica/house/house_265732.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "1000 Handz – «Big Love» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "277941",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Blues",
+    "Instrumental",
+    "Jazz"
+   ],
+   "title": "Be Happy Blues",
+   "artist": "Lopkerjo",
+   "url": "https://freemusicarchive.org/music/john-lopker/be-here-now/be-happy-blues/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 147,
+   "bpm": 101.3,
+   "beat_strength": 0.539,
+   "rms": 0.287,
+   "excerpt": "musica/jazz/jazz_277941.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Lopkerjo – «Be Happy Blues» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "277908",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Ambient",
+    "Instrumental"
+   ],
+   "title": "Beloved",
+   "artist": "Pamela Yuen",
+   "url": "https://freemusicarchive.org/music/pamela-yuen/ambient-music-1/beloved-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 212,
+   "bpm": 101.3,
+   "beat_strength": 0.136,
+   "rms": 0.356,
+   "excerpt": "musica/jazz/jazz_277908.m4a",
+   "excerpt_start_s": 135.8,
+   "credito": "Pamela Yuen – «Beloved» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "277384",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz"
+   ],
+   "title": "Jazz for Your Sadness",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/jazz-for-your-sadness/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 205,
+   "bpm": 105.5,
+   "beat_strength": 0.048,
+   "rms": 0.304,
+   "excerpt": "musica/jazz/jazz_277384.m4a",
+   "excerpt_start_s": 107.9,
+   "credito": "Ketsa – «Jazz for Your Sadness» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "277192",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz"
+   ],
+   "title": "Time falls like Autumn Leaves",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/soul-sighs/time-falls-like-autumn-leaves/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 160,
+   "bpm": 114.8,
+   "beat_strength": 0.089,
+   "rms": 0.344,
+   "excerpt": "musica/jazz/jazz_277192.m4a",
+   "excerpt_start_s": 77.9,
+   "credito": "Ketsa – «Time falls like Autumn Leaves» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "276644",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Pop"
+   ],
+   "title": "Happy Afternoon Jazz 902",
+   "artist": "Lopkerjo",
+   "url": "https://freemusicarchive.org/music/john-lopker/best-free-background-music-by-lopkerjo-vol-01/happy-afternoon-jazz-902/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 196,
+   "bpm": 103.4,
+   "beat_strength": 0.156,
+   "rms": 0.19,
+   "excerpt": "musica/jazz/jazz_276644.m4a",
+   "excerpt_start_s": 95.9,
+   "credito": "Lopkerjo – «Happy Afternoon Jazz 902» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "273533",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz"
+   ],
+   "title": "Neighbour",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/concrete-flowers/neighbour/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 208,
+   "bpm": 103.4,
+   "beat_strength": 0.185,
+   "rms": 0.339,
+   "excerpt": "musica/jazz/jazz_273533.m4a",
+   "excerpt_start_s": 121.8,
+   "credito": "Ketsa – «Neighbour» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "258253",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Chill-out",
+    "Funk",
+    "Instrumental"
+   ],
+   "title": "Velvet ft. Ketsa",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/velvet-ft-ketsa/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 199,
+   "bpm": 112.3,
+   "beat_strength": 0.232,
+   "rms": 0.357,
+   "excerpt": "musica/funk/funk_258253.m4a",
+   "excerpt_start_s": 117.8,
+   "credito": "1000 Handz – «Velvet ft. Ketsa» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "256579",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental",
+    "Jazz"
+   ],
+   "title": "Jazz & Gin",
+   "artist": "legacyAlli",
+   "url": "https://freemusicarchive.org/music/legacyalli/legacyalli-2026/jazz-gin/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 143,
+   "bpm": 112.3,
+   "beat_strength": 0.1,
+   "rms": 0.205,
+   "excerpt": "musica/funk/funk_256579.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "legacyAlli – «Jazz & Gin» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "255995",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental"
+   ],
+   "title": "Funk You (Go Funk Yoself)",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/upbeat-street/funk-you-go-funk-yoself/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 219,
+   "bpm": 139.7,
+   "beat_strength": 0.151,
+   "rms": 0.322,
+   "excerpt": "musica/funk/funk_255995.m4a",
+   "excerpt_start_s": 73.9,
+   "credito": "Ketsa – «Funk You (Go Funk Yoself)» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "254382",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Blues",
+    "Electroacoustic",
+    "Funk"
+   ],
+   "title": "Funk Edit 2",
+   "artist": "Ethos",
+   "url": "https://freemusicarchive.org/music/ethos/deserted/funk-edit-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 265,
+   "bpm": 97.5,
+   "beat_strength": 0.097,
+   "rms": 0.197,
+   "excerpt": "musica/funk/funk_254382.m4a",
+   "excerpt_start_s": 73.9,
+   "credito": "Ethos – «Funk Edit 2» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "251339",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Electronic",
+    "Funk",
+    "Jungle"
+   ],
+   "title": "Sunked ship",
+   "artist": "Andrew Codeman",
+   "url": "https://freemusicarchive.org/music/Andrew_Codeman/road-to-the-land/sunked-ship/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 301,
+   "bpm": 112.3,
+   "beat_strength": 0.224,
+   "rms": 0.107,
+   "excerpt": "musica/funk/funk_251339.m4a",
+   "excerpt_start_s": 77.9,
+   "credito": "Andrew Codeman – «Sunked ship» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "251337",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Electronic",
+    "Funk",
+    "Instrumental"
+   ],
+   "title": "Very Well! Just Alright!",
+   "artist": "Andrew Codeman",
+   "url": "https://freemusicarchive.org/music/Andrew_Codeman/Neon_Wind/very-well-just-alright/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 232,
+   "bpm": 156.6,
+   "beat_strength": 0.097,
+   "rms": 0.238,
+   "excerpt": "musica/funk/funk_251337.m4a",
+   "excerpt_start_s": 99.9,
+   "credito": "Andrew Codeman – «Very Well! Just Alright!» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "251336",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Comedy",
+    "Electronic",
+    "Funk"
+   ],
+   "title": "Spring Trip",
+   "artist": "Andrew Codeman",
+   "url": "https://freemusicarchive.org/music/Andrew_Codeman/road-to-the-land/spring-trip/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 214,
+   "bpm": 110.0,
+   "beat_strength": 0.15,
+   "rms": 0.277,
+   "excerpt": "musica/funk/funk_251336.m4a",
+   "excerpt_start_s": 73.9,
+   "credito": "Andrew Codeman – «Spring Trip» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290747",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic",
+    "Instrumental"
+   ],
+   "title": "Signal Detection",
+   "artist": "CXR ATK",
+   "url": "https://freemusicarchive.org/music/cxr-atk/klatch/signal-detection/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 180,
+   "bpm": 120.2,
+   "beat_strength": 0.637,
+   "rms": 0.275,
+   "excerpt": "musica/electronic/electronic_290747.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290722",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Soundtrack"
+   ],
+   "title": "Amazonia",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-ambientbackground-scores/amazonia/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 222,
+   "bpm": 139.7,
+   "beat_strength": 0.118,
+   "rms": 0.194,
+   "excerpt": "musica/electronic/electronic_290722.m4a",
+   "excerpt_start_s": 117.8,
+   "credito": "1000 Handz – «Amazonia» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290595",
+   "genre": "techno",
+   "fma_genres": [
+    "Electronic",
+    "Techno"
+   ],
+   "page_genres": [
+    "Electronic",
+    "Techno"
+   ],
+   "title": "Comms",
+   "artist": "CXR ATK",
+   "url": "https://freemusicarchive.org/music/cxr-atk/klatch/comms/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 190,
+   "bpm": 120.2,
+   "beat_strength": 0.565,
+   "rms": 0.241,
+   "excerpt": "musica/techno/techno_290595.m4a",
+   "excerpt_start_s": 81.9,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290578",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "End ( Backtrack )",
+   "artist": "Sailing Stars",
+   "url": "https://freemusicarchive.org/music/sailing-stars/forever-never-1/end-backtrack/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 110,
+   "bpm": 101.3,
+   "beat_strength": 0.053,
+   "rms": 0.308,
+   "excerpt": "musica/electronic/electronic_290578.m4a",
+   "excerpt_start_s": 22.0,
+   "credito": "Sailing Stars – «End ( Backtrack )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "276077",
+   "genre": "techno",
+   "fma_genres": [
+    "House",
+    "Techno"
+   ],
+   "page_genres": [
+    "House",
+    "Techno"
+   ],
+   "title": "Isola Bella (Rough Mix)",
+   "artist": "TOMMASO CROCE",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/isola-bella-rough-mix/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 1549,
+   "bpm": 129.2,
+   "beat_strength": 0.388,
+   "rms": 0.176,
+   "excerpt": "musica/techno/techno_276077.m4a",
+   "excerpt_start_s": 940.6,
+   "credito": "TOMMASO CROCE – «Isola Bella (Rough Mix)» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "280488",
+   "genre": "disco",
+   "fma_genres": [
+    "Disco",
+    "Funk"
+   ],
+   "page_genres": [
+    "Dance",
+    "Disco",
+    "Funk"
+   ],
+   "title": "Funky dance",
+   "artist": "Heavenless",
+   "url": "https://freemusicarchive.org/music/heavenless/disco-vibe/funky-dance/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 101,
+   "bpm": 129.2,
+   "beat_strength": 0.817,
+   "rms": 0.357,
+   "excerpt": "musica/disco/disco_280488.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Heavenless – «Funky dance» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287265",
+   "genre": "techno",
+   "fma_genres": [
+    "Techno"
+   ],
+   "page_genres": [
+    "Dance",
+    "Electronic",
+    "Techno"
+   ],
+   "title": "Klatch",
+   "artist": "CXR ATK",
+   "url": "https://freemusicarchive.org/music/cxr-atk/klatch/klatch/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 178,
+   "bpm": 120.2,
+   "beat_strength": 0.283,
+   "rms": 0.312,
+   "excerpt": "musica/techno/techno_287265.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "279981",
+   "genre": "techno",
+   "fma_genres": [
+    "Techno"
+   ],
+   "page_genres": [
+    "Freak-folk",
+    "Lo-fi-Electronic",
+    "Techno"
+   ],
+   "title": "Rombo Di Tuono",
+   "artist": "TOMMASO CROCE",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/cycles-trax-vol-10-colossus/rombo-di-tuono/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 397,
+   "bpm": 136.0,
+   "beat_strength": 0.399,
+   "rms": 0.103,
+   "excerpt": "musica/techno/techno_279981.m4a",
+   "excerpt_start_s": 317.5,
+   "credito": "TOMMASO CROCE – «Rombo Di Tuono» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "279634",
+   "genre": "techno",
+   "fma_genres": [
+    "Techno"
+   ],
+   "page_genres": [
+    "Electronic",
+    "IDM",
+    "Techno"
+   ],
+   "title": "t0nio cart0nio is dead",
+   "artist": "TOMMASO CROCE",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/cycles-trax-vol-10-colossus/t0nio-cart0nio-is-dead/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 458,
+   "bpm": 117.5,
+   "beat_strength": 0.201,
+   "rms": 0.37,
+   "excerpt": "musica/techno/techno_279634.m4a",
+   "excerpt_start_s": 151.8,
+   "credito": "TOMMASO CROCE – «t0nio cart0nio is dead» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "279462",
+   "genre": "techno",
+   "fma_genres": [
+    "Techno"
+   ],
+   "page_genres": [
+    "Lo-fi-Electronic",
+    "Techno"
+   ],
+   "title": "Don't Snooze",
+   "artist": "TOMMASO CROCE",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/cycles-trax-vol-10-colossus/dont-snooze/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 255,
+   "bpm": 110.0,
+   "beat_strength": 0.339,
+   "rms": 0.206,
+   "excerpt": "musica/techno/techno_279462.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "TOMMASO CROCE – «Don't Snooze» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "279431",
+   "genre": "techno",
+   "fma_genres": [
+    "House",
+    "Techno"
+   ],
+   "page_genres": [
+    "House",
+    "Techno"
+   ],
+   "title": "CLADE Industries",
+   "artist": "TOMMASO CROCE",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/cycles-trax-vol-10-colossus/clade-industries/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 286,
+   "bpm": 143.6,
+   "beat_strength": 0.648,
+   "rms": 0.229,
+   "excerpt": "musica/techno/techno_279431.m4a",
+   "excerpt_start_s": 155.8,
+   "credito": "TOMMASO CROCE – «CLADE Industries» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "275829",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental",
+    "Rock"
+   ],
+   "title": "Disjointed",
+   "artist": "legacyAlli",
+   "url": "https://freemusicarchive.org/music/legacyalli/legacyalli-2026/disjointed/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 148,
+   "bpm": 94.0,
+   "beat_strength": 0.182,
+   "rms": 0.225,
+   "excerpt": "musica/funk/funk_275829.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "legacyAlli – «Disjointed» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271838",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Afterglow",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/afterglow-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 122,
+   "bpm": 129.2,
+   "beat_strength": 0.226,
+   "rms": 0.282,
+   "excerpt": "musica/house/house_271838.m4a",
+   "excerpt_start_s": 46.0,
+   "credito": "1000 Handz – «Afterglow» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271355",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "In Search Of Sunset",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/in-search-of-sunset/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 198,
+   "bpm": 129.2,
+   "beat_strength": 0.217,
+   "rms": 0.357,
+   "excerpt": "musica/house/house_271355.m4a",
+   "excerpt_start_s": 44.0,
+   "credito": "1000 Handz – «In Search Of Sunset» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270651",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Vogue",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/vogue-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 147,
+   "bpm": 120.2,
+   "beat_strength": 0.41,
+   "rms": 0.304,
+   "excerpt": "musica/house/house_270651.m4a",
+   "excerpt_start_s": 32.0,
+   "credito": "1000 Handz – «Vogue» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "288662",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental"
+   ],
+   "title": "Funky Delirious",
+   "artist": "Ketsa",
+   "url": "https://freemusicarchive.org/music/Ketsa/vintage-modernity/funky-delirious/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 172,
+   "bpm": 129.2,
+   "beat_strength": 0.136,
+   "rms": 0.354,
+   "excerpt": "musica/funk/funk_288662.m4a",
+   "excerpt_start_s": 99.9,
+   "credito": "Ketsa – «Funky Delirious» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290754",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Cascada",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/cascada/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 161,
+   "bpm": 132.5,
+   "beat_strength": 0.235,
+   "rms": 0.324,
+   "excerpt": "musica/house/house_290754.m4a",
+   "excerpt_start_s": 73.9,
+   "credito": "1000 Handz – «Cascada» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290371",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "House U",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/house-u/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 225,
+   "bpm": 129.2,
+   "beat_strength": 0.531,
+   "rms": 0.324,
+   "excerpt": "musica/house/house_290371.m4a",
+   "excerpt_start_s": 42.0,
+   "credito": "1000 Handz – «House U» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287426",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Daytime",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/daytime-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 131,
+   "bpm": 120.2,
+   "beat_strength": 0.494,
+   "rms": 0.197,
+   "excerpt": "musica/house/house_287426.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "1000 Handz – «Daytime» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287072",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Let's Bounce",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/lets-bounce/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 157,
+   "bpm": 123.0,
+   "beat_strength": 0.312,
+   "rms": 0.25,
+   "excerpt": "musica/house/house_287072.m4a",
+   "excerpt_start_s": 49.9,
+   "credito": "1000 Handz – «Let's Bounce» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "279415",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Clone",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/clone/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 232,
+   "bpm": 123.0,
+   "beat_strength": 0.437,
+   "rms": 0.26,
+   "excerpt": "musica/house/house_279415.m4a",
+   "excerpt_start_s": 61.9,
+   "credito": "1000 Handz – «Clone» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "277991",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Europe",
+    "House",
+    "Lo-fi-Electronic"
+   ],
+   "title": "Ragazzetta Beach",
+   "artist": "TOMMASO CROCE",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/voyages/ragazzetta-beach/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 558,
+   "bpm": 120.2,
+   "beat_strength": 0.941,
+   "rms": 0.165,
+   "excerpt": "musica/house/house_277991.m4a",
+   "excerpt_start_s": 131.8,
+   "credito": "TOMMASO CROCE – «Ragazzetta Beach» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "274644",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Magnetz",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/magnetz/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 146,
+   "bpm": 117.5,
+   "beat_strength": 0.216,
+   "rms": 0.284,
+   "excerpt": "musica/house/house_274644.m4a",
+   "excerpt_start_s": 24.0,
+   "credito": "1000 Handz – «Magnetz» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "274607",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Fresh Flowers",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/fresh-flowers/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 136,
+   "bpm": 129.2,
+   "beat_strength": 0.294,
+   "rms": 0.22,
+   "excerpt": "musica/house/house_274607.m4a",
+   "excerpt_start_s": 36.0,
+   "credito": "1000 Handz – «Fresh Flowers» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "273922",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Lo-fi-Electronic"
+   ],
+   "title": "Isola Bella",
+   "artist": "TOMMASO CROCE",
+   "url": "https://freemusicarchive.org/music/Dilating_Times/koemc/isola-bella-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 1312,
+   "bpm": 129.2,
+   "beat_strength": 0.577,
+   "rms": 0.203,
+   "excerpt": "musica/house/house_273922.m4a",
+   "excerpt_start_s": 1242.1,
+   "credito": "TOMMASO CROCE – «Isola Bella» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "273161",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Take You Higher",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/take-you-higher/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 183,
+   "bpm": 126.0,
+   "beat_strength": 0.475,
+   "rms": 0.252,
+   "excerpt": "musica/house/house_273161.m4a",
+   "excerpt_start_s": 97.9,
+   "credito": "1000 Handz – «Take You Higher» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "272853",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "Dance",
+    "House",
+    "Instrumental"
+   ],
+   "title": "Horizon",
+   "artist": "1000 Handz",
+   "url": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/horizon-7/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 173,
+   "bpm": 126.0,
+   "beat_strength": 0.22,
+   "rms": 0.285,
+   "excerpt": "musica/house/house_272853.m4a",
+   "excerpt_start_s": 24.0,
+   "credito": "1000 Handz – «Horizon» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289155",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Track Twenty-Two",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/track-twenty-two/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 236,
+   "bpm": 129.2,
+   "beat_strength": 0.572,
+   "rms": 0.196,
+   "excerpt": "musica/soul-rb/soul-rb_289155.m4a",
+   "excerpt_start_s": 139.8,
+   "credito": "A. Cooper – «Track Twenty-Two» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289157",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Track Twenty-Four",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/track-twenty-four/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 240,
+   "bpm": 95.7,
+   "beat_strength": 0.414,
+   "rms": 0.211,
+   "excerpt": "musica/soul-rb/soul-rb_289157.m4a",
+   "excerpt_start_s": 91.9,
+   "credito": "A. Cooper – «Track Twenty-Four» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289156",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Track Twenty-Three",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/track-twenty-three/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 256,
+   "bpm": 132.5,
+   "beat_strength": 0.335,
+   "rms": 0.228,
+   "excerpt": "musica/soul-rb/soul-rb_289156.m4a",
+   "excerpt_start_s": 165.8,
+   "credito": "A. Cooper – «Track Twenty-Three» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289160",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Track Twenty-Seven",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/track-twenty-seven/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 233,
+   "bpm": 129.2,
+   "beat_strength": 0.138,
+   "rms": 0.48,
+   "excerpt": "musica/soul-rb/soul-rb_289160.m4a",
+   "excerpt_start_s": 24.0,
+   "credito": "A. Cooper – «Track Twenty-Seven» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289161",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Track Twenty-Eight",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/track-twenty-eight/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 247,
+   "bpm": 97.5,
+   "beat_strength": 0.114,
+   "rms": 0.244,
+   "excerpt": "musica/soul-rb/soul-rb_289161.m4a",
+   "excerpt_start_s": 113.8,
+   "credito": "A. Cooper – «Track Twenty-Eight» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289159",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Letters",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/26-letters/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 262,
+   "bpm": 94.0,
+   "beat_strength": 0.186,
+   "rms": 0.212,
+   "excerpt": "musica/soul-rb/soul-rb_289159.m4a",
+   "excerpt_start_s": 57.9,
+   "credito": "A. Cooper – «Letters» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289163",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Growing Up Sucks",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/growing-up-sucks/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 280,
+   "bpm": 123.0,
+   "beat_strength": 0.289,
+   "rms": 0.211,
+   "excerpt": "musica/soul-rb/soul-rb_289163.m4a",
+   "excerpt_start_s": 171.8,
+   "credito": "A. Cooper – «Growing Up Sucks» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289154",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "No One Understands Me",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/no-one-understands-me/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 196,
+   "bpm": 139.7,
+   "beat_strength": 0.161,
+   "rms": 0.252,
+   "excerpt": "musica/soul-rb/soul-rb_289154.m4a",
+   "excerpt_start_s": 51.9,
+   "credito": "A. Cooper – «No One Understands Me» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289158",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Track Twenty-Five",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/track-twenty-five/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 240,
+   "bpm": 139.7,
+   "beat_strength": 0.208,
+   "rms": 0.198,
+   "excerpt": "musica/soul-rb/soul-rb_289158.m4a",
+   "excerpt_start_s": 135.8,
+   "credito": "A. Cooper – «Track Twenty-Five» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289162",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Soul-RB"
+   ],
+   "title": "Track Twenty-Nine",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/playlist-3/track-twenty-nine/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 226,
+   "bpm": 95.7,
+   "beat_strength": 0.029,
+   "rms": 0.214,
+   "excerpt": "musica/soul-rb/soul-rb_289162.m4a",
+   "excerpt_start_s": 32.0,
+   "credito": "A. Cooper – «Track Twenty-Nine» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287515",
+   "genre": "soul",
+   "fma_genres": [
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Electronic",
+    "Soul-RB"
+   ],
+   "title": "3:51",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/1111/351-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 231,
+   "bpm": 112.3,
+   "beat_strength": 0.224,
+   "rms": 0.227,
+   "excerpt": "musica/soul-rb/soul-rb_287515.m4a",
+   "excerpt_start_s": 44.0,
+   "credito": "A. Cooper – «3:51» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "224204",
+   "genre": "disco",
+   "fma_genres": [
+    "Disco"
+   ],
+   "page_genres": [
+    "Dance",
+    "Disco"
+   ],
+   "title": "Disco 6 (v.2)",
+   "artist": "Magenta Six",
+   "url": "https://freemusicarchive.org/music/magenta-six/new-versions/disco-6-v2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 194,
+   "bpm": 132.5,
+   "beat_strength": 0.666,
+   "rms": 0.255,
+   "excerpt": "musica/disco/disco_224204.m4a",
+   "excerpt_start_s": 22.0,
+   "credito": "Magenta Six – «Disco 6 (v.2)» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "224203",
+   "genre": "disco",
+   "fma_genres": [
+    "Disco"
+   ],
+   "page_genres": [
+    "Dance",
+    "Disco"
+   ],
+   "title": "Disco 5 (v.4)",
+   "artist": "Magenta Six",
+   "url": "https://freemusicarchive.org/music/magenta-six/new-versions/disco-5-v4/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 194,
+   "bpm": 132.5,
+   "beat_strength": 0.411,
+   "rms": 0.286,
+   "excerpt": "musica/disco/disco_224203.m4a",
+   "excerpt_start_s": 71.9,
+   "credito": "Magenta Six – «Disco 5 (v.4)» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "222167",
+   "genre": "disco",
+   "fma_genres": [
+    "Disco"
+   ],
+   "page_genres": [
+    "Dance",
+    "Disco"
+   ],
+   "title": "Disco 6",
+   "artist": "Magenta Six",
+   "url": "https://freemusicarchive.org/music/magenta-six/dance-disco/disco-6/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 194,
+   "bpm": 132.5,
+   "beat_strength": 0.659,
+   "rms": 0.255,
+   "excerpt": "musica/disco/disco_222167.m4a",
+   "excerpt_start_s": 22.0,
+   "credito": "Magenta Six – «Disco 6» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290005",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Little Known ( Backtrack Mix ) #2",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/little-known-backtrack-mix-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 134,
+   "bpm": 123.0,
+   "beat_strength": 0.223,
+   "rms": 0.266,
+   "excerpt": "musica/electronic/electronic_290005.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Little Known ( Backtrack Mix ) #2» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290006",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Ill ( Backtrack ) Alt",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/ill-backtrack-alt/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 134,
+   "bpm": 123.0,
+   "beat_strength": 0.123,
+   "rms": 0.271,
+   "excerpt": "musica/electronic/electronic_290006.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Ill ( Backtrack ) Alt» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290007",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Little Known ( Backtrack ) Alt",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/little-known-backtrack-alt/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 134,
+   "bpm": 123.0,
+   "beat_strength": 0.223,
+   "rms": 0.266,
+   "excerpt": "musica/electronic/electronic_290007.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Little Known ( Backtrack ) Alt» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290004",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Little Known ( Backtrack Mix ) #1",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/little-known-backtrack-mix-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 124,
+   "bpm": 132.5,
+   "beat_strength": 0.218,
+   "rms": 0.292,
+   "excerpt": "musica/electronic/electronic_290004.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Little Known ( Backtrack Mix ) #1» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290008",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Lie With Me ( Backtrack ) Alt",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/lie-with-me-backtrack-alt/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 134,
+   "bpm": 123.0,
+   "beat_strength": 0.099,
+   "rms": 0.293,
+   "excerpt": "musica/electronic/electronic_290008.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Lie With Me ( Backtrack ) Alt» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290009",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Ill ( Backtrack ) Elec",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/ill-backtrack-elec/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 139,
+   "bpm": 117.5,
+   "beat_strength": 0.181,
+   "rms": 0.293,
+   "excerpt": "musica/electronic/electronic_290009.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Ill ( Backtrack ) Elec» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290011",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Lie With Me ( Backtrack ) Elec",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/lie-with-me-backtrack-elec/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 157,
+   "bpm": 139.7,
+   "beat_strength": 0.111,
+   "rms": 0.294,
+   "excerpt": "musica/electronic/electronic_290011.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Lie With Me ( Backtrack ) Elec» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290012",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Ill ( Remix Backtrack ) Spedup",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/ill-remix-backtrack-spedup-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 124,
+   "bpm": 132.5,
+   "beat_strength": 0.09,
+   "rms": 0.297,
+   "excerpt": "musica/electronic/electronic_290012.m4a",
+   "excerpt_start_s": 42.0,
+   "credito": "Eddie Davis Keller – «Ill ( Remix Backtrack ) Spedup» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290010",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Little Known ( Backtrack ) Elec",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/little-known-backtrack-elec/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 134,
+   "bpm": 123.0,
+   "beat_strength": 0.239,
+   "rms": 0.29,
+   "excerpt": "musica/electronic/electronic_290010.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Little Known ( Backtrack ) Elec» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290013",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Ill ( Remix Backtrack ) Slowed",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/ill-remix-backtrack-slowed-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 139,
+   "bpm": 156.6,
+   "beat_strength": 0.121,
+   "rms": 0.289,
+   "excerpt": "musica/electronic/electronic_290013.m4a",
+   "excerpt_start_s": 57.9,
+   "credito": "Eddie Davis Keller – «Ill ( Remix Backtrack ) Slowed» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290014",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Deadbeat ( from Debbie Baddie )",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/deadbeat-from-debbie-baddie-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 127,
+   "bpm": 129.2,
+   "beat_strength": 0.242,
+   "rms": 0.295,
+   "excerpt": "musica/electronic/electronic_290014.m4a",
+   "excerpt_start_s": 44.0,
+   "credito": "Eddie Davis Keller – «Deadbeat ( from Debbie Baddie )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290015",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Forever Never ( Shortened )",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/forever-never-shortened-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 124,
+   "bpm": 105.5,
+   "beat_strength": 0.097,
+   "rms": 0.266,
+   "excerpt": "musica/electronic/electronic_290015.m4a",
+   "excerpt_start_s": 42.0,
+   "credito": "Eddie Davis Keller – «Forever Never ( Shortened )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290016",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Forever Never ( Extended )",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/forever-never-extended-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 182,
+   "bpm": 105.5,
+   "beat_strength": 0.093,
+   "rms": 0.267,
+   "excerpt": "musica/electronic/electronic_290016.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Forever Never ( Extended )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290017",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Cellar Dweller Feller Track 1",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/cellar-dweller-feller-track-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 211,
+   "bpm": 105.5,
+   "beat_strength": 0.167,
+   "rms": 0.297,
+   "excerpt": "musica/electronic/electronic_290017.m4a",
+   "excerpt_start_s": 38.0,
+   "credito": "Eddie Davis Keller – «Cellar Dweller Feller Track 1» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290018",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Cellar Dweller Feller Track 2",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/cellar-dweller-feller-track-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 182,
+   "bpm": 87.6,
+   "beat_strength": 0.142,
+   "rms": 0.28,
+   "excerpt": "musica/electronic/electronic_290018.m4a",
+   "excerpt_start_s": 34.0,
+   "credito": "Eddie Davis Keller – «Cellar Dweller Feller Track 2» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290019",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Cellar Dweller Feller Track 3",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/cellar-dweller-feller-track-3/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 109,
+   "bpm": 87.6,
+   "beat_strength": 0.146,
+   "rms": 0.26,
+   "excerpt": "musica/electronic/electronic_290019.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Eddie Davis Keller – «Cellar Dweller Feller Track 3» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290020",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Cellar Dweller Feller Track 4",
+   "artist": "Eddie Davis Keller",
+   "url": "https://freemusicarchive.org/music/eddie-davis-keller/demos-1/cellar-dweller-feller-track-4/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 109,
+   "bpm": 87.6,
+   "beat_strength": 0.228,
+   "rms": 0.29,
+   "excerpt": "musica/electronic/electronic_290020.m4a",
+   "excerpt_start_s": 28.0,
+   "credito": "Eddie Davis Keller – «Cellar Dweller Feller Track 4» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289732",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Forever Never ( Shortened )",
+   "artist": "Edward Davis Keller",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/forever-never/forever-never-shortened/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 124,
+   "bpm": 87.6,
+   "beat_strength": 0.047,
+   "rms": 0.356,
+   "excerpt": "musica/electronic/electronic_289732.m4a",
+   "excerpt_start_s": 42.0,
+   "credito": "Edward Davis Keller – «Forever Never ( Shortened )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289733",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Forever Never ( Extended )",
+   "artist": "Edward Davis Keller",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/forever-never/forever-never-extended/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 182,
+   "bpm": 90.7,
+   "beat_strength": 0.037,
+   "rms": 0.357,
+   "excerpt": "musica/electronic/electronic_289733.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Edward Davis Keller – «Forever Never ( Extended )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289729",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Seven Sisters ( Main Mix )",
+   "artist": "Edward Davis Keller",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/cellar-dweller/seven-sisters-main-mix-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 151,
+   "bpm": 87.6,
+   "beat_strength": 0.049,
+   "rms": 0.373,
+   "excerpt": "musica/electronic/electronic_289729.m4a",
+   "excerpt_start_s": 49.9,
+   "credito": "Edward Davis Keller – «Seven Sisters ( Main Mix )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289730",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Seven Sisters ( Extended )",
+   "artist": "Edward Davis Keller",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/cellar-dweller/seven-sisters-extended-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 208,
+   "bpm": 87.6,
+   "beat_strength": 0.068,
+   "rms": 0.369,
+   "excerpt": "musica/electronic/electronic_289730.m4a",
+   "excerpt_start_s": 36.0,
+   "credito": "Edward Davis Keller – «Seven Sisters ( Extended )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "289731",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Seven Sisters ( Shortened )",
+   "artist": "Edward Davis Keller",
+   "url": "https://freemusicarchive.org/music/edward-davis-keller/cellar-dweller/seven-sisters-shortened-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 106,
+   "bpm": 87.6,
+   "beat_strength": 0.113,
+   "rms": 0.359,
+   "excerpt": "musica/electronic/electronic_289731.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Edward Davis Keller – «Seven Sisters ( Shortened )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "267014",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk",
+    "Soul-RB"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental",
+    "Soul-RB"
+   ],
+   "title": "Back to the Seventies",
+   "artist": "Amarent",
+   "url": "https://freemusicarchive.org/music/amarent/anew/back-to-the-seventies/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 175,
+   "bpm": 120.2,
+   "beat_strength": 0.247,
+   "rms": 0.271,
+   "excerpt": "musica/funk/funk_267014.m4a",
+   "excerpt_start_s": 91.9,
+   "credito": "Amarent – «Back to the Seventies» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271379",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "Stealthy Steps",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/stealthy-steps/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 116,
+   "bpm": 126.0,
+   "beat_strength": 0.336,
+   "rms": 0.218,
+   "excerpt": "musica/jazz/jazz_271379.m4a",
+   "excerpt_start_s": 36.0,
+   "credito": "Geoff Harvey - Purple Planet Music – «Stealthy Steps» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271375",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "Cool Struttin'",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/cool-struttin/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 104,
+   "bpm": 120.2,
+   "beat_strength": 0.135,
+   "rms": 0.207,
+   "excerpt": "musica/jazz/jazz_271375.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Geoff Harvey - Purple Planet Music – «Cool Struttin'» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271373",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "Take Four",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/take-four/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 102,
+   "bpm": 136.0,
+   "beat_strength": 0.158,
+   "rms": 0.219,
+   "excerpt": "musica/jazz/jazz_271373.m4a",
+   "excerpt_start_s": 26.0,
+   "credito": "Geoff Harvey - Purple Planet Music – «Take Four» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271374",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "Breezin'",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/breezin/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 106,
+   "bpm": 120.2,
+   "beat_strength": 0.19,
+   "rms": 0.157,
+   "excerpt": "musica/jazz/jazz_271374.m4a",
+   "excerpt_start_s": 30.0,
+   "credito": "Geoff Harvey - Purple Planet Music – «Breezin'» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271371",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "New York Skyline",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/new-york-skyline/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 173,
+   "bpm": 105.5,
+   "beat_strength": 0.098,
+   "rms": 0.153,
+   "excerpt": "musica/jazz/jazz_271371.m4a",
+   "excerpt_start_s": 95.9,
+   "credito": "Geoff Harvey - Purple Planet Music – «New York Skyline» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271372",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "Steppin' Out",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/steppin-out/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 110,
+   "bpm": 152.0,
+   "beat_strength": 0.074,
+   "rms": 0.196,
+   "excerpt": "musica/jazz/jazz_271372.m4a",
+   "excerpt_start_s": 28.0,
+   "credito": "Geoff Harvey - Purple Planet Music – «Steppin' Out» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271378",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "Sidewalk Hustle",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/sidewalk-hustle/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 118,
+   "bpm": 110.0,
+   "beat_strength": 0.101,
+   "rms": 0.136,
+   "excerpt": "musica/jazz/jazz_271378.m4a",
+   "excerpt_start_s": 24.0,
+   "credito": "Geoff Harvey - Purple Planet Music – «Sidewalk Hustle» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271380",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "Telegram",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/telegram/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 150,
+   "bpm": 86.1,
+   "beat_strength": -0.015,
+   "rms": 0.211,
+   "excerpt": "musica/jazz/jazz_271380.m4a",
+   "excerpt_start_s": 57.9,
+   "credito": "Geoff Harvey - Purple Planet Music – «Telegram» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "271366",
+   "genre": "jazz",
+   "fma_genres": [
+    "Jazz"
+   ],
+   "page_genres": [
+    "Instrumental",
+    "Jazz",
+    "Soundtrack"
+   ],
+   "title": "City Slicker",
+   "artist": "Geoff Harvey - Purple Planet Music",
+   "url": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/cool-struttin/city-slicker/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 128,
+   "bpm": 117.5,
+   "beat_strength": 0.09,
+   "rms": 0.169,
+   "excerpt": "musica/jazz/jazz_271366.m4a",
+   "excerpt_start_s": 36.0,
+   "credito": "Geoff Harvey - Purple Planet Music – «City Slicker» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290729",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Seven Sisters Track 1",
+   "artist": "Sailing Stars",
+   "url": "https://freemusicarchive.org/music/sailing-stars/seven-sisters/seven-sisters-track-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 134,
+   "bpm": 123.0,
+   "beat_strength": 0.039,
+   "rms": 0.348,
+   "excerpt": "musica/electronic/electronic_290729.m4a",
+   "excerpt_start_s": 22.0,
+   "credito": "Sailing Stars – «Seven Sisters Track 1» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290580",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Seven Sisters Track 2",
+   "artist": "Sailing Stars",
+   "url": "https://freemusicarchive.org/music/sailing-stars/seven-sisters/seven-sisters-track-2/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 127,
+   "bpm": 129.2,
+   "beat_strength": 0.118,
+   "rms": 0.38,
+   "excerpt": "musica/electronic/electronic_290580.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Sailing Stars – «Seven Sisters Track 2» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290576",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Forever Never ( Extended )",
+   "artist": "Sailing Stars",
+   "url": "https://freemusicarchive.org/music/sailing-stars/forever-never-1/forever-never-extended-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 182,
+   "bpm": 90.7,
+   "beat_strength": 0.037,
+   "rms": 0.357,
+   "excerpt": "musica/electronic/electronic_290576.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Sailing Stars – «Forever Never ( Extended )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "290575",
+   "genre": "electronic",
+   "fma_genres": [
+    "Electronic"
+   ],
+   "page_genres": [
+    "Electronic"
+   ],
+   "title": "Forever Never ( Shortened )",
+   "artist": "Sailing Stars",
+   "url": "https://freemusicarchive.org/music/sailing-stars/forever-never-1/forever-never-shortened-1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 124,
+   "bpm": 87.6,
+   "beat_strength": 0.047,
+   "rms": 0.356,
+   "excerpt": "musica/electronic/electronic_290575.m4a",
+   "excerpt_start_s": 42.0,
+   "credito": "Sailing Stars – «Forever Never ( Shortened )» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "279347",
+   "genre": "techno",
+   "fma_genres": [
+    "Techno"
+   ],
+   "page_genres": [
+    "Dance",
+    "Instrumental",
+    "Techno"
+   ],
+   "title": "My Heart Is Burning Out INST",
+   "artist": "Cillek",
+   "url": "https://freemusicarchive.org/music/cillek/my-heart-is-burning-out-1/my-heart-is-burning-out-inst/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 200,
+   "bpm": 120.2,
+   "beat_strength": 0.486,
+   "rms": 0.316,
+   "excerpt": "musica/techno/techno_279347.m4a",
+   "excerpt_start_s": 103.9,
+   "credito": "Cillek – «My Heart Is Burning Out INST» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287507",
+   "genre": "techno",
+   "fma_genres": [
+    "Techno"
+   ],
+   "page_genres": [
+    "Chiptune",
+    "Pop",
+    "Techno"
+   ],
+   "title": "4:10",
+   "artist": "A. Cooper",
+   "url": "https://freemusicarchive.org/music/a-cooper/1111/410/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 250,
+   "bpm": 120.2,
+   "beat_strength": 0.43,
+   "rms": 0.269,
+   "excerpt": "musica/techno/techno_287507.m4a",
+   "excerpt_start_s": 161.8,
+   "credito": "A. Cooper – «4:10» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270971",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Game",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/game-3/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 188,
+   "bpm": 126.0,
+   "beat_strength": 0.485,
+   "rms": 0.347,
+   "excerpt": "musica/house/house_270971.m4a",
+   "excerpt_start_s": 113.8,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270965",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Dj",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/dj/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 190,
+   "bpm": 126.0,
+   "beat_strength": 0.502,
+   "rms": 0.317,
+   "excerpt": "musica/house/house_270965.m4a",
+   "excerpt_start_s": 119.8,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270972",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Play House Music",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/play-house-music/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 188,
+   "bpm": 126.0,
+   "beat_strength": 0.604,
+   "rms": 0.339,
+   "excerpt": "musica/house/house_270972.m4a",
+   "excerpt_start_s": 115.8,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270967",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Tent",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/tent-1/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 192,
+   "bpm": 126.0,
+   "beat_strength": 0.389,
+   "rms": 0.438,
+   "excerpt": "musica/house/house_270967.m4a",
+   "excerpt_start_s": 113.8,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270973",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Near Me",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/near-me/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 192,
+   "bpm": 126.0,
+   "beat_strength": 0.563,
+   "rms": 0.374,
+   "excerpt": "musica/house/house_270973.m4a",
+   "excerpt_start_s": 115.8,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270968",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Song",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/song/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 219,
+   "bpm": 126.0,
+   "beat_strength": 0.316,
+   "rms": 0.302,
+   "excerpt": "musica/house/house_270968.m4a",
+   "excerpt_start_s": 30.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270970",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "For Girls",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/for-girls/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 188,
+   "bpm": 126.0,
+   "beat_strength": 0.396,
+   "rms": 0.457,
+   "excerpt": "musica/house/house_270970.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270974",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Single",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/single-2/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 219,
+   "bpm": 123.0,
+   "beat_strength": 0.45,
+   "rms": 0.335,
+   "excerpt": "musica/house/house_270974.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270969",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "For Boys",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/songs-1/for-boys/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 188,
+   "bpm": 126.0,
+   "beat_strength": 0.45,
+   "rms": 0.363,
+   "excerpt": "musica/house/house_270969.m4a",
+   "excerpt_start_s": 113.8,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270959",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Music",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/music/music-4/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 108,
+   "bpm": 129.2,
+   "beat_strength": 0.795,
+   "rms": 0.41,
+   "excerpt": "musica/house/house_270959.m4a",
+   "excerpt_start_s": 34.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270964",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Indoor",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/music/indoor/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 246,
+   "bpm": 126.0,
+   "beat_strength": 0.678,
+   "rms": 0.437,
+   "excerpt": "musica/house/house_270964.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270961",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Square",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/music/square/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 130,
+   "bpm": 126.0,
+   "beat_strength": 0.51,
+   "rms": 0.486,
+   "excerpt": "musica/house/house_270961.m4a",
+   "excerpt_start_s": 49.9,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270958",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "DJ Play House",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/music/dj-play-house/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 130,
+   "bpm": 126.0,
+   "beat_strength": 0.63,
+   "rms": 0.372,
+   "excerpt": "musica/house/house_270958.m4a",
+   "excerpt_start_s": 24.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270963",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Meaning",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/music/meaning-1/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 106,
+   "bpm": 129.2,
+   "beat_strength": 0.666,
+   "rms": 0.313,
+   "excerpt": "musica/house/house_270963.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "270957",
+   "genre": "house",
+   "fma_genres": [
+    "House"
+   ],
+   "page_genres": [
+    "House",
+    "Instrumental"
+   ],
+   "title": "Toys",
+   "artist": "Play House",
+   "url": "https://freemusicarchive.org/music/play-house/music/toys/",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "dur_s": 223,
+   "bpm": 126.0,
+   "beat_strength": 0.378,
+   "rms": 0.52,
+   "excerpt": "musica/house/house_270957.m4a",
+   "excerpt_start_s": 22.0,
+   "credito": null,
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287893",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental"
+   ],
+   "title": "Pocket Full of Sunshine",
+   "artist": "Veslair music",
+   "url": "https://freemusicarchive.org/music/veslair-music/background-stories/pocket-full-of-sunshine/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 162,
+   "bpm": 107.7,
+   "beat_strength": 0.179,
+   "rms": 0.301,
+   "excerpt": "musica/funk/funk_287893.m4a",
+   "excerpt_start_s": 87.9,
+   "credito": "Veslair music – «Pocket Full of Sunshine» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287900",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental"
+   ],
+   "title": "Brass on the Boardwalk",
+   "artist": "Veslair music",
+   "url": "https://freemusicarchive.org/music/veslair-music/background-stories/brass-on-the-boardwalk/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 174,
+   "bpm": 114.8,
+   "beat_strength": 0.211,
+   "rms": 0.289,
+   "excerpt": "musica/funk/funk_287900.m4a",
+   "excerpt_start_s": 42.0,
+   "credito": "Veslair music – «Brass on the Boardwalk» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "287847",
+   "genre": "funk",
+   "fma_genres": [
+    "Funk"
+   ],
+   "page_genres": [
+    "Funk",
+    "Instrumental"
+   ],
+   "title": "Sunny Side Groove",
+   "artist": "Veslair music",
+   "url": "https://freemusicarchive.org/music/veslair-music/everyday-frames/sunny-side-groove/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 177,
+   "bpm": 112.3,
+   "beat_strength": 0.365,
+   "rms": 0.266,
+   "excerpt": "musica/funk/funk_287847.m4a",
+   "excerpt_start_s": 30.0,
+   "credito": "Veslair music – «Sunny Side Groove» (CC BY 4.0)",
+   "fuente": "Free Music Archive"
+  },
+  {
+   "id": "ia_shoki005g_1",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "China Butique",
+   "artist": "Artem Folevski",
+   "url": "https://archive.org/details/shoki005g",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 439,
+   "bpm": 129.2,
+   "beat_strength": 0.333,
+   "rms": 0.238,
+   "excerpt": "musica/techno/techno_ia_shoki005g_1.m4a",
+   "excerpt_start_s": 365.5,
+   "credito": "Artem Folevski – «China Butique» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_shoki005g_4",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "Welcome (Remix)",
+   "artist": "DJ Gaty Lopez",
+   "url": "https://archive.org/details/shoki005g",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 447,
+   "bpm": 126.0,
+   "beat_strength": 0.407,
+   "rms": 0.191,
+   "excerpt": "musica/techno/techno_ia_shoki005g_4.m4a",
+   "excerpt_start_s": 267.6,
+   "credito": "DJ Gaty Lopez – «Welcome (Remix)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound88_1",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "dakophazer",
+   "artist": "dako loop orchestra",
+   "url": "https://archive.org/details/unfound88",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 293,
+   "bpm": 120.2,
+   "beat_strength": 0.543,
+   "rms": 0.329,
+   "excerpt": "musica/house/house_ia_unfound88_1.m4a",
+   "excerpt_start_s": 46.0,
+   "credito": "dako loop orchestra – «dakophazer» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound88_2",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "everyman",
+   "artist": "fall apart",
+   "url": "https://archive.org/details/unfound88",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 432,
+   "bpm": 126.0,
+   "beat_strength": 0.226,
+   "rms": 0.376,
+   "excerpt": "musica/house/house_ia_unfound88_2.m4a",
+   "excerpt_start_s": 55.9,
+   "credito": "fall apart – «everyman» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound88_4",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "aestate",
+   "artist": "klaus pp & sloxxx",
+   "url": "https://archive.org/details/unfound88",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 409,
+   "bpm": 120.2,
+   "beat_strength": 0.347,
+   "rms": 0.328,
+   "excerpt": "musica/house/house_ia_unfound88_4.m4a",
+   "excerpt_start_s": 139.8,
+   "credito": "klaus pp & sloxxx – «aestate» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound53_1",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "wrist watch",
+   "artist": "raymundo mendoza",
+   "url": "https://archive.org/details/unfound53",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 322,
+   "bpm": 120.2,
+   "beat_strength": 0.763,
+   "rms": 0.336,
+   "excerpt": "musica/techno/techno_ia_unfound53_1.m4a",
+   "excerpt_start_s": 143.8,
+   "credito": "raymundo mendoza – «wrist watch» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound53_2",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "toodaze",
+   "artist": "raymundo mendoza",
+   "url": "https://archive.org/details/unfound53",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 330,
+   "bpm": 120.2,
+   "beat_strength": 0.935,
+   "rms": 0.302,
+   "excerpt": "musica/techno/techno_ia_unfound53_2.m4a",
+   "excerpt_start_s": 147.8,
+   "credito": "raymundo mendoza – «toodaze» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound53_3",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "we lift offd",
+   "artist": "raymundo mendoza",
+   "url": "https://archive.org/details/unfound53",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 402,
+   "bpm": 114.8,
+   "beat_strength": 0.707,
+   "rms": 0.331,
+   "excerpt": "musica/techno/techno_ia_unfound53_3.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "raymundo mendoza – «we lift offd» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound53_4",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "last march",
+   "artist": "raymundo mendoza",
+   "url": "https://archive.org/details/unfound53",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 410,
+   "bpm": 120.2,
+   "beat_strength": 0.856,
+   "rms": 0.293,
+   "excerpt": "musica/techno/techno_ia_unfound53_4.m4a",
+   "excerpt_start_s": 255.6,
+   "credito": "raymundo mendoza – «last march» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound53_5",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "reaching",
+   "artist": "raymundo mendoza",
+   "url": "https://archive.org/details/unfound53",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 325,
+   "bpm": 123.0,
+   "beat_strength": 0.38,
+   "rms": 0.33,
+   "excerpt": "musica/techno/techno_ia_unfound53_5.m4a",
+   "excerpt_start_s": 99.9,
+   "credito": "raymundo mendoza – «reaching» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound91_2",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "eat space with forced headroom",
+   "artist": "jukka-pekka kervinen",
+   "url": "https://archive.org/details/unfound91",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 290,
+   "bpm": 120.2,
+   "beat_strength": 0.492,
+   "rms": 0.401,
+   "excerpt": "musica/techno/techno_ia_unfound91_2.m4a",
+   "excerpt_start_s": 161.8,
+   "credito": "jukka-pekka kervinen – «eat space with forced headroom» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound91_3",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "quite mutual",
+   "artist": "jukka-pekka kervinen",
+   "url": "https://archive.org/details/unfound91",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 377,
+   "bpm": 117.5,
+   "beat_strength": 0.567,
+   "rms": 0.372,
+   "excerpt": "musica/techno/techno_ia_unfound91_3.m4a",
+   "excerpt_start_s": 131.8,
+   "credito": "jukka-pekka kervinen – «quite mutual» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_unfound91_4",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "pepper azalea",
+   "artist": "jukka-pekka kervinen",
+   "url": "https://archive.org/details/unfound91",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 335,
+   "bpm": 120.2,
+   "beat_strength": 0.328,
+   "rms": 0.479,
+   "excerpt": "musica/techno/techno_ia_unfound91_4.m4a",
+   "excerpt_start_s": 227.7,
+   "credito": "jukka-pekka kervinen – «pepper azalea» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_mt007_4",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "Observatory One",
+   "artist": "Softspace",
+   "url": "https://archive.org/details/mt007",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 512,
+   "bpm": 147.7,
+   "beat_strength": 0.287,
+   "rms": 0.211,
+   "excerpt": "musica/techno/techno_ia_mt007_4.m4a",
+   "excerpt_start_s": 185.7,
+   "credito": "Softspace – «Observatory One» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_mt007_5",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "Sun",
+   "artist": "Softspace",
+   "url": "https://archive.org/details/mt007",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 168,
+   "bpm": 120.2,
+   "beat_strength": 0.273,
+   "rms": 0.225,
+   "excerpt": "musica/techno/techno_ia_mt007_5.m4a",
+   "excerpt_start_s": 28.0,
+   "credito": "Softspace – «Sun» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_mt006_1",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "Nein Absolut Nicht",
+   "artist": "Doc",
+   "url": "https://archive.org/details/mt006",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 231,
+   "bpm": 120.2,
+   "beat_strength": 0.279,
+   "rms": 0.275,
+   "excerpt": "musica/techno/techno_ia_mt006_1.m4a",
+   "excerpt_start_s": 101.9,
+   "credito": "Doc – «Nein Absolut Nicht» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_EM8_3",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "Visible Regions",
+   "artist": "Igor O. Vlasov",
+   "url": "https://archive.org/details/EM8",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 254,
+   "bpm": 129.2,
+   "beat_strength": 0.219,
+   "rms": 0.397,
+   "excerpt": "musica/techno/techno_ia_EM8_3.m4a",
+   "excerpt_start_s": 181.7,
+   "credito": "Igor O. Vlasov – «Visible Regions» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_EM8_5",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "Something form Old school",
+   "artist": "Igor O. Vlasov",
+   "url": "https://archive.org/details/EM8",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 430,
+   "bpm": 126.0,
+   "beat_strength": 0.617,
+   "rms": 0.251,
+   "excerpt": "musica/techno/techno_ia_EM8_5.m4a",
+   "excerpt_start_s": 75.9,
+   "credito": "Igor O. Vlasov – «Something form Old school» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop016_1",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Nine Sacred Bugs B3",
+   "artist": "Bobsan",
+   "url": "https://archive.org/details/stroboskop016",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 218,
+   "bpm": 126.0,
+   "beat_strength": 0.318,
+   "rms": 0.305,
+   "excerpt": "musica/electro/electro_ia_stroboskop016_1.m4a",
+   "excerpt_start_s": 61.9,
+   "credito": "Bobsan – «Nine Sacred Bugs B3» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop016_2",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Empty Room Vinyl Version Bonus Track",
+   "artist": "Damolh33",
+   "url": "https://archive.org/details/stroboskop016",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 220,
+   "bpm": 123.0,
+   "beat_strength": 0.66,
+   "rms": 0.385,
+   "excerpt": "musica/electro/electro_ia_stroboskop016_2.m4a",
+   "excerpt_start_s": 32.0,
+   "credito": "Damolh33 – «Empty Room Vinyl Version Bonus Track» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop016_4",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Musicca Slovaca On Acid B5",
+   "artist": "FSOP",
+   "url": "https://archive.org/details/stroboskop016",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 214,
+   "bpm": 129.2,
+   "beat_strength": 0.651,
+   "rms": 0.234,
+   "excerpt": "musica/electro/electro_ia_stroboskop016_4.m4a",
+   "excerpt_start_s": 137.8,
+   "credito": "FSOP – «Musicca Slovaca On Acid B5» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop017_1",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Let Us Do It Just Like Júlia Hečková",
+   "artist": "Future Sound Of Petrzalka",
+   "url": "https://archive.org/details/stroboskop017",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 311,
+   "bpm": 129.2,
+   "beat_strength": 0.275,
+   "rms": 0.472,
+   "excerpt": "musica/electro/electro_ia_stroboskop017_1.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "Future Sound Of Petrzalka – «Let Us Do It Just Like Júlia Hečková» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop017_2",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Let Us Do It Just Like Júlia Hečková (Bad Mojo Remix)",
+   "artist": "Future Sound Of Petrzalka",
+   "url": "https://archive.org/details/stroboskop017",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 326,
+   "bpm": 129.2,
+   "beat_strength": 0.324,
+   "rms": 0.378,
+   "excerpt": "musica/electro/electro_ia_stroboskop017_2.m4a",
+   "excerpt_start_s": 237.7,
+   "credito": "Future Sound Of Petrzalka – «Let Us Do It Just Like Júlia Hečková (Bad Mojo Remix)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop017_3",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Let Us Do It Just Like Júlia Hečková (United Gameboys Of Bratislava & Ejka Remix)",
+   "artist": "Future Sound Of Petrzalka",
+   "url": "https://archive.org/details/stroboskop017",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 158,
+   "bpm": 136.0,
+   "beat_strength": 0.321,
+   "rms": 0.453,
+   "excerpt": "musica/electro/electro_ia_stroboskop017_3.m4a",
+   "excerpt_start_s": 85.9,
+   "credito": "Future Sound Of Petrzalka – «Let Us Do It Just Like Júlia Hečková (United Gameboys Of Bratislava & Ejka Remix)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop017_4",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Let Us Do It Just Like Júlia Hečková (VEIT B Remix)",
+   "artist": "Future Sound Of Petrzalka",
+   "url": "https://archive.org/details/stroboskop017",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 355,
+   "bpm": 129.2,
+   "beat_strength": 0.647,
+   "rms": 0.389,
+   "excerpt": "musica/electro/electro_ia_stroboskop017_4.m4a",
+   "excerpt_start_s": 121.8,
+   "credito": "Future Sound Of Petrzalka – «Let Us Do It Just Like Júlia Hečková (VEIT B Remix)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop029_5",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Linchpin",
+   "artist": "A5 Stroon",
+   "url": "https://archive.org/details/stroboskop029",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 229,
+   "bpm": 126.0,
+   "beat_strength": 0.641,
+   "rms": 0.287,
+   "excerpt": "musica/electro/electro_ia_stroboskop029_5.m4a",
+   "excerpt_start_s": 121.8,
+   "credito": "A5 Stroon – «Linchpin» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop032_1",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Zranik",
+   "artist": "Minuch",
+   "url": "https://archive.org/details/stroboskop032",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 208,
+   "bpm": 126.0,
+   "beat_strength": 0.454,
+   "rms": 0.342,
+   "excerpt": "musica/electro/electro_ia_stroboskop032_1.m4a",
+   "excerpt_start_s": 99.9,
+   "credito": "Minuch – «Zranik» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop032_2",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Zranik Le Flouriste Remix",
+   "artist": "Minuch",
+   "url": "https://archive.org/details/stroboskop032",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 392,
+   "bpm": 120.2,
+   "beat_strength": 0.282,
+   "rms": 0.431,
+   "excerpt": "musica/electro/electro_ia_stroboskop032_2.m4a",
+   "excerpt_start_s": 165.8,
+   "credito": "Minuch – «Zranik Le Flouriste Remix» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop032_3",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Pachohib",
+   "artist": "Minuch",
+   "url": "https://archive.org/details/stroboskop032",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 232,
+   "bpm": 126.0,
+   "beat_strength": 0.562,
+   "rms": 0.455,
+   "excerpt": "musica/electro/electro_ia_stroboskop032_3.m4a",
+   "excerpt_start_s": 159.8,
+   "credito": "Minuch – «Pachohib» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop032_4",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Pachohib Makkatu Raw Flash Remix",
+   "artist": "Minuch",
+   "url": "https://archive.org/details/stroboskop032",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 324,
+   "bpm": 129.2,
+   "beat_strength": 0.374,
+   "rms": 0.45,
+   "excerpt": "musica/electro/electro_ia_stroboskop032_4.m4a",
+   "excerpt_start_s": 245.6,
+   "credito": "Minuch – «Pachohib Makkatu Raw Flash Remix» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop032_5",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Trieskove obrabanie",
+   "artist": "Minuch",
+   "url": "https://archive.org/details/stroboskop032",
+   "license": "CC BY 4.0",
+   "license_url": "http://creativecommons.org/licenses/by/4.0/",
+   "dur_s": 228,
+   "bpm": 120.2,
+   "beat_strength": 0.242,
+   "rms": 0.402,
+   "excerpt": "musica/electro/electro_ia_stroboskop032_5.m4a",
+   "excerpt_start_s": 139.8,
+   "credito": "Minuch – «Trieskove obrabanie» (CC BY 4.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop-label004_2",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Inter Hotel (Craquetone Remix)",
+   "artist": "Acidko & Martinka",
+   "url": "https://archive.org/details/stroboskop-label004",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 272,
+   "bpm": 129.2,
+   "beat_strength": 0.265,
+   "rms": 0.294,
+   "excerpt": "musica/electro/electro_ia_stroboskop-label004_2.m4a",
+   "excerpt_start_s": 61.9,
+   "credito": "Acidko & Martinka – «Inter Hotel (Craquetone Remix)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_stroboskop-label004_4",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Inter Hotel (original version 1&2)",
+   "artist": "Acidko & Martinka",
+   "url": "https://archive.org/details/stroboskop-label004",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 227,
+   "bpm": 129.2,
+   "beat_strength": 0.326,
+   "rms": 0.202,
+   "excerpt": "musica/electro/electro_ia_stroboskop-label004_4.m4a",
+   "excerpt_start_s": 24.0,
+   "credito": "Acidko & Martinka – «Inter Hotel (original version 1&2)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp177_1",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "House music is the answer",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp177",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 393,
+   "bpm": 126.0,
+   "beat_strength": 0.491,
+   "rms": 0.425,
+   "excerpt": "musica/disco/disco_ia_onmp177_1.m4a",
+   "excerpt_start_s": 321.5,
+   "credito": "Oilboy's aftersun – «House music is the answer» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp177_2",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Lust",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp177",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 401,
+   "bpm": 129.2,
+   "beat_strength": 0.388,
+   "rms": 0.406,
+   "excerpt": "musica/disco/disco_ia_onmp177_2.m4a",
+   "excerpt_start_s": 261.6,
+   "credito": "Oilboy's aftersun – «Lust» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp177_3",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Beat control",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp177",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 406,
+   "bpm": 126.0,
+   "beat_strength": 0.328,
+   "rms": 0.458,
+   "excerpt": "musica/disco/disco_ia_onmp177_3.m4a",
+   "excerpt_start_s": 171.8,
+   "credito": "Oilboy's aftersun – «Beat control» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp177_4",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Discobeat",
+   "artist": "Oilboy's aftersun vs Mr.DeVo!",
+   "url": "https://archive.org/details/onmp177",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 442,
+   "bpm": 129.2,
+   "beat_strength": 0.315,
+   "rms": 0.513,
+   "excerpt": "musica/disco/disco_ia_onmp177_4.m4a",
+   "excerpt_start_s": 53.9,
+   "credito": "Oilboy's aftersun vs Mr.DeVo! – «Discobeat» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp177_5",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Don't interfere",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp177",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 369,
+   "bpm": 129.2,
+   "beat_strength": 0.271,
+   "rms": 0.352,
+   "excerpt": "musica/disco/disco_ia_onmp177_5.m4a",
+   "excerpt_start_s": 237.7,
+   "credito": "Oilboy's aftersun – «Don't interfere» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp204_1",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "A connection",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp204",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 473,
+   "bpm": 129.2,
+   "beat_strength": 0.235,
+   "rms": 0.485,
+   "excerpt": "musica/disco/disco_ia_onmp204_1.m4a",
+   "excerpt_start_s": 385.4,
+   "credito": "Oilboy's aftersun – «A connection» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp204_2",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Just move that mountain",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp204",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 415,
+   "bpm": 126.0,
+   "beat_strength": 0.322,
+   "rms": 0.389,
+   "excerpt": "musica/disco/disco_ia_onmp204_2.m4a",
+   "excerpt_start_s": 49.9,
+   "credito": "Oilboy's aftersun – «Just move that mountain» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp204_5",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Fine",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp204",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 468,
+   "bpm": 126.0,
+   "beat_strength": 0.521,
+   "rms": 0.372,
+   "excerpt": "musica/disco/disco_ia_onmp204_5.m4a",
+   "excerpt_start_s": 95.9,
+   "credito": "Oilboy's aftersun – «Fine» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp152_1",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Shake it, don't break it",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp152",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 434,
+   "bpm": 129.2,
+   "beat_strength": 0.335,
+   "rms": 0.305,
+   "excerpt": "musica/disco/disco_ia_onmp152_1.m4a",
+   "excerpt_start_s": 309.5,
+   "credito": "Oilboy's aftersun – «Shake it, don't break it» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp152_2",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Do I need U ?",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp152",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 384,
+   "bpm": 129.2,
+   "beat_strength": 0.475,
+   "rms": 0.384,
+   "excerpt": "musica/disco/disco_ia_onmp152_2.m4a",
+   "excerpt_start_s": 163.8,
+   "credito": "Oilboy's aftersun – «Do I need U ?» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp152_4",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Do it to me",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp152",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 443,
+   "bpm": 129.2,
+   "beat_strength": 0.443,
+   "rms": 0.287,
+   "excerpt": "musica/disco/disco_ia_onmp152_4.m4a",
+   "excerpt_start_s": 265.6,
+   "credito": "Oilboy's aftersun – «Do it to me» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp152_5",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Insane",
+   "artist": "Oilboy's aftersun",
+   "url": "https://archive.org/details/onmp152",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 375,
+   "bpm": 129.2,
+   "beat_strength": 0.353,
+   "rms": 0.386,
+   "excerpt": "musica/disco/disco_ia_onmp152_5.m4a",
+   "excerpt_start_s": 181.7,
+   "credito": "Oilboy's aftersun – «Insane» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp164_1",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Go deeper",
+   "artist": "Zinoeki",
+   "url": "https://archive.org/details/onmp164",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 270,
+   "bpm": 129.2,
+   "beat_strength": 0.336,
+   "rms": 0.357,
+   "excerpt": "musica/disco/disco_ia_onmp164_1.m4a",
+   "excerpt_start_s": 121.8,
+   "credito": "Zinoeki – «Go deeper» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp164_4",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Jingo",
+   "artist": "Zinoeki",
+   "url": "https://archive.org/details/onmp164",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 432,
+   "bpm": 126.0,
+   "beat_strength": 0.432,
+   "rms": 0.312,
+   "excerpt": "musica/disco/disco_ia_onmp164_4.m4a",
+   "excerpt_start_s": 313.5,
+   "credito": "Zinoeki – «Jingo» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_onmp164_5",
+   "genre": "disco",
+   "fma_genres": [
+    "disco"
+   ],
+   "page_genres": [
+    "disco"
+   ],
+   "title": "Love 4 U(Zinoeki remix)",
+   "artist": "Natashas",
+   "url": "https://archive.org/details/onmp164",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 259,
+   "bpm": 126.0,
+   "beat_strength": 0.388,
+   "rms": 0.269,
+   "excerpt": "musica/disco/disco_ia_onmp164_5.m4a",
+   "excerpt_start_s": 171.8,
+   "credito": "Natashas – «Love 4 U(Zinoeki remix)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_tou269_1",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "Itchy And Scratchy",
+   "artist": "Beat Doctor",
+   "url": "https://archive.org/details/tou269",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 344,
+   "bpm": 123.0,
+   "beat_strength": 0.429,
+   "rms": 0.343,
+   "excerpt": "musica/house/house_ia_tou269_1.m4a",
+   "excerpt_start_s": 163.8,
+   "credito": "Beat Doctor – «Itchy And Scratchy» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_tou255_1",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "Tribal Echo (JMD remake)",
+   "artist": "DJ Rise",
+   "url": "https://archive.org/details/tou255",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 452,
+   "bpm": 136.0,
+   "beat_strength": 0.339,
+   "rms": 0.254,
+   "excerpt": "musica/house/house_ia_tou255_1.m4a",
+   "excerpt_start_s": 311.5,
+   "credito": "DJ Rise – «Tribal Echo (JMD remake)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_tou255_2",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "House Trancefusion (Beat Doctor remix)",
+   "artist": "Risey",
+   "url": "https://archive.org/details/tou255",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 390,
+   "bpm": 132.5,
+   "beat_strength": 0.654,
+   "rms": 0.254,
+   "excerpt": "musica/house/house_ia_tou255_2.m4a",
+   "excerpt_start_s": 217.7,
+   "credito": "Risey – «House Trancefusion (Beat Doctor remix)» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_gargan059VladAntonenko-Groove_1",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "Deep Groove",
+   "artist": "Vlad Antonenko",
+   "url": "https://archive.org/details/gargan059VladAntonenko-Groove",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 489,
+   "bpm": 129.2,
+   "beat_strength": 0.519,
+   "rms": 0.175,
+   "excerpt": "musica/house/house_ia_gargan059VladAntonenko-Groove_1.m4a",
+   "excerpt_start_s": 71.9,
+   "credito": "Vlad Antonenko – «Deep Groove» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_gargan059VladAntonenko-Groove_2",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "Dance Groove",
+   "artist": "Vlad Antonenko",
+   "url": "https://archive.org/details/gargan059VladAntonenko-Groove",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 430,
+   "bpm": 129.2,
+   "beat_strength": 0.784,
+   "rms": 0.129,
+   "excerpt": "musica/house/house_ia_gargan059VladAntonenko-Groove_2.m4a",
+   "excerpt_start_s": 207.7,
+   "credito": "Vlad Antonenko – «Dance Groove» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_gargan059VladAntonenko-Groove_3",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "Night Groove",
+   "artist": "Vlad Antonenko",
+   "url": "https://archive.org/details/gargan059VladAntonenko-Groove",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 310,
+   "bpm": 123.0,
+   "beat_strength": 0.52,
+   "rms": 0.338,
+   "excerpt": "musica/house/house_ia_gargan059VladAntonenko-Groove_3.m4a",
+   "excerpt_start_s": 201.7,
+   "credito": "Vlad Antonenko – «Night Groove» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_Knowsur-NanaWodori_2",
+   "genre": "house",
+   "fma_genres": [
+    "house"
+   ],
+   "page_genres": [
+    "house"
+   ],
+   "title": "OUCHI",
+   "artist": "knowsur",
+   "url": "https://archive.org/details/Knowsur-NanaWodori",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 153,
+   "bpm": 129.2,
+   "beat_strength": 0.231,
+   "rms": 0.521,
+   "excerpt": "musica/house/house_ia_Knowsur-NanaWodori_2.m4a",
+   "excerpt_start_s": 24.0,
+   "credito": "knowsur – «OUCHI» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_acediamusic038_1",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "endemärz",
+   "artist": "Florian Filsinger",
+   "url": "https://archive.org/details/acediamusic038",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 439,
+   "bpm": 129.2,
+   "beat_strength": 0.375,
+   "rms": 0.417,
+   "excerpt": "musica/electro/electro_ia_acediamusic038_1.m4a",
+   "excerpt_start_s": 207.7,
+   "credito": "Florian Filsinger – «endemärz» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_acediamusic038_4",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "mal null",
+   "artist": "Florian Filsinger",
+   "url": "https://archive.org/details/acediamusic038",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 254,
+   "bpm": 120.2,
+   "beat_strength": 0.641,
+   "rms": 0.437,
+   "excerpt": "musica/electro/electro_ia_acediamusic038_4.m4a",
+   "excerpt_start_s": 137.8,
+   "credito": "Florian Filsinger – «mal null» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_ndn025_2",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "aurora",
+   "artist": "XU",
+   "url": "https://archive.org/details/ndn025",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 258,
+   "bpm": 120.2,
+   "beat_strength": 0.292,
+   "rms": 0.216,
+   "excerpt": "musica/electro/electro_ia_ndn025_2.m4a",
+   "excerpt_start_s": 151.8,
+   "credito": "XU – «aurora» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_ndn025_5",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "alderholmen",
+   "artist": "XU",
+   "url": "https://archive.org/details/ndn025",
+   "license": "CC BY 2.5",
+   "license_url": "http://creativecommons.org/licenses/by/2.5/",
+   "dur_s": 514,
+   "bpm": 114.8,
+   "beat_strength": 0.665,
+   "rms": 0.196,
+   "excerpt": "musica/electro/electro_ia_ndn025_5.m4a",
+   "excerpt_start_s": 161.8,
+   "credito": "XU – «alderholmen» (CC BY 2.5)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_Rtsw2SecondStrike_1",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "alex w - cyber body vadz edit",
+   "artist": "alex w.",
+   "url": "https://archive.org/details/Rtsw2SecondStrike",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 265,
+   "bpm": 147.7,
+   "beat_strength": 0.373,
+   "rms": 0.389,
+   "excerpt": "musica/techno/techno_ia_Rtsw2SecondStrike_1.m4a",
+   "excerpt_start_s": 103.9,
+   "credito": "alex w. – «alex w - cyber body vadz edit» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_Rtsw2SecondStrike_2",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "bass line on rimsky-korsakov",
+   "artist": "mass fatality",
+   "url": "https://archive.org/details/Rtsw2SecondStrike",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 241,
+   "bpm": 139.7,
+   "beat_strength": 0.749,
+   "rms": 0.396,
+   "excerpt": "musica/techno/techno_ia_Rtsw2SecondStrike_2.m4a",
+   "excerpt_start_s": 20.0,
+   "credito": "mass fatality – «bass line on rimsky-korsakov» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_Rtsw2SecondStrike_3",
+   "genre": "techno",
+   "fma_genres": [
+    "techno"
+   ],
+   "page_genres": [
+    "techno"
+   ],
+   "title": "e+a",
+   "artist": "vadz",
+   "url": "https://archive.org/details/Rtsw2SecondStrike",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 296,
+   "bpm": 132.5,
+   "beat_strength": 0.299,
+   "rms": 0.341,
+   "excerpt": "musica/techno/techno_ia_Rtsw2SecondStrike_3.m4a",
+   "excerpt_start_s": 105.9,
+   "credito": "vadz – «e+a» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_ER48idiosyncratic_1",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Perspex Storm... Zero Exponentiation ~nullity~",
+   "artist": "Adhesion",
+   "url": "https://archive.org/details/ER48idiosyncratic",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 246,
+   "bpm": 139.7,
+   "beat_strength": 0.32,
+   "rms": 0.317,
+   "excerpt": "musica/electro/electro_ia_ER48idiosyncratic_1.m4a",
+   "excerpt_start_s": 169.8,
+   "credito": "Adhesion – «Perspex Storm... Zero Exponentiation ~nullity~» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  },
+  {
+   "id": "ia_ER48idiosyncratic_4",
+   "genre": "electro",
+   "fma_genres": [
+    "electro"
+   ],
+   "page_genres": [
+    "electro"
+   ],
+   "title": "Lying Softly, Gray Shore",
+   "artist": "Adhesion",
+   "url": "https://archive.org/details/ER48idiosyncratic",
+   "license": "CC BY 3.0",
+   "license_url": "http://creativecommons.org/licenses/by/3.0/",
+   "dur_s": 158,
+   "bpm": 132.5,
+   "beat_strength": 0.219,
+   "rms": 0.196,
+   "excerpt": "musica/electro/electro_ia_ER48idiosyncratic_4.m4a",
+   "excerpt_start_s": 32.0,
+   "credito": "Adhesion – «Lying Softly, Gray Shore» (CC BY 3.0)",
+   "fuente": "Internet Archive"
+  }
+ ]
+}

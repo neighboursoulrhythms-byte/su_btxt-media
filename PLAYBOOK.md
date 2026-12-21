@@ -37,18 +37,25 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 ## 5. Semana tipo
 | Día | Feed (hora) | Formato |
 |---|---|---|
-| Lun | 19:30 | Reel (lo que dejó el finde / noticia de la semana) |
+| Lun | 19:30 | Reel con la música de Diego (lo que dejó el finde / noticia de la semana) |
 | Mar | 19:30 | **ÍNDICE su_btxt** (informe con datos propios, carrusel corto o reel de datos). Obligatorio 1 por semana |
-| Mié | 19:30 | Reel (artista que viene, historia en 20 s) |
+| Mié | 19:30 | Reel con música nuestra (artista que viene, historia en 20 s) |
 | Jue | 18:30 | LA AGENDA del finde (carrusel corto Madrid + Barcelona) |
-| Vie | 19:30 | Reel (discos de la semana / previa) |
+| Vie | 19:30 | Reel con la música de Diego (discos de la semana / previa) |
 | Sáb | 13:00 | Foto única o carrusel de fotos |
-| Dom | 13:00 | Reel o lista guardable |
+| Dom | 13:00 | Reel con música nuestra o lista guardable |
 
-## 6. Reels y música
-- La API no permite audio con licencia ni elegir canciones de la biblioteca de Instagram. Mientras Metricool esté desconectado, el reel sale con una base original de su_btxt.
-- **Música distinta en cada reel (Diego, 20/12: «no pongas siempre esa música, es horrible; algo más techno»).** Prohibido el beat único de `reels2.make_audio`. Usar `engine/techno.py` → `make_track(wav, duración)`: techno de verdad (dub, rumble, acid o perc), con estilo, tempo, tonalidad y patrones nuevos cada vez, nunca el mismo estilo dos reels seguidos; queda apuntado en `reels/musica_usada.json`. Anotar estilo y semilla en published.json («audio»). Mandar siempre el .mp4 a Diego por si quiere ponerle una canción de la app con «Reemplazar audio».
-- Con Metricool reconectado: reels en modo «notificación» (autoPublish false). A Diego le llega un aviso al móvil, abre Instagram con el vídeo y el copy listos, elige música y publica. Un minuto.
+## 6. Reels y música (Diego, 20-21/12)
+- La API no deja poner canciones con licencia ni elegir de la biblioteca de Instagram, y un reel publicado por la API **no deja cambiar el audio después**. Por eso hay dos tipos de reel.
+- **Rotación semanal (4 reels):**
+  - **Lun y vie: reel «con tu música».** No lo publicamos nosotros. A la hora del post, el recordatorio manda a Diego un PushNotification (le llega al móvil y al correo) con el enlace directo al .mp4 (raw de GitHub) y el copy entero para copiar y pegar. Él lo guarda, lo sube desde Instagram, elige la canción y publica. No hace falta que entre en Claude ni que dé OK. Se renderiza **sin música** (o con la base de techno.py solo como guía, avisando de que la cambie) y en published.json queda como «pendiente Diego»; el día siguiente se comprueba con Windsor si salió y se anota el id.
+  - **Mié y dom: reel con música nuestra**, publicado automático. Alternar: un tema real con licencia libre de `musica/` (engine/musica.py) y una base propia de `engine/techno.py`.
+  - Si Metricool se reconecta: los reels de Diego van por Metricool con autoPublish false (le llega la notificación de su app con vídeo y copy cargados; un toque).
+- **Música con licencia libre (`musica/index.json`, ~200 temas):** Free Music Archive e Internet Archive (netlabels), solo CC0 y CC BY. Nada de NC, ND ni SA. Nunca canciones con derechos sin licencia.
+  - **Encaje con el post:** techno (Mulero, Berghain, clubs de techno), house, electro/acid, disco, funk, soul o jazz según de qué hable la pieza. `musica.elegir("techno")` ya evita repetir tema o artista reciente; `musica.mezclar(video, pista, salida)`.
+  - **Sin crédito en el caption (Diego, 21/12).** Los CC BY exigen atribución: va en pequeño (22-24 px, gris) en el rótulo final del reel con `pista["credito"]`. Los CC0, sin nada.
+- **Bases propias (`engine/techno.py`):** techno variado (dub, rumble, acid, perc), nunca el mismo estilo dos veces seguidas; prohibido el beat único de `reels2.make_audio`.
+- Todo uso queda en `reels/musica_usada.json` y en el campo «audio» de published.json.
 
 ## 7. Banco de imágenes
 - Fuentes válidas: portadas y fotos de prensa de Discogs y RA (sin crédito, regla del 30/11), webs oficiales y presskits (con crédito), Wikimedia Commons, Unsplash y Pexels (con crédito del autor), banco de Diego (sin crédito).
