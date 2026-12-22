@@ -1,0 +1,4 @@
+niva.jpg: foto de perfil de Gerardo Niva en RA (static.ra.co/images/profiles/square/gerardoniva.jpg), prensa del artista.
+mondo.jpg: foto de la sala Mondo en RA (static.ra.co/images/clubs/lg/mac-3221(1)(1).jpg).
+slowclub.jpg: foto de Slow Club en RA (static.ra.co/images/clubs/lg/slowclubralargephoto.jpg).
+navider.jpg: foto de perfil de Navider en RA.

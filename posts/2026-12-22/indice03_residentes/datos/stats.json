@@ -1,0 +1,20 @@
+{
+ "filas_descargadas": 1107,
+ "fiestas_unicas": 1066,
+ "canceladas": 4,
+ "fiestas_validas": 1062,
+ "por_zona": {
+  "Madrid": 421,
+  "Barcelona": 554,
+  "Valencia": 80,
+  "Bilbao": 7
+ },
+ "con_artistas": 806,
+ "sin_artistas": 256,
+ "artistas": 1524,
+ "cinco_o_mas": 18,
+ "seis_o_mas": 10,
+ "consulta": "2026-12-22 ~08:15 Europe/Madrid, ra.co/graphql eventListings, areas 41/20/607/612, listingDate 2026-12-01..2026-12-31",
+ "unidad": "noche = fecha + sala distintas por artista",
+ "una_noche": 1201
+}
