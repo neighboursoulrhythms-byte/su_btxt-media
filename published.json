@@ -574,7 +574,7 @@
   },
   {
    "slug": "techno_hipnotico_beatport",
-   "status": "programado (recordatorio 19:30)",
+   "status": "publicado",
    "date": "2026-12-23T19:30",
    "format": "reel",
    "via": "windsor",
@@ -591,7 +591,8 @@
    "datos": "posts/2026-12-23/techno_hipnotico/datos/FUENTES.md",
    "tema": "Techno en España: los DJs españoles compran techno hipnótico en Beatport a 2,4 veces la media mundial y hard techno al doble. Techno frente a tech house en las fiestas de diciembre en Madrid y Barcelona.",
    "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, Bunkers, fue base propia). Beatport Globetracking 2026 + recuento propio RA dic Madrid/Barcelona: techno 271 vs tech house 89 de 716 fiestas con género. Vídeo del banco de Diego sin identificar sala.",
-   "trigger": "trig_01UW3eE48xhh54od3hF7zQnr"
+   "trigger": "trig_01UW3eE48xhh54od3hF7zQnr",
+   "id": "18135320905836729"
   }
  ]
 }
