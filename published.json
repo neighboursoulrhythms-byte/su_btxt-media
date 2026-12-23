@@ -571,6 +571,26 @@
    "trigger": "trig_01TdvDdcypqq3WGD3W1SsU5j",
    "note": "Índice Nº 03 (semana 21-27/12). Barrido completo RA GraphQL 22/12: 1.107 registros, 1.062 fiestas válidas en Madrid, Barcelona, Valencia y Bilbao (1-31/12). Top: Navider 11 noches (Slow Club), Gerardo Niva 9 (Mondo). Fotos de RA (perfil de Niva, salas).",
    "id": "18087188066734077"
+  },
+  {
+   "slug": "techno_hipnotico_beatport",
+   "status": "programado (recordatorio 19:30)",
+   "date": "2026-12-23T19:30",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-23/techno_hipnotico/su_btxt_techno_hipnotico_audio.mp4",
+   "cover": "posts/2026-12-23/techno_hipnotico/cover.jpg",
+   "caption": "posts/2026-12-23/captions/techno_hipnotico.txt",
+   "audio": "tema libre: Colorcast – «The song that never ends» (CC BY 4.0), crédito en rótulo final",
+   "tags": [
+    "beatport"
+   ],
+   "datos": "posts/2026-12-23/techno_hipnotico/datos/FUENTES.md",
+   "tema": "Techno en España: los DJs españoles compran techno hipnótico en Beatport a 2,4 veces la media mundial y hard techno al doble. Techno frente a tech house en las fiestas de diciembre en Madrid y Barcelona.",
+   "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, Bunkers, fue base propia). Beatport Globetracking 2026 + recuento propio RA dic Madrid/Barcelona: techno 271 vs tech house 89 de 716 fiestas con género. Vídeo del banco de Diego sin identificar sala."
   }
  ]
 }
