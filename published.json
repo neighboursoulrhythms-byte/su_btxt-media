@@ -593,6 +593,26 @@
    "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, Bunkers, fue base propia). Beatport Globetracking 2026 + recuento propio RA dic Madrid/Barcelona: techno 271 vs tech house 89 de 716 fiestas con género. Vídeo del banco de Diego sin identificar sala.",
    "trigger": "trig_01UW3eE48xhh54od3hF7zQnr",
    "id": "18135320905836729"
+  },
+  {
+   "slug": "la_agenda_24dic",
+   "status": "programado",
+   "date": "2026-12-24T18:30",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-24/agenda/s1-s7.jpg",
+   "caption": "posts/2026-12-24/captions/agenda.txt",
+   "tags": [
+    "john_talabot",
+    "cadavra.club",
+    "anfang.club",
+    "freddyk3614"
+   ],
+   "datos": "posts/2026-12-24/agenda/datos/fiestas_24-27dic_ra.csv",
+   "note": "LA AGENDA 24-27/12: 26 fiestas (13 Madrid + FClub Sonseca, 13 Barcelona). RA GraphQL 24/12 ~08:10: 72 fiestas únicas Madrid y 66 Barcelona del 24 al 27 (sin duplicados ni canceladas). Fuera: Bunkers (publicado 20/12), Slow Club (Índice 03), NITRO (fecha dudosa), elrow/LOOP. Portada DVS1 (prensa RA)."
   }
  ]
 }

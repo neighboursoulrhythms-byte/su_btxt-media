@@ -1,0 +1,1560 @@
+{
+ "2598074": {
+  "id": "2598074",
+  "title": "NITRO: Pergo + Tasuik B2B Atrâm + JAIROSKUN B2B Franklin S + Many more DJs",
+  "date": "2026-12-24T00:00:00.000",
+  "startTime": "2026-12-24T01:00:00.000",
+  "endTime": "2026-12-25T07:00:00.000",
+  "cost": "18",
+  "isTicketed": true,
+  "attending": 567,
+  "content": "",
+  "lineup": "<artist id=\"149843\">Pergo</artist> (Vinyl set)\n<artist id=\"152334\">Tasuik</artist> B2B <artist id=\"156337\">Atrâm</artist> \n<artist id=\"176004\">JAIROSKUN</artist> B2B <artist id=\"115032\">Franklin S</artist> \n<artist id=\"167487\">Venus de Milo</artist> B3B Atener B3B Sømmar\n<artist id=\"119276\">JRG</artist> B2B Garvía",
+  "images": [
+   {
+    "filename": "https://images.ra.co/5b695a8bbd897328ebe3f6c95734f42f110a61de.png"
+   },
+   {
+    "filename": "https://images.ra.co/e70649fc12b8c70bb9a712313b4e1f73c0225f3c.jpg"
+   }
+  ],
+  "venue": {
+   "name": "The Bassement",
+   "address": "C. de Galileo, 2628015 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Pergo",
+    "contentUrl": "/dj/pergo",
+    "image": "https://static.ra.co/images/profiles/square/pergo.jpg?dateUpdated=1729675829000"
+   },
+   {
+    "name": "Tasuik",
+    "contentUrl": "/dj/tasuik",
+    "image": "https://static.ra.co/images/profiles/square/tasuik.jpg?dateUpdated=1740140536000"
+   },
+   {
+    "name": "Atrâm",
+    "contentUrl": "/dj/atrâm",
+    "image": "https://static.ra.co/images/profiles/square/atrâm.jpg?dateUpdated=1737732797000"
+   },
+   {
+    "name": "JAIROSKUN",
+    "contentUrl": "/dj/jairoskun",
+    "image": "https://static.ra.co/images/profiles/square/jairoskun.jpg?dateUpdated=1770321508630"
+   },
+   {
+    "name": "Franklin S",
+    "contentUrl": "/dj/franklins",
+    "image": "https://static.ra.co/images/profiles/square/franklins.jpg?dateUpdated=1736995982000"
+   },
+   {
+    "name": "Venus de Milo",
+    "contentUrl": "/dj/venusdemilo",
+    "image": "https://static.ra.co/images/profiles/square/venusdemilo.jpg?dateUpdated=1753989447000"
+   },
+   {
+    "name": "JRG",
+    "contentUrl": "/dj/jrg-1",
+    "image": "https://static.ra.co/images/profiles/square/jrg-1.jpg?dateUpdated=1714151297000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Nitro Madrid"
+   },
+   {
+    "name": "The Bassement Club"
+   }
+  ]
+ },
+ "2574738": {
+  "id": "2574738",
+  "title": "Soundhall Aniversario",
+  "date": "2026-12-24T00:00:00.000",
+  "startTime": "2026-12-24T23:59:00.000",
+  "endTime": "2026-12-25T15:00:00.000",
+  "cost": "10",
+  "isTicketed": true,
+  "attending": 89,
+  "content": "Soundhall vuelve a LASOCIACIØN para celebrar su segundo aniversario con un encuentro entre las escenas de Berlín y Madrid.\n\nPara esta ocasión nos acompañan Beatrice y E2NMN, dos grandes artistas que llegan desde Berlín, junto a exuvia, figura destacada de la escena madrileña. Completan el cartel nuestros residentes K1000o, Redondo, Andrés López y Yiye, encargados de mantener el pulso y el sonido que nos une.\n\nGracias a todos los que nos han acompañado durante estos dos años: a quienes han bailado con nosotros, a los artistas que han compartido su música y a quienes han confiado en Soundhall desde el principio. Cada encuentro ha sido parte de lo que somos hoy.\n\nDos años de música, comunidad y baile. Nos vemos en la pista.",
+  "lineup": "Andres Lopez \n<artist id=\"106352\">Beatrice (DE)</artist> \n<artist id=\"178611\">exuvia</artist> \n<artist id=\"104107\">E2NMN</artist> \n<artist id=\"156275\">Redondoo</artist>\n<artist id=\"156332\">K1000o</artist> \n<artist id=\"169635\">Yiye</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/a861f9eee3936db224346d34994c9a90e46025b7.png"
+   },
+   {
+    "filename": "https://images.ra.co/eac56d81257dc21696bfff6df9d2ce88461e48c6.png"
+   }
+  ],
+  "venue": {
+   "name": "Lasociaciøn",
+   "address": "C. Gamonal, 5, 28031 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Beatrice (DE)",
+    "contentUrl": "/dj/beatrice-de",
+    "image": "https://static.ra.co/images/profiles/square/beatrice-de.jpg?dateUpdated=1773338662413"
+   },
+   {
+    "name": "exuvia",
+    "contentUrl": "/dj/exuvia",
+    "image": "https://static.ra.co/images/profiles/square/exuvia.jpg?dateUpdated=1772708598000"
+   },
+   {
+    "name": "E2NMN",
+    "contentUrl": "/dj/e2nmn",
+    "image": "https://static.ra.co/images/profiles/square/e2nmn.jpg?dateUpdated=1789544482017"
+   },
+   {
+    "name": "Redondoo",
+    "contentUrl": "/dj/redondoo",
+    "image": "https://static.ra.co/images/profiles/square/redondoo.jpg?dateUpdated=1737977734000"
+   },
+   {
+    "name": "K1000o",
+    "contentUrl": "/dj/k1000o",
+    "image": "https://static.ra.co/images/profiles/square/k1000o.jpg?dateUpdated=1744112980713"
+   },
+   {
+    "name": "Yiye",
+    "contentUrl": "/dj/yiye",
+    "image": "https://static.ra.co/images/profiles/square/yiye.jpg?dateUpdated=1758099479000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Soundhall Sessions"
+   }
+  ]
+ },
+ "2608972": {
+  "id": "2608972",
+  "title": "55b Christmas Eve",
+  "date": "2026-12-24T00:00:00.000",
+  "startTime": "2026-12-24T23:59:00.000",
+  "endTime": "2026-12-25T06:00:00.000",
+  "cost": "20€",
+  "isTicketed": false,
+  "attending": 4,
+  "content": "55b Christmas Eve.\n\n55b invites you to celebrate Christmas Eve with a special night in Madrid.\n\nInspired by the spirit of Studio 54, where music, style and freedom defined a generation, 55b brings you a night dedicated entirely to Disco, celebrating one of the most special nights of the year.\n\nFrom 23:59 until late, the room will move through a refined selection of classic and contemporary disco, turning Christmas Eve into a night to remember.\n\n+18\n\nMANDATORY DRESSCODE: elegant / chic / spectacular",
+  "lineup": "Toni Sax & Friends\n55b DJs",
+  "images": [
+   {
+    "filename": "https://images.ra.co/28c699bac2e83436bc0f20d27e42ac37f254056a.jpg"
+   }
+  ],
+  "venue": {
+   "name": "El Internacional",
+   "address": "Calle de Cedaceros, 11, 28014, Madrid, Spain",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [],
+  "promoters": []
+ },
+ "2612474": {
+  "id": "2612474",
+  "title": "FClub presents Nochebuena with DVS1",
+  "date": "2026-12-24T00:00:00.000",
+  "startTime": "2026-12-24T23:59:00.000",
+  "endTime": "2026-12-25T10:00:00.000",
+  "cost": "16€",
+  "isTicketed": false,
+  "attending": 1,
+  "content": "English\n\nOn December 24th, FClub welcomes DVS1 for a special Christmas Eve gathering at kilometre 96.\n\nOne of techno’s most respected figures, the Minneapolis-born movement’s key protagonist and longstanding Berghain resident brings his uncompromising approach to DJing to the heart of Castilla-La Mancha.\n\nJoining him are Ramiro López, Roll Dann, Luis MF, 2121 and Hervás GM, bringing together different generations and perspectives of Spain’s electronic music scene.\n\nWith extended opening hours stretching into Christmas morning, FClub celebrates one of the most significant dates on its calendar, rooted in over three decades of club culture.\n\nChristmas Eve at home. Kilometre 96.\n\nEspañol\n\nEl 24 de diciembre, FClub recibe a DVS1 para celebrar una de las noches más especiales del año en el kilómetro 96.\n\nFigura fundamental de la escena de Minneapolis, histórico residente de Berghain y uno de los nombres más respetados del techno mundial, DVS1 trae su inconfundible concepción del arte de mezclar al corazón de Castilla-La Mancha.\n\nLe acompañan Ramiro López, Roll Dann, Luis MF, 2121 y Hervás GM, reuniendo distintas generaciones y sensibilidades de la escena electrónica nacional.\n\nCon un horario ampliado que se prolongará hasta la mañana de Navidad, FClub celebra una de las citas más significativas de su calendario, respaldada por más de tres décadas de cultura de club.\n\nLa Nochebuena se celebra en casa. Kilómetro 96.",
+  "lineup": "<artist id=\"9311\">DVS1</artist> + <artist id=\"71914\">Roll Dann</artist> + <artist id=\"6993\">Ramiro Lopez</artist> + <artist id=\"23832\">Luis MF</artist> + 2121 + Hervas GM",
+  "images": [
+   {
+    "filename": "https://images.ra.co/0d275e162066ed753840a669c564dd0e06728cca.png"
+   }
+  ],
+  "venue": {
+   "name": "Fclub Sonseca (Toledo)",
+   "address": "Carretera Madrid Ciudad Real, Km 96, 45100 Sonseca, Toledo",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "DVS1",
+    "contentUrl": "/dj/dvs1",
+    "image": "https://static.ra.co/images/profiles/square/dvs1.jpg?dateUpdated=1761570041647"
+   },
+   {
+    "name": "Roll Dann",
+    "contentUrl": "/dj/rolldann",
+    "image": "https://static.ra.co/images/profiles/square/rolldann.jpg?dateUpdated=1758723916800"
+   },
+   {
+    "name": "Ramiro Lopez",
+    "contentUrl": "/dj/ramirolopez",
+    "image": "https://static.ra.co/images/profiles/square/ramirolopez.jpg?dateUpdated=1701426791000"
+   },
+   {
+    "name": "Luis MF",
+    "contentUrl": "/dj/luismf",
+    "image": "https://static.ra.co/images/profiles/luismf.jpg?dateUpdated=1415133570400"
+   }
+  ],
+  "promoters": []
+ },
+ "2583677": {
+  "id": "2583677",
+  "title": "EXTENDED – Daria Kolosova / ØTTA / Gerardo Niva",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T01:00:00.000",
+  "endTime": "2026-12-25T08:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 51,
+  "content": "",
+  "lineup": "EXTENDED – <artist id=\"76574\">Daria Kolosova</artist>  / <artist id=\"94404\">ØTTA</artist> / <artist id=\"2730\">Gerardo Niva</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/392959745c98b77719f300c86969d11a26f806a7.jpg"
+   },
+   {
+    "filename": "https://images.ra.co/28f8437c6747f8a3fc6580c76b676c55584630a5.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Mondo",
+   "address": "Sala Cocó - C. Alcalá, 20, Centro, 28014 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Daria Kolosova",
+    "contentUrl": "/dj/dariakolosova",
+    "image": "https://static.ra.co/images/profiles/square/dariakolosova.jpg?dateUpdated=1765651539363"
+   },
+   {
+    "name": "ØTTA",
+    "contentUrl": "/dj/otta",
+    "image": "https://static.ra.co/images/profiles/square/otta.jpg?dateUpdated=1776699907000"
+   },
+   {
+    "name": "Gerardo Niva",
+    "contentUrl": "/dj/gerardoniva",
+    "image": "https://static.ra.co/images/profiles/square/gerardoniva.jpg?dateUpdated=1730214625000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Mondo"
+   }
+  ]
+ },
+ "2577040": {
+  "id": "2577040",
+  "title": "Space of Sound CHRISTMAS with De La Swing, Technasia",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T20:00:00.000",
+  "endTime": "2026-12-26T06:00:00.000",
+  "cost": "20",
+  "isTicketed": true,
+  "attending": 141,
+  "content": "",
+  "lineup": "<artist id=\"48619\">De La Swing</artist> \n<artist id=\"973\">Technasia</artist> \n<artist id=\"174478\">AAfrAA</artist> \n<artist id=\"86334\">Abdon</artist> \nAlex Abreu\n<artist id=\"132450\">jose fajardo</artist> \n<artist id=\"164197\">Nic Vesperi</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/7780b1f8c3145f313b2d9fb3600f900f262f1ba6.png"
+   }
+  ],
+  "venue": {
+   "name": "LAB theCLUB",
+   "address": "Estación de Chamartín. Primera planta s/n 28036 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "De La Swing",
+    "contentUrl": "/dj/delaswing",
+    "image": "https://static.ra.co/images/profiles/delaswing.jpg?dateUpdated=1396466070653"
+   },
+   {
+    "name": "Technasia",
+    "contentUrl": "/dj/technasia",
+    "image": "https://static.ra.co/images/profiles/technasia.jpg?dateUpdated=1471455573610"
+   },
+   {
+    "name": "AAfrAA",
+    "contentUrl": "/dj/aafraa",
+    "image": "https://static.ra.co/images/profiles/square/aafraa.jpg?dateUpdated=1765797114000"
+   },
+   {
+    "name": "Abdon",
+    "contentUrl": "/dj/abdon",
+    "image": "https://static.ra.co/images/profiles/abdon.jpg?dateUpdated=1548376279000"
+   },
+   {
+    "name": "jose fajardo",
+    "contentUrl": "/dj/josefajardo",
+    "image": "https://static.ra.co/images/profiles/square/josefajardo.jpg?dateUpdated=1765487034707"
+   },
+   {
+    "name": "Nic Vesperi",
+    "contentUrl": "/dj/nicvesperi",
+    "image": "https://static.ra.co/images/profiles/square/nicvesperi.jpg?dateUpdated=1749046721000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "LAB theClub"
+   },
+   {
+    "name": "Space of Sound"
+   }
+  ]
+ },
+ "2591378": {
+  "id": "2591378",
+  "title": "CDVR BOOTH",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T23:59:00.000",
+  "endTime": "2026-12-26T06:00:00.000",
+  "cost": "5€ - 15€",
+  "isTicketed": true,
+  "attending": 57,
+  "content": "_We are a club committed to creating an equal and safe space on the dance floor where NO form of racism, homophobia, or LGTBIQA+ phobia is tolerated. Our goal is to provide a safe celebration for all.\n\n*EARLY ACCESS DE 5€ – ACCESO ASEGURADO\n*GENERAL ADMISSION – ACCESO ASEGURADO\n\n———\n\n*€5 EARLY ACCESS TICKETS — GUARANTEED ENTRY\n*GENERAL ADMISSION – GUARANTEED ENTRY\n\n———\n\nLa entrada EARLY ACCESS TICKET de 5€ es válida únicamente antes de las 01h y no incluye consumición en ningún momento. Después de las 01h habrá que pagar un suplemento de 15€ para acceder al evento.\n\nThe €5 EARLY ACCESS TICKET is valid for entry before 1am only and does not include a drink at any time. After 1am, an additional €15 fee will be charged for entry to the event.",
+  "lineup": "<artist id=\"124081\">Andrea Zarco</artist> \n<artist id=\"171450\">EKEL</artist>  \n<artist id=\"116271\">Rony Finkel</artist> \nWeedfyxx",
+  "images": [
+   {
+    "filename": "https://images.ra.co/777837c507b1a9d8b46403d82071f38ca6682114.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Cadavra",
+   "address": "C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Andrea Zarco",
+    "contentUrl": "/dj/andreazarco",
+    "image": "https://static.ra.co/images/profiles/square/andreazarco.jpg?dateUpdated=1685441981000"
+   },
+   {
+    "name": "EKEL",
+    "contentUrl": "/dj/ekel",
+    "image": "https://static.ra.co/images/profiles/square/ekel.jpg?dateUpdated=1763031709000"
+   },
+   {
+    "name": "Rony Finkel",
+    "contentUrl": "/dj/ronyfinkel",
+    "image": "https://static.ra.co/images/profiles/square/ronyfinkel.jpg?dateUpdated=1670838918000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "cadavraclub"
+   }
+  ]
+ },
+ "2600295": {
+  "id": "2600295",
+  "title": "REBELS pres. Dj Pepo All Night Long",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T22:00:00.000",
+  "endTime": "2026-12-26T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 32,
+  "content": "Rebels vuelve a Madrid por Navidad. Bassmnt acogerá el regreso de la marca a la capital con un evento de altos vuelos. DJ Pepo se hace con el control de la cabina con un all night long que promete dar la última alegría navideña del día a muchos. ¿Te apuntas a este viaje del techno más puro?",
+  "lineup": "<artist id=\"55542\">Dj Pepo</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/0c2906b3de7ef27a44ba9addd83a6faca6eecf0c.jpg"
+   },
+   {
+    "filename": "https://images.ra.co/0016df6b7f7fbfec1248956d60b5609277e3dfa0.jpg"
+   }
+  ],
+  "venue": {
+   "name": "The Bassement",
+   "address": "C. de Galileo, 2628015 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Dj Pepo",
+    "contentUrl": "/dj/djpepo",
+    "image": "https://static.ra.co/images/profiles/djpepo.jpg?dateUpdated=1702288724000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Rebels Fest"
+   },
+   {
+    "name": "The Bassement Club"
+   }
+  ]
+ },
+ "2594966": {
+  "id": "2594966",
+  "title": "Casa Pangea Especial Navidad I Specka Club",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T23:59:00.000",
+  "endTime": "2026-12-26T06:00:00.000",
+  "cost": "15 - 18€",
+  "isTicketed": true,
+  "attending": 14,
+  "content": "Este 25 de diciembre se celebra Casa Pangea con un especial de residentes en Specka, una noche dedicada a quienes forman parte de la casa y construyen su identidad detrás y delante de los platos.\n\nAsiduos ya de la noche madrileña, XDP, Pher Enough, Luci B y Cilla guiarán la noche con una selección centrada en el techno y sus satélites, desde el bass hasta los breaks y el electro.\n\nUna noche para volver a encontrarse, compartir pista y celebrar Pangea a través de la música de quienes la hacen sonar.\n\nTanto si ya conoces la casa como si es tu primera vez, eres bienvenidx.\n\nThis December 25th, Casa Pangea hosts a residents’ special at Specka—a night dedicated to those who are part of the \"house\" and who shape its identity, both behind and in front of the decks.\n\nWell-known figures in Madrid’s nightlife scene, XDP, Pher Enough, Luci B, and Cilla will guide the night with a selection focused on techno and its related genres—ranging from bass and breaks to electro.\n\nIt’s a night to reconnect, share the dance floor, and celebrate Pangea through the music of those who bring it to life.\n\nWhether you’re already familiar with the \"house\" or it’s your first time, you are welcome.",
+  "lineup": "<artist id=\"145953\">Luci B</artist>\n<artist id=\"105813\">Cilla (AU)</artist> \nXDP \n<artist id=\"147779\">pHer Enough</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/106e6cee1a3754a81a45091f9e5f56f06ff3df22.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Specka",
+   "address": "Calle Orense, 26 bajos Madrid 28020",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Luci B",
+    "contentUrl": "/dj/lucib",
+    "image": "https://static.ra.co/images/profiles/square/lucib.jpg?dateUpdated=1737980233000"
+   },
+   {
+    "name": "Cilla (AU)",
+    "contentUrl": "/dj/cilla-2",
+    "image": "https://static.ra.co/images/profiles/square/cilla-2.jpg?dateUpdated=1644495967000"
+   },
+   {
+    "name": "pHer Enough",
+    "contentUrl": "/dj/pherenough",
+    "image": "https://static.ra.co/images/profiles/square/pherenough.jpg?dateUpdated=1724684642000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "specka1989"
+   },
+   {
+    "name": "Casa Pangea"
+   }
+  ]
+ },
+ "2583680": {
+  "id": "2583680",
+  "title": "John Talabot / Gerardo Niva / DJ SWISHERMAN",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 103,
+  "content": "",
+  "lineup": "<artist id=\"11366\">John Talabot</artist> / <artist id=\"2730\">Gerardo Niva</artist> / <artist id=\"129043\">DJ SWISHERMAN</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/b279ab5abbbfaef8644c1afd4236c5aa6580ab02.jpg"
+   },
+   {
+    "filename": "https://images.ra.co/3f8de59a929614849f82b4f0a67077b5331f7035.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Mondo",
+   "address": "Sala Cocó - C. Alcalá, 20, Centro, 28014 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "John Talabot",
+    "contentUrl": "/dj/johntalabot",
+    "image": "https://static.ra.co/images/profiles/square/johntalabot.jpg?dateUpdated=1566984442000"
+   },
+   {
+    "name": "Gerardo Niva",
+    "contentUrl": "/dj/gerardoniva",
+    "image": "https://static.ra.co/images/profiles/square/gerardoniva.jpg?dateUpdated=1730214625000"
+   },
+   {
+    "name": "DJ SWISHERMAN",
+    "contentUrl": "/dj/djswisherman",
+    "image": "https://static.ra.co/images/profiles/square/djswisherman.jpg?dateUpdated=1694686682000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Mondo"
+   }
+  ]
+ },
+ "2591332": {
+  "id": "2591332",
+  "title": "ANFANG x ATER COSMO with Psyk",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "0€ - 15€",
+  "isTicketed": true,
+  "attending": 89,
+  "content": "On 26 December, we join forces with Ater Cosmo to welcome PSYK to Cadavra.\n\nDJ, producer and founder of Non Series, Psyk has built a distinctive sonic identity rooted in hypnotic rhythms, precision and the deeper side of techno.\n\nTWO FORCES. ONE DANCE FLOOR.\n\n__We are a club committed to creating an equal and safe space on the dance floor where NO form of racism, homophobia, or LGTBIQA+ phobia is tolerated. Our goal is to provide a safe celebration for all.",
+  "lineup": "ROOM -1\n<artist id=\"9128\">Psyk</artist> \n<artist id=\"39953\">Jesus Riaño</artist>\nHelena Renedo \n\nROOM 0\nVic.tor\n<artist id=\"73990\">Reqwest</artist>\nRomber & Basttian",
+  "images": [
+   {
+    "filename": "https://images.ra.co/d0f19873cdc239a6b2ac1161958613960b2ac518.png"
+   }
+  ],
+  "venue": {
+   "name": "Cadavra",
+   "address": "C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Psyk",
+    "contentUrl": "/dj/psyk",
+    "image": "https://static.ra.co/images/profiles/square/psyk.jpg?dateUpdated=1791970505173"
+   },
+   {
+    "name": "Jesus Riaño",
+    "contentUrl": "/dj/jesusriano",
+    "image": "https://static.ra.co/images/profiles/jesusriano.jpg?dateUpdated=1752772448613"
+   },
+   {
+    "name": "Reqwest",
+    "contentUrl": "/dj/reqwest",
+    "image": "https://static.ra.co/images/profiles/square/reqwest.jpg?dateUpdated=1502476300057"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "cadavraclub"
+   },
+   {
+    "name": "ANFANG"
+   }
+  ]
+ },
+ "2567464": {
+  "id": "2567464",
+  "title": "Brenda Serna ALL NIGHT LONG",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 88,
+  "content": "",
+  "lineup": "<artist id=\"139531\">Brenda Serna (2)</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/57af018d48e40572e93aea2007a9982e84017640.jpg"
+   }
+  ],
+  "venue": {
+   "name": "LAB theCLUB",
+   "address": "Estación de Chamartín. Primera planta s/n 28036 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Brenda Serna (2)",
+    "contentUrl": "/dj/brendaserna-2",
+    "image": "https://static.ra.co/images/profiles/square/brendaserna-2.jpg?dateUpdated=1711016979000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "2M GROUP"
+   },
+   {
+    "name": "LAB theClub"
+   }
+  ]
+ },
+ "2604976": {
+  "id": "2604976",
+  "title": "Laster Club presents Ignez [All Night Long]",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 49,
+  "content": "Saturday 26.12.2026 - LASTER x BASSEMENT MADRID\n\nThe Spanish techno movement kick Madrid once again.\nDoors open at 00h till 6h AM.\n\nSee you under the red light\n\nNO HATE / NO HOMOPHOBIA / NO GENDER / NO DISCRIMINATION / NO RACISM\nJUST RESPECT / JUST DANCE\n\nNO PHONES ON OUR DANCEFLOOR",
+  "lineup": "<artist id=\"70860\">Ignez</artist> \nALL NIGHT LONG",
+  "images": [
+   {
+    "filename": "https://images.ra.co/59d150a851fa3fa6d4f35531ba9a0c5be7f868fb.jpg"
+   }
+  ],
+  "venue": {
+   "name": "The Bassement",
+   "address": "C. de Galileo, 2628015 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Ignez",
+    "contentUrl": "/dj/ignez",
+    "image": "https://static.ra.co/images/profiles/square/ignez.jpg?dateUpdated=1784313931977"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Laster Club"
+   }
+  ]
+ },
+ "2599051": {
+  "id": "2599051",
+  "title": "El cuerpo del Disco · Eloi + TWO EX",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "16",
+  "isTicketed": true,
+  "attending": 8,
+  "content": "Disco, house, breaks and electronic music at a new edition of El Cuerpo del Disco\n\n\nDecember 26 (Saturday) | 00:30 – 06:00* | Berlín Club, Madrid\n\n*Night from Saturday to Sunday\n\nTickets: Presale €16 · €20 at the door. Includes 1 drink or 2 beers.\n\n\n\nEl Cuerpo del Disco returns to Berlín Club with Eloi and TWO EX behind the decks. Another edition of this resident party, bringing together disco, house, new wave and electronic music, this time incorporating breaks, acid and techno into the mix.\n\nEl Cuerpo del Disco is the project created by brothers Yayo & Eloi, longtime residents at Berlín Club. Their musical approach continues to evolve from month to month, combining analogue and digital formats while moving freely between different styles. From disco and house to new wave and contemporary electronic music, their sets balance underground sounds with a more accessible approach to dance music.\n\nTWO EX is the DJ duo formed by Adriana and Rosa, two established figures within Madrid's electronic music scene. Their organic B2B sets bring together their individual musical tastes, moving through 90s house, breaks, acid, techno and urban influences, with an open approach to changing rhythms and styles.\n\nThroughout their career, they have performed at venues including Café Berlín, Sala El Sol, Specka, Ballesta and El Sótano, sharing the decks with artists such as Massimiliano Pagliara, Rex the Dog, Pional, Interstellar Funk and Jamz Supernova. They have also appeared at festivals including Paraíso Festival, Primavera Sound and Mad Cool.\n\nTwo projects sharing an open-minded approach to electronic music and a strong focus on the dancefloor come together for another edition of El Cuerpo del Disco at Berlín Club Madrid.",
+  "lineup": "<artist id=\"83102\">El cuerpo del Disco</artist> <artist id=\"97813\">TWO EX</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/ad229bd850f28dfe023df87c20852b9db7bee015.jpg"
+   }
+  ],
+  "venue": {
+   "name": "berlinClub",
+   "address": "Costanilla de los Ángeles, 20, 28013 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "El cuerpo del Disco",
+    "contentUrl": "/dj/elcuerpodeldisco",
+    "image": "https://static.ra.co/images/profiles/square/elcuerpodeldisco.jpg?dateUpdated=1774277593077"
+   },
+   {
+    "name": "TWO EX",
+    "contentUrl": "/dj/twoex",
+    "image": "https://static.ra.co/images/profiles/square/twoex.jpg?dateUpdated=1695743971377"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "berlinClub"
+   }
+  ]
+ },
+ "2604110": {
+  "id": "2604110",
+  "title": "Gusano Club Pres: Gabriel Belabbas, Posada, Lucien",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "",
+  "isTicketed": false,
+  "attending": 22,
+  "content": "El próximo 26 de diciembre regresamos a Sala Siroco para nuestra última fecha del año.\n\nDesde París recibimos a Gabriel Belabbas, una de las figuras destacadas del circuito underground actual. Cofundador de Positive Future junto a Poggio, cuenta con una sólida trayectoria como DJ y productor, con lanzamientos en Real Tone, Treasure Records y Automatic Writing.\n\nSus recientes EPs À Paris y Rider On The Storm reflejan su identidad musical y su estrecha conexión con la cultura de club.\n\nCompartiendo Cabina con el, nuestros residentes Posada y Lucien.",
+  "lineup": "<artist id=\"40414\">Gabriel Belabbas</artist> \n<artist id=\"69141\">Posada</artist> \n<artist id=\"173191\">Lucien (3)</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/db2892fa64b869e89237f07116b69c92f6152a6b.png"
+   }
+  ],
+  "venue": {
+   "name": "Sala Siroco",
+   "address": "Calle San Dimas, 3, 28015 Madrid, Spain",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Gabriel Belabbas",
+    "contentUrl": "/dj/gabrielbelabbas",
+    "image": "https://static.ra.co/images/profiles/square/gabrielbelabbas.jpg?dateUpdated=1744900539777"
+   },
+   {
+    "name": "Posada",
+    "contentUrl": "/dj/posada",
+    "image": "https://static.ra.co/images/profiles/square/posada.jpg?dateUpdated=1772139312177"
+   },
+   {
+    "name": "Lucien (3)",
+    "contentUrl": "/dj/lucien-3",
+    "image": "https://static.ra.co/images/profiles/square/lucien-3.jpg?dateUpdated=1772792451000"
+   }
+  ],
+  "promoters": []
+ },
+ "2608981": {
+  "id": "2608981",
+  "title": "Timeless - A Saturday Soirée",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T17:00:00.000",
+  "endTime": "2026-12-26T22:00:00.000",
+  "cost": "0 - 10€",
+  "isTicketed": false,
+  "attending": 0,
+  "content": "Nava, Dave Standley y Chema AMA, del colectivo Jazzin Club, vuelven a programar una sesión en Madrid, en El Internacional, un espacio con decoración y sonido excelentes. \n\nJunto a los DJ's de JAzzin Club, cada edición de Timeless cuenta con invitados. La pasada temporada pasaron por la cabina de Timeless: Moomba, Gee Conteras, Dj Tóner, El Señorlobo, Feet & Keftagine, Oiana y Santos, SoloTruth, El Sr Rojo, El Gran Lapofsky y Lubacov, Javi P3z, Emma Play & Mr Paradise, Pino Monterreina, Denise y Rchlbräu. ",
+  "lineup": "DISCO TUCÁN: Chirie Vegas & Jazzin Club",
+  "images": [
+   {
+    "filename": "https://images.ra.co/f4b82b99ef2c131eb9d91eb4accffa14d3e0d501.jpg"
+   }
+  ],
+  "venue": {
+   "name": "El Internacional",
+   "address": "Calle de Cedaceros, 11, 28014, Madrid, Spain",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [],
+  "promoters": []
+ },
+ "2614310": {
+  "id": "2614310",
+  "title": "Radio Relativa x F.T.C.N Ediciones",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T08:00:00.000",
+  "cost": "20",
+  "isTicketed": false,
+  "attending": 3,
+  "content": "Otro año se nos escapa, la navidad ya está aquí y, una vez más, nos juntamos para celebrar la resistencia ante lo efímero. Vienen tiempos difíciles... Manténlo raro, manténlo especial!\n\nRADIO RELATIVA X F.T.C.N XMAS PARTY - LFO.XP : Lord Tusk (Live) / Lux Lisbon / Fetuxini\n\nLord Tusk es un artista afincado en Londres que desarrolla su trabajo entre la música, las artes visuales y la performance. Figura habitual de la escena underground londinense, canaliza su espíritu DIY a través de su sello independiente UltraWaveVisions. Su universo creativo abarca discos, directos, exposiciones y proyectos de poesía, moda y cine. También está detrás de ÜNDERGØDS, una sesión de club dedicada a sonidos y ritmos fuera de lo común. Ha colaborado con artistas como James Massiah, Klein o Babyfather, tanto en sus giras como en sus producciones. En sus directos, Lord Tusk construye un universo propio donde lo extraño y lo bello confluyen.\n\nLux Lisbon, desde Barcelona, será la encargada de abrir la pista de baile. Forma parte del colectivo musical Simulacro y es residente de Radio Relativa con sus programas La Espiral y Now-Time. Con un background musical influenciado por los sonidos de los 90s y 00s, y gustos que van desde la electrónica al jazz o el noise, sus sesiones viajan entre el IDM, los breaks y el electro, con un pie también en las guitarras. Una búsqueda constante de equilibrio entre la calma y la intensidad, la introspección y la diversión.\n\nLa noche terminará con los Phetuxini, formado por DJ Feet, Javi y Keftagine, responsables del sello F.T.C.N Ediciones, que traerán el sonido de las mazmorras: ritmos pesados, loops hipnóticos y ecos infinitos.\n\n⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣤⣤⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⢫⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⣸⡇⢼⣗⡻⡿⣿⣿⣿⣦⡀⠀⠀⢀⣀⣀⣠⣤⣀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⣿⠧⣮⡟⡾⡧⣯⢟⣛⣻⣿⢿⣟⡛⣿⣯⢿⣿⣿⣧⠀ ⠀⠀⠀⠀⠀⠀⠀⢠⣿⢸⣿⣕⢯⣽⣟⣺⢯⣿⡝⣏⡿⢿⣿⢿⢯⡿⢪⢸⡇ ⠀⠀⠀⠀⣀⣤⣶⣿⣯⢼⣿⣷⣿⣿⣗⢇⢾⡯⣿⣯⣺⡿⣿⣿⣫⣯⢡⡿⠀ ⠀⣠⣶⣿⡿⡯⣿⣿⡽⣟⣿⣿⣿⣎⡲⣮⣬⣎⢽⣾⠿⣿⢾⡿⡧⣠⡿⠁⠀ ⢸⣟⣷⣹⣯⡻⣿⡞⣮⡹⣏⠟⣯⢍⣾⡵⢱⣾⡭⣫⠿⡣⣿⠯⢡⡟⠀⠀⠀ ⢸⣯⡿⣳⡻⣝⣿⢼⣣⣉⠼⣿⣻⣯⢿⣫⢓⡣⢿⢖⣹⣳⠜⡇⡼⣷⠀⠀⠀ ⠀⠙⠿⣶⣯⣏⣯⣿⣿⣿⣿⣿⣷⣿⣗⠟⡫⣖⡿⣿⣿⣯⣻⢫⣮⡺⣷⠀⠀ ⠀⠀⠀⠀⠉⠛⠿⣾⣟⡻⣯⡯⣿⢿⣿⣽⣿⣿⣿⣿⡯⣿⣻⣿⣿⣭⡜⣆⠀ ⠀⠀⠀⠀⠀⠀⠀⠘⣿⣻⣷⣿⡿⣯⣕⣻⡿⣿⣿⣿⣿⣿⣷⣿⣿⣿⡿⢹⡇ ⠀⠀⠀⠀⠀⠀⠀⠀⣿⣾⣷⣿⣯⢿⠞⣯⡃⣫⣿⣿⣿⣽⣿⣝⣙⣟⣦⡇⠐ ⠀⠀⠀⠀⠀⠀⠀⠀⢹⣟⣿⣷⢿⣟⢿⣭⣾⠏⠀⠀⠀⠈⠉⠉⠙⠛⠉⠀ ⠀⠀⠀⠀⠀⠀⠀⠀⠘⣿⣟⡿⣥⣷⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ",
+  "lineup": "<artist id=\"62721\">Lord Tusk</artist> (Live)\n<artist id=\"184541\">Lux Lisbon</artist> \nPhetuxini",
+  "images": [
+   {
+    "filename": "https://images.ra.co/11ec7012cf96a87ae5d82c80a19cb13c4bb17d63.jpg"
+   }
+  ],
+  "venue": {
+   "name": "TBA - LFO.exp",
+   "address": null,
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Lord Tusk",
+    "contentUrl": "/dj/lordtusk",
+    "image": "https://static.ra.co/images/profiles/lordtusk.jpg?dateUpdated=1456411719197"
+   },
+   {
+    "name": "Lux Lisbon",
+    "contentUrl": "/dj/luxlisbon",
+    "image": "https://static.ra.co/images/profiles/square/luxlisbon.jpg?dateUpdated=1781694013000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Radio Relativa"
+   }
+  ]
+ },
+ "2598478": {
+  "id": "2598478",
+  "title": "SKIN MISA: Modesto + Reitze + RUHE",
+  "date": "2026-12-27T00:00:00.000",
+  "startTime": "2026-12-27T23:00:00.000",
+  "endTime": "2026-12-28T05:30:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 9,
+  "content": "27.12.26\n\nComulgamos con el pecado todos los domingos en MISA.\n\n MODESTO + REITZE + RUHE\nRecuerda:\nLa seguridad personal y comunitaria es el núcleo.\n\nEn Skin nos centramos en tres conceptos clave para asistir a nuestras fiestas: respeto, bienestar y seguridad.\n​\nEl respeto va más allá de las ideas contemporáneas de consentimiento, en la que incluye la aceptación y promoción de la igualdad, diversidad e inclusión dentro de nuestras comunidades. Creemos en la seguridad a través de la educación, la cultura de intercambio y colectivismo con la que se puede crear un consenso colectivo. De esta forma, el bienestar es un derecho para las comunidades inconformistas de la cultura convencional en espacios que no ofrecen suficiente seguridad para permitir que las personas sean como quieran ser.\n\nRecuerda leer las normas y comprenderlas antes de intentar acceder a Skin, puedes consultarlas en nuestra web.\n\nLas entradas anticipadas no garantizan el acceso.\nDebes cumplir con las normas, dresscode y la política de puerta de Skin.",
+  "lineup": "<artist id=\"119271\">Modesto</artist> + <artist id=\"73844\">Reitze</artist> + RUHE",
+  "images": [
+   {
+    "filename": "https://images.ra.co/30de6d0f6ac6e164529a6083dfc9e8e3089a073d.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Skin Club",
+   "address": "C. de la Aduana, 21, Centro, 28013 Madrid, Spain",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Modesto",
+    "contentUrl": "/dj/modesto",
+    "image": "https://static.ra.co/images/profiles/square/modesto.jpg?dateUpdated=1677062083000"
+   },
+   {
+    "name": "Reitze",
+    "contentUrl": "/dj/reitze-es",
+    "image": "https://static.ra.co/images/profiles/square/reitze-es.jpg?dateUpdated=1611652632000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Stardust Club"
+   }
+  ]
+ },
+ "2585205": {
+  "id": "2585205",
+  "title": "Noizer pres. Ivan Szew + Carol Nyx + RŌ b2b SIVINSKI",
+  "date": "2026-12-24T00:00:00.000",
+  "startTime": "2026-12-24T23:59:00.000",
+  "endTime": "2026-12-25T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 189,
+  "content": "Noizer es un concepto de música electrónica y cultura underground que une sonido, estética y comunidad a través de experiencias cuidadosamente curadas. Con una identidad urbana, sofisticada y nocturna, el proyecto se centra en la selección musical, la atmósfera y la conexión auténtica entre artistas y público. Noizer promueve un espacio libre de homofobia, racismo, sexismo y cualquier forma de discriminación. Se prioriza el respeto, la libertad y la seguridad de todas las personas dentro de la experiencia. La filosofía no phones busca fomentar una conexión más real con la música, el momento y la pista, creando una atmósfera íntima, auténtica y enfocada en vivir la experiencia sin distracciones. Más que un evento, Noizer funciona como una plataforma creativa que apuesta por la calidad artística, la cultura del vinilo y una visión contemporánea de la escena electrónica.",
+  "lineup": "Carol Nyx\n<artist id=\"85215\">Ivan Szew</artist> \n<artist id=\"179963\">SIVINSKI</artist> b2b <artist id=\"170170\">RŌ (FLX4)</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/3c59d0b0ddb1b88f0eb957cbbb0ef9a11095826a.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Les Enfants Brillants",
+   "address": "Carrer de Guàrdia, 3, 08001 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Ivan Szew",
+    "contentUrl": "/dj/ivanszew",
+    "image": "https://static.ra.co/images/profiles/square/ivanszew.jpg?dateUpdated=1796156526727"
+   },
+   {
+    "name": "SIVINSKI",
+    "contentUrl": "/dj/sivinski",
+    "image": "https://static.ra.co/images/profiles/square/sivinski.jpg?dateUpdated=1781098111500"
+   },
+   {
+    "name": "RŌ(AR)",
+    "contentUrl": "/dj/ro(ar)",
+    "image": "https://static.ra.co/images/profiles/square/ro(ar).jpg?dateUpdated=1796136178287"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Les Enfants Brillants"
+   },
+   {
+    "name": "Noizer"
+   }
+  ]
+ },
+ "2591554": {
+  "id": "2591554",
+  "title": "Bambi",
+  "date": "2026-12-24T00:00:00.000",
+  "startTime": "2026-12-24T23:59:00.000",
+  "endTime": "2026-12-25T05:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 8,
+  "content": "Bambi, artista belga de la escena barcelonesa. Sus sesiones son vibrantes, llenas de sonidos y texturas industriales y metálicas que crean una atmósfera sensible y singular a la pista de baile. Es en el intercambio con el público donde construye sus actuaciones, una situación que aprovecha para crear una auténtica narración en un viaje musical sorprendente.\n\nDesde 2024, Bambi también es miembro de Sónica!, un colectivo underground de Barcelona. Lo habréis podido escuchar en clubes como Freedonia, NoNameNoAdress, Moog, Sidecar, Macarena o Der Weisse Haze (Berlín)…",
+  "lineup": "<artist id=\"151225\">BAMBI (BE)</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/c20a1a6b2fea2dbb7bb0488ef6322bdd38a37976.png"
+   },
+   {
+    "filename": "https://images.ra.co/c991d1df98a774c315e546a4cad77dc88b4447e4.png"
+   }
+  ],
+  "venue": {
+   "name": "Moog Club",
+   "address": "Arc del Teatre, 3; 08001 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "BAMBI (BE)",
+    "contentUrl": "/dj/bambibe",
+    "image": "https://static.ra.co/images/profiles/square/bambibe.jpg?dateUpdated=1729587289000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "MOOG Club"
+   }
+  ]
+ },
+ "2572382": {
+  "id": "2572382",
+  "title": "PRISM pres Yanamaste",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T23:59:00.000",
+  "endTime": "2026-12-26T06:00:00.000",
+  "cost": "40",
+  "isTicketed": true,
+  "attending": 648,
+  "content": "",
+  "lineup": "<artist id=\"77021\">Yanamaste</artist> \n<artist id=\"81742\">Ronze</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/732a2ba0ebd330dd565ba55a35bda50e1ff1f6c5.jpg"
+   }
+  ],
+  "venue": {
+   "name": "INPUT High Fidelity Dance Club",
+   "address": "Avenida de Francesc Ferrer i Guàrdia, 13-27; 08038 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Yanamaste",
+    "contentUrl": "/dj/yanamaste",
+    "image": "https://static.ra.co/images/profiles/square/yanamaste.jpg?dateUpdated=1515685862000"
+   },
+   {
+    "name": "Ronze",
+    "contentUrl": "/dj/ronze",
+    "image": "https://static.ra.co/images/profiles/square/ronze.jpg?dateUpdated=1788541995250"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "INPUT High Fidelity Dance Club"
+   }
+  ]
+ },
+ "2582846": {
+  "id": "2582846",
+  "title": "Carrencà pres. Ferdinand Monk b2b Pau Roses All Night Long",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T23:30:00.000",
+  "endTime": "2026-12-26T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 29,
+  "content": "",
+  "lineup": "<artist id=\"106119\">Ferdinand Monk</artist> b2b <artist id=\"87378\">Pau Rosés</artist>",
+  "images": [],
+  "venue": {
+   "name": "Les Enfants Brillants",
+   "address": "Carrer de Guàrdia, 3, 08001 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Ferdinand Monk",
+    "contentUrl": "/dj/ferdinandmonk",
+    "image": "https://static.ra.co/images/profiles/square/ferdinandmonk.jpg?dateUpdated=1645537851000"
+   },
+   {
+    "name": "Pau Rosés",
+    "contentUrl": "/dj/pauroses",
+    "image": "https://static.ra.co/images/profiles/square/pauroses.jpg?dateUpdated=1552314928000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Les Enfants Brillants"
+   }
+  ]
+ },
+ "2588571": {
+  "id": "2588571",
+  "title": "TILECT: 21b + Alex Lauks & Røpe",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T23:59:00.000",
+  "endTime": "2026-12-26T05:00:00.000",
+  "cost": "11€",
+  "isTicketed": true,
+  "attending": 7,
+  "content": "TILECT night",
+  "lineup": "<artist id=\"178071\">21b (1)</artist>\n<artist id=\"105775\">Alex Lauks</artist>\n<artist id=\"85964\">Røpe</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/e47145bf2b984c539986044234a65d15525acdac.png"
+   }
+  ],
+  "venue": {
+   "name": "LAUT",
+   "address": "Carrer de Vila i Vilà, 63, 08004 Barcelona, Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "21b (1)",
+    "contentUrl": "/dj/21b-1",
+    "image": "https://static.ra.co/images/profiles/square/21b-1.jpg?dateUpdated=1772024188013"
+   },
+   {
+    "name": "Alex Lauks",
+    "contentUrl": "/dj/alexlauks",
+    "image": "https://static.ra.co/images/profiles/square/alexlauks.jpg?dateUpdated=1645091050000"
+   },
+   {
+    "name": "Røpe",
+    "contentUrl": "/dj/roepe-nl",
+    "image": "https://static.ra.co/images/profiles/square/roepe-nl.jpg?dateUpdated=1548053261000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "LAUT"
+   }
+  ]
+ },
+ "2615699": {
+  "id": "2615699",
+  "title": "ANK ABEND WITH Miguel Silva",
+  "date": "2026-12-25T00:00:00.000",
+  "startTime": "2026-12-25T21:00:00.000",
+  "endTime": "2026-12-26T03:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 2,
+  "content": "",
+  "lineup": "<artist id=\"18221\">Miguel Silva</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/fc83153d3c09ef596705056a6d52fab5ab80cb05.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Recreo Bar",
+   "address": "Carrer de la Mercè, 26, 08002 Barcelona, Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Miguel Silva",
+    "contentUrl": "/dj/miguelsilva",
+    "image": "https://static.ra.co/images/profiles/square/miguelsilva.jpg?dateUpdated=1749489898557"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "ANK RECORDS"
+   }
+  ]
+ },
+ "2587181": {
+  "id": "2587181",
+  "title": "Jackies w/ Marco Faraone - House Set (All Night Long)",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 815,
+  "content": "JACKIES x NITSA – CHRISTMAS SPECIAL 2026\n\nEste sábado 26 de diciembre, Jackies vuelve a Nitsa Club (Sala Apolo) para celebrar la Navidad con una noche muy especial dedicada al mejor House Music.\n\nHorario de 00:30 a 6:00\n\nUna cita imprescindible para despedir el año bailando, con el groove, la energía y el ambiente Jackies.\n\nMARCO FARAONE\nAll Nigh Long\nSpecial House Set\n\nEntradas ya disponibles. Aforo limitado.\n\n\n\n★★★ ABOUT JACKIES ★★★\n\nTalking about Jackies is talking about real House Music. We are an independent Barcelona based House Music Label, delivering parties around the world since 2017.\n\nOur philosophy is clear: house music has a unifying power. We firmly believe in its transformative ability to connect communities. Our events transcend borders, bringing together music lovers from around the world and offering unforgettable sonic experiences\n\nWhy Jackies is called jackies?\nMany people wonder where the name Jackies comes from. Well, “Jackies” is derived from the phrase “Jack Your Body.” This phrase became popular with the song “Jack Your Body” by Steve “Silk” Hurley, released in 1986. This track is one of the first hits in house music and was pioneering in introducing the word “Jack” as a fundamental term in the language of this genre. In house music, “Jack” refers to the characteristic dance style and the physical sensation of moving to the rhythm of the music. The song was a hit in Chicago’s nightclubs and soon after in Europe, where it reached number one in the UK in 1987.",
+  "lineup": "<artist id=\"7366\">Marco Faraone</artist> (All Night Long)",
+  "images": [
+   {
+    "filename": "https://images.ra.co/f92c68fc451d830c2414af4bc9738cb8ea712461.png"
+   },
+   {
+    "filename": "https://images.ra.co/bcc96efa20199998e90691bad80e634191857e77.png"
+   }
+  ],
+  "venue": {
+   "name": "Nitsa Club",
+   "address": "Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Marco Faraone",
+    "contentUrl": "/dj/marcofaraone",
+    "image": "https://static.ra.co/images/profiles/square/marcofaraone.jpg?dateUpdated=1518480000000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Jackies"
+   }
+  ]
+ },
+ "2588367": {
+  "id": "2588367",
+  "title": "Human: Freddy K, Cecilia Tosh, Laia",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "18€",
+  "isTicketed": true,
+  "attending": 62,
+  "content": "Doors open at 1:00 AM (Saturday night into Sunday)\nEntry includes 1 mixed drink or 2 beers/soft drinks\n",
+  "lineup": "ROOM 1: <artist id=\"25436\">Freddy K</artist> + <artist id=\"87098\">Cecilia Tosh</artist> + <artist id=\"116354\">Laia</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/1eab202e848fe1dbc69b6ef5dcca0ab4d8f9e1ed.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Razzmatazz",
+   "address": "C Almogavers 122 - C Pamplona 88; Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Freddy K",
+    "contentUrl": "/dj/freddyk",
+    "image": "https://static.ra.co/images/profiles/freddyk.jpg?dateUpdated=1559123690000"
+   },
+   {
+    "name": "Cecilia Tosh",
+    "contentUrl": "/dj/ceciliatosh",
+    "image": "https://static.ra.co/images/profiles/square/ceciliatosh.jpg?dateUpdated=1782380308510"
+   },
+   {
+    "name": "Laia",
+    "contentUrl": "/dj/laia",
+    "image": "https://static.ra.co/images/profiles/square/laia.jpg?dateUpdated=1779141635000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Miles Away"
+   },
+   {
+    "name": "Human Club"
+   }
+  ]
+ },
+ "2563061": {
+  "id": "2563061",
+  "title": "Les Enfants pres. José All Night Long",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "20",
+  "isTicketed": true,
+  "attending": 54,
+  "content": "",
+  "lineup": "<artist id=\"178275\">José</artist> AKA <artist id=\"104215\">Not A Headliner</artist>",
+  "images": [],
+  "venue": {
+   "name": "Les Enfants Brillants",
+   "address": "Carrer de Guàrdia, 3, 08001 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "José",
+    "contentUrl": "/dj/jose",
+    "image": "https://static.ra.co/images/profiles/square/jose.jpg?dateUpdated=1794399373000"
+   },
+   {
+    "name": "Not A Headliner",
+    "contentUrl": "/dj/notaheadliner",
+    "image": "https://static.ra.co/images/profiles/square/notaheadliner.jpg?dateUpdated=1754768805670"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Les Enfants Brillants"
+   }
+  ]
+ },
+ "2555055": {
+  "id": "2555055",
+  "title": "Studio Stereo x Capricho pres. Anna Wall",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T20:00:00.000",
+  "endTime": "2026-12-27T03:30:00.000",
+  "cost": "25",
+  "isTicketed": true,
+  "attending": 23,
+  "content": "Capricho is back at Studio Stereo, this time with Anna Wall.\n\nA key figure of London's electronic scene since her off-grid parties back in 2010, Anna was appointed as one of the fabric residents in 2019 and runs The Bricks imprint. Weaving house, techno, electro and acid from a record collection built over twenty years, she will take over the Dancing Room alongside Capricho's head Bxlove, whose eclectic hybrid of house, techno and breaks knows no rules.\n\nMeanwhile, the Listening Room shift inwards with Cosm (Nest), Pluralized and Vitor Munhoz, delivering a more intimate set.\n\nCultural program - Cultura Musical starts at 20:30\n\nMinimum age: 21\nRight of admission reserved\n\nAUDIOPHILE space:\n\n•⁠  ⁠Listening room : powered by Bang & Olufsen\n•⁠  ⁠Dancing room : Powered by Suave Lab x Audiodise Acoustics sound system\n\n* VENUE NOW EQUIPPED WITH AIR CONDITIONING*\n•⁠  ⁠HOURS: 21:30 to 3:30 (Listening Room 21:30 to 02) *\n•⁠  ⁠COME EARLY, THE TERRACE CLOSES AT 00:00***\n•⁠  ⁠LIMITED CAPACITY *\n•⁠  ⁠NO TICKETS AT THE DOOR *\n•⁠  ⁠NO RE-ENTRY *\n*CLOAKROOM AVAILABLE*\n•⁠  ⁠EVENT RESERVED TO ADULTS ONLY***\n•⁠  ⁠THE ADDRESS WILL BE COMMUNICATED BY E-MAIL AT 6 P.M. ON THE DAY OF THE EVENT TO TICKET HOLDERS ONLY***\n•⁠  ⁠PLEASE RESPECT THE HOUR MENTIONED ON YOUR TICKET OR WE WILL CHARGE YOU ON TOP AND/OR HAVE TO DENY YOU THE ENTRANCE *",
+  "lineup": "<artist id=\"19195\">Anna Wall</artist> , <artist id=\"32850\">Bastard Love</artist> \n<artist id=\"141787\">.cosm</artist> , <artist id=\"112353\">Pluralized</artist> , <artist id=\"50230\">Vitor Munhoz</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/29aa8e13bad478634705720b6cea74dc168f93cd.jpg"
+   },
+   {
+    "filename": "https://images.ra.co/5f445cd00bdf1eca946c7e02708bdcee0ab47a48.jpg"
+   }
+  ],
+  "venue": {
+   "name": "TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona",
+   "address": null,
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Anna Wall",
+    "contentUrl": "/dj/annawall",
+    "image": "https://static.ra.co/images/profiles/annawall.jpg?dateUpdated=1770901489207"
+   },
+   {
+    "name": "Bastard Love",
+    "contentUrl": "/dj/bastardlove",
+    "image": "https://static.ra.co/images/profiles/square/bastardlove.jpg?dateUpdated=1448394681117"
+   },
+   {
+    "name": ".cosm",
+    "contentUrl": "/dj/.cosm",
+    "image": "https://static.ra.co/images/profiles/square/.cosm.jpg?dateUpdated=1790004796407"
+   },
+   {
+    "name": "Pluralized",
+    "contentUrl": "/dj/pluralized",
+    "image": "https://static.ra.co/images/profiles/square/pluralized.jpg?dateUpdated=1661852629000"
+   },
+   {
+    "name": "Vitor Munhoz",
+    "contentUrl": "/dj/vitormunhoz",
+    "image": "https://static.ra.co/images/profiles/vitormunhoz.jpg?dateUpdated=1399049910460"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Studio Stereo"
+   }
+  ]
+ },
+ "2604113": {
+  "id": "2604113",
+  "title": "Petit Comité of House with Bastian Bux b2b Piem (All night long)",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T23:59:00.000",
+  "endTime": "2026-12-27T06:00:00.000",
+  "cost": "",
+  "isTicketed": false,
+  "attending": 12,
+  "content": "Petit Comité of House is a project born in Barcelona, driven by a desire to bring back the original values of house music: genuine connection, togetherness, and simplicity.\n\nLed by Bastian Bux, the project offers a different way to experience electronic music through intimate, authentic events with their own identity, where music and human connection take center stage.\n\nThis time, we're celebrating our first anniversary at Luz de Gas, our home in Barcelona, with a special all-night-long B2B set from Bastian Bux and PIEM.",
+  "lineup": "<artist id=\"55947\">Bastian Bux</artist> b2b <artist id=\"39103\">Piem</artist> (All Night Long)",
+  "images": [
+   {
+    "filename": "https://images.ra.co/0e35eb291fc64c1710358d9d3feb968a6a61433f.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Luz De Gas",
+   "address": "Carrer de Muntaner, 246, 08021 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Bastian Bux",
+    "contentUrl": "/dj/bastianbux",
+    "image": "https://static.ra.co/images/profiles/square/bastianbux.jpg?dateUpdated=1787692557293"
+   },
+   {
+    "name": "Piem",
+    "contentUrl": "/dj/piem",
+    "image": "https://static.ra.co/images/profiles/square/piem.jpg?dateUpdated=1791275948640"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Petit Comité of House"
+   }
+  ]
+ },
+ "2567263": {
+  "id": "2567263",
+  "title": "Tardeig Electrònic x Chica Club presenta: CLASSICS",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T18:00:00.000",
+  "endTime": "2026-12-27T00:00:00.000",
+  "cost": "0",
+  "isTicketed": true,
+  "attending": 193,
+  "content": "CHICA CLUB\n\nUna nova manera de viure la música electrònica a Barcelona. Un punt de trobada per començar la tarda ballant, descobrir nous sons i compartir la música amb gent que viu la pista amb la mateixa passió.\n\nCHICA CLUB transforma la tarda en una experiència plena de ritme, energia i connexió. Una selecció de DJs, un potent sistema de so i una atmosfera pensada per gaudir de la música des del primer tema fins a l'últim ball.\n\nUn espai per desconnectar de la rutina, connectar amb la gent i deixar-se portar pel ritme. Sense presses, sense barreres i sense egos innecessaris. Només bona música, bona energia i una pista compartida.\n\nNO PHONE POLICY. Viu el moment. Connecta amb la música i amb les persones que tens al voltant. Menys pantalles, més connexió. Les millors tardes no es miren a través d'una pantalla: es viuen.\n\nDRESS CODE: CHIC. Estil, actitud i personalitat. Vine amb el teu millor look i forma part de l'energia.\n\nENTRADA GRATUÏTA. L'entrada gratuïta no garanteix l'accés en cas d'aforament complet (sold out). Recomanem arribar amb antelació per assegurar l'entrada.\n\nDRET D'ADMISSIÓ. Ens reservem el dret d'admissió d'acord amb la normativa vigent, per preservar l'ambient i l'experiència de la comunitat.\n\nMúsica, actitud i comunitat. La tarda és nostra.\n\n[ENGLISH]\n\nCHICA CLUB is music + attitude + community.\n\nA new way to experience electronic music in Barcelona. A meeting point to start the afternoon on the dancefloor, discover new sounds and share music with people who feel the same passion for the scene.\n\nCHICA CLUB turns the afternoon into an experience filled with rhythm, energy and connection. A selection of DJs, a powerful sound system and an atmosphere designed to enjoy the music from the first track to the last dance.\n\nA space to disconnect from the routine, connect with people and let the rhythm take over. No rush, no barriers, no unnecessary egos. Just great music, good energy and a shared dancefloor.\n\nNO PHONE POLICY. Be present. Connect with the music and the people around you. Less screens, more connection. The best afternoons aren't watched through a screen — they're lived.\n\nDRESS CODE: CHIC. Style, attitude and personality. Bring your best look and become part of the energy.\n\nFREE ENTRY. Free entry does not guarantee admission if the venue reaches full capacity (sold out). We recommend arriving early to secure your entry.\n\nRIGHT OF ADMISSION. We reserve the right to refuse admission in accordance with applicable regulations, in order to preserve the atmosphere and experience of our community.\n\nCHICA CLUB.\n\nMusic, attitude and community. The afternoon is ours.",
+  "lineup": "TBA",
+  "images": [
+   {
+    "filename": "https://images.ra.co/d09cff2ccb3e18bf3c5a89a05de4c2a515023de2.jpg"
+   },
+   {
+    "filename": "https://images.ra.co/666fa34a2fe96c69757aab29249efdf5c9f5158f.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Chica Club",
+   "address": "Rosellón 217",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [],
+  "promoters": [
+   {
+    "name": "Electrostad"
+   }
+  ]
+ },
+ "2604996": {
+  "id": "2604996",
+  "title": "Barcelona Modular Society",
+  "date": "2026-12-26T00:00:00.000",
+  "startTime": "2026-12-26T18:00:00.000",
+  "endTime": "2026-12-26T23:59:00.000",
+  "cost": "0",
+  "isTicketed": false,
+  "attending": 4,
+  "content": "Barcelona Modular Society — Elevé Social Club Takeover\n\nBarcelona Modular Society brings its monthly gathering to Elevé Social Club for a special takeover dedicated to modular synthesis and live electronic music.\n\nAn encounter between machines, human intuition and sonic experimentation. From hypnotic sequences and evolving textures to raw rhythms and unpredictable soundscapes, six artists explore the possibilities of electronic music through patch cables, voltage and real-time improvisation.\n\nNo boundaries, just sound in constant evolution.\n\nLive performances:\n\nBILL HATES\n\nSELTEN\n\nKOSEI\n\nTHE GLAD SCIENTIST\n\nXIR MUREN\n\nKENJI CO\n\nFree entry upon presentation of the event flyer. A valid ID is mandatory for admission.\n\nCome curious. Leave connected.",
+  "lineup": "<artist id=\"98928\">Bill Hates</artist> \n<artist id=\"76921\">Selten</artist> \n<artist id=\"126133\">KOSEI</artist> \nTHE GLAD SCIENTIST\nXIR MUREN \nKENJI CO",
+  "images": [
+   {
+    "filename": "https://images.ra.co/4e07eaffa409518e55c318e1b32e60436445a365.jpg"
+   }
+  ],
+  "venue": {
+   "name": "TBA - Elevé Social Club",
+   "address": null,
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Bill Hates",
+    "contentUrl": "/dj/billhates",
+    "image": "https://static.ra.co/images/profiles/square/billhates.jpg?dateUpdated=1788297465700"
+   },
+   {
+    "name": "Selten",
+    "contentUrl": "/dj/selten",
+    "image": "https://static.ra.co/images/profiles/square/selten.jpg?dateUpdated=1515428408000"
+   },
+   {
+    "name": "KOSEI",
+    "contentUrl": "/dj/kosei",
+    "image": "https://static.ra.co/images/profiles/square/kosei.jpg?dateUpdated=1777537954010"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Barcelona Modular Society"
+   }
+  ]
+ },
+ "2591239": {
+  "id": "2591239",
+  "title": "Move Your Body",
+  "date": "2026-12-27T00:00:00.000",
+  "startTime": "2026-12-27T23:59:00.000",
+  "endTime": "2026-12-28T06:00:00.000",
+  "cost": "10€",
+  "isTicketed": true,
+  "attending": 45,
+  "content": "",
+  "lineup": "<artist id=\"127864\">Mila Morr</artist> \n<artist id=\"103638\">Civic Grief</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/c0e4457802cbd874b3d40c1569eaafdef6f61506.jpg"
+   },
+   {
+    "filename": "https://images.ra.co/f049795fe9e7f6039d19122e7759da5fd73a90fc.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Macarena Club",
+   "address": "Carrer Nou de Sant Francesc, 5; 08002 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Mila Morr",
+    "contentUrl": "/dj/milamorr",
+    "image": "https://static.ra.co/images/profiles/square/milamorr.jpg?dateUpdated=1692310283000"
+   },
+   {
+    "name": "Civic Grief",
+    "contentUrl": "/dj/civicgrief",
+    "image": "https://static.ra.co/images/profiles/square/civicgrief.jpg?dateUpdated=1664981112000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "MacarenaClub"
+   },
+   {
+    "name": "Move Your Body"
+   }
+  ]
+ },
+ "2612172": {
+  "id": "2612172",
+  "title": "Selektah Sessions",
+  "date": "2026-12-27T00:00:00.000",
+  "startTime": "2026-12-27T22:30:00.000",
+  "endTime": "2026-12-28T03:00:00.000",
+  "cost": "0",
+  "isTicketed": false,
+  "attending": 5,
+  "content": "Come join us as we host a night for everyone sticking around in the city over the Christmas holidays.\n\nUNDA presents SELEKTAH SESSIONS — a night of good music, moving through broken beats, house, and feel-good sounds to keep you moving throughout the night.\n\nThree DJs, each bringing their own selection, sound, and energy to the room.\n\nGood music, good people, and a reason to dance.\n\n>>> FREE ENTRY <<<",
+  "lineup": "<artist id=\"145667\">Leon James</artist> \n<artist id=\"179666\">Greg T</artist> \n<artist id=\"150283\">jbdeq</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/e97ec54feef2ed01903c60c429324ce9a35486fb.jpg"
+   }
+  ],
+  "venue": {
+   "name": "Garage 442",
+   "address": "Avinguda Diagonal, 442, 08037 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Leon James",
+    "contentUrl": "/dj/leonjames",
+    "image": "https://static.ra.co/images/profiles/square/leonjames.jpg?dateUpdated=1780155889850"
+   },
+   {
+    "name": "Greg T",
+    "contentUrl": "/dj/gregt",
+    "image": "https://static.ra.co/images/profiles/square/gregt.jpg?dateUpdated=1774431683000"
+   },
+   {
+    "name": "jbdeq",
+    "contentUrl": "/dj/jbdeq",
+    "image": "https://static.ra.co/images/profiles/square/jbdeq.jpg?dateUpdated=1727957202000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "UNDA"
+   }
+  ]
+ },
+ "2583655": {
+  "id": "2583655",
+  "title": "FLESH - K¡!NKY TECHNO",
+  "date": "2026-12-27T00:00:00.000",
+  "startTime": "2026-12-27T17:00:00.000",
+  "endTime": "2026-12-27T23:59:00.000",
+  "cost": "15€",
+  "isTicketed": true,
+  "attending": 50,
+  "content": "FLESH - K¡!NKY TECHNO\nSUNDAYS AFTER CHILL\n\nDomingo, 27 de diciembre\nDe 17:00h a 00:00h\nDANCE FLOOR - PLAYROOM - ZONA EXTERIOR\n\nSin malas vibras de la puerta para adentro.\nNuestra \"door bitch\" se encarga de que Flesh siga siendo tu espacio seguro.\n\nDetroit Club - Pgte. Can Polític 13, L'H\n\nSin filtros - Auténtico - Tuyo\n\nORGANIZA: NSTY NIGHTS & HOFT\n\nDresscode: K¡!NKY, Festish, Dark, Gothic, Harness, Latex, Leather, Straps, Sexy Costumes, Lingerie, Jockstraps, Bare Skin, Vinyl...\nShow your sexy side!\nNo streetwear!!!\n\n- La decisión final sobre la entrada la tiene nuestro equipo de puerta. No se realizarán devoluciones si no se respeta el dress code.\n\nConoce las normas\n- No significa no.\n- Respeta los límites de los demás.\n- El consentimiento es imprescindible.\n- Nunca toques a nadie sin pedir permiso.\n- Pregunta antes de unirte a cualquier interacción o sesión de play.\n- No están permitidas las fotos ni los vídeos.\n- El dress code es obligatorio.\n\nSi en cualquier momento te sientes incómod@ o insegur@, puedes acudir a nuestro equipo de Awareness. Estarán encantad@s de ayudarte.\n\n******************\n\nFLESH - Sundays After Chill\n\nSunday, December 27th\nK¡!NKY TECHNO\nFrom 17:00 to 00:00\nDANCEFLOOR - PLAYROOM - OUTDOOR AREA\n\nNo bad vibes past the door.\nOur “door bitch” keeps Flesh your safe space.\n\nDetroit Club - Pgte. Can Polític 13, L'H\nUnfiltered - Authentic - Yours\n\nDresscode:\nKinky, Fetish, Dark, Gothic, Harness, Latex, Leather, Straps, Sexy Costumes, Lingerie, Jockstraps, Bare Skin, Vinyl...\nShow your sexy side!\nNo streetwear!!!\n\n- The final decision regarding entry rests with our door team. No refunds will be issued if the dress code is not followed.\n\nKnow the rules:\n- no is no / respect boundaries\n- consent is key\n- never touch anybody without asking\n- ask before joining play\n- no photos/ videos allowed\n- dresscode is mandatory\n\nIf you feel unsafe, you can always talk to our awareness team, they are very happy to help! ",
+  "lineup": "<artist id=\"189153\">VILLANELLE</artist> \nMIA SHADOW\n<artist id=\"176862\">Daryl Kaplan</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/ea035a08b663eabb9fdc00908f71d31486dbd24f.png"
+   }
+  ],
+  "venue": {
+   "name": "DETROIT CLUB",
+   "address": "Passatge Can Polític, 13, b, 08907 Hospitalet de Llobregat, Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "VILLANELLE",
+    "contentUrl": "/dj/villanelle",
+    "image": "https://static.ra.co/images/profiles/square/villanelle.jpg?dateUpdated=1796139675787"
+   },
+   {
+    "name": "Daryl Kaplan",
+    "contentUrl": "/dj/darylkaplan",
+    "image": "https://static.ra.co/images/profiles/square/darylkaplan.jpg?dateUpdated=1770114837000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "MYRIEL"
+   },
+   {
+    "name": "HOFT Barcelona"
+   }
+  ]
+ },
+ "2571720": {
+  "id": "2571720",
+  "title": "PRISM HARD pres Fernanda Martins & Lukas",
+  "date": "2026-12-24T00:00:00.000",
+  "startTime": "2026-12-24T23:59:00.000",
+  "endTime": "2026-12-25T06:00:00.000",
+  "cost": "40",
+  "isTicketed": true,
+  "attending": 335,
+  "content": "",
+  "lineup": "<artist id=\"19416\">Fernanda Martins</artist>\n<artist id=\"24245\">DJ Lukas</artist> \n<artist id=\"142155\">BRUCE GEE</artist>",
+  "images": [
+   {
+    "filename": "https://images.ra.co/272464bb32ad25736563c2825d9389d861a7ac48.jpg"
+   }
+  ],
+  "venue": {
+   "name": "INPUT High Fidelity Dance Club",
+   "address": "Avenida de Francesc Ferrer i Guàrdia, 13-27; 08038 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Fernanda Martins",
+    "contentUrl": "/dj/fernandamartins",
+    "image": "https://static.ra.co/images/profiles/square/fernandamartins.jpg?dateUpdated=1677256276000"
+   },
+   {
+    "name": "DJ Lukas",
+    "contentUrl": "/dj/djlukas",
+    "image": "https://static.ra.co/images/profiles/square/djlukas.jpg?dateUpdated=1732284956000"
+   },
+   {
+    "name": "BRUCE GEE",
+    "contentUrl": "/dj/brucegee",
+    "image": "https://static.ra.co/images/profiles/square/brucegee.jpg?dateUpdated=1780567319727"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "INPUT High Fidelity Dance Club"
+   }
+  ]
+ }
+}
