@@ -596,7 +596,7 @@
   },
   {
    "slug": "la_agenda_24dic",
-   "status": "programado",
+   "status": "publicado",
    "date": "2026-12-24T18:30",
    "format": "carousel",
    "via": "windsor",
@@ -613,7 +613,8 @@
    ],
    "datos": "posts/2026-12-24/agenda/datos/fiestas_24-27dic_ra.csv",
    "note": "LA AGENDA 24-27/12: 26 fiestas (13 Madrid + FClub Sonseca, 13 Barcelona). RA GraphQL 24/12 ~08:10: 72 fiestas únicas Madrid y 66 Barcelona del 24 al 27 (sin duplicados ni canceladas). Fuera: Bunkers (publicado 20/12), Slow Club (Índice 03), NITRO (fecha dudosa), elrow/LOOP. Portada DVS1 (prensa RA).",
-   "trigger": "trig_01BKwVsYgrjNhRseVTKibJNj"
+   "trigger": "trig_01BKwVsYgrjNhRseVTKibJNj",
+   "id": "18185709124447202"
   }
  ]
 }
