@@ -615,6 +615,24 @@
    "note": "LA AGENDA 24-27/12: 26 fiestas (13 Madrid + FClub Sonseca, 13 Barcelona). RA GraphQL 24/12 ~08:10: 72 fiestas únicas Madrid y 66 Barcelona del 24 al 27 (sin duplicados ni canceladas). Fuera: Bunkers (publicado 20/12), Slow Club (Índice 03), NITRO (fecha dudosa), elrow/LOOP. Portada DVS1 (prensa RA).",
    "trigger": "trig_01BKwVsYgrjNhRseVTKibJNj",
    "id": "18185709124447202"
+  },
+  {
+   "slug": "jamesbrown_20",
+   "status": "pendiente Diego",
+   "date": "2026-12-25T19:30",
+   "format": "reel",
+   "via": "Diego (a mano, con su música)",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-25/jamesbrown/su_btxt_jamesbrown_sin_musica.mp4",
+   "cover": "posts/2026-12-25/jamesbrown/cover.jpg",
+   "caption": "posts/2026-12-25/captions/jamesbrown.txt",
+   "audio": "lo pone Diego en Instagram (sugerencia: «Funky Drummer»)",
+   "tags": [],
+   "datos": "posts/2026-12-25/jamesbrown/datos/FUENTES.md",
+   "tema": "Funk y samples: 20 años sin James Brown. El break de «Funky Drummer», tocado por Clyde Stubblefield y sampleado en 2.288 canciones, y el edit de Danny Krivit para DJs.",
+   "note": "Viernes reel con la música de Diego. Efeméride: 20 años de la muerte de James Brown (25/12/2006). Datos propios de WhoSampled (consulta 25/12) y créditos de Discogs. Internacional: la semana iba toda en España. Render sin música; aviso a Diego a las 19:30 por recordatorio."
   }
  ]
 }
