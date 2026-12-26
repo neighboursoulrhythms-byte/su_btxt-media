@@ -634,6 +634,24 @@
    "tema": "Funk y samples: 20 años sin James Brown. El break de «Funky Drummer», tocado por Clyde Stubblefield y sampleado en 2.288 canciones, y el edit de Danny Krivit para DJs.",
    "note": "Viernes reel con la música de Diego. Efeméride: 20 años de la muerte de James Brown (25/12/2006). Datos propios de WhoSampled (consulta 25/12) y créditos de Discogs. Internacional: la semana iba toda en España. Render sin música; aviso a Diego a las 19:30 por recordatorio. 25/12 19:30: aviso enviado a Diego (push con enlace, tema y copy + .mp4). Comprobar el lunes 28/12 con Windsor si salió y anotar el id.",
    "trigger": "trig_01DShobDsEGv5ChmdPZ5GZ3d"
+  },
+  {
+   "slug": "blitz_caja",
+   "status": "programado",
+   "date": "2026-12-26T13:00",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-26/blitz/s1-s7.jpg",
+   "caption": "posts/2026-12-26/captions/blitz.txt",
+   "tags": [
+    "blitz_music_club"
+   ],
+   "datos": "posts/2026-12-26/blitz/datos/FUENTES.md",
+   "trigger": "trig_01Y7WdAuqWqXQRWNBDzj1Y85",
+   "note": "Sábado: carrusel de fotos. BLITZ (Múnich) cerró en agosto, se desmontó y saca CHBDX001 (6x12\" en caja de madera, agotada); vuelve con NYD CRUISE XXX-TRA LARGE 1-3/1 en Prinzregentenstraße 1. Internacional (semana con 5 de 6 piezas España). Fuentes: blitz.club, RA GraphQL, Groove 25/12. Fotos: Simon Vorhammer (sala), BLITZ (fachada, caja)."
   }
  ]
 }
