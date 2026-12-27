@@ -653,6 +653,26 @@
    "trigger": "trig_01Y7WdAuqWqXQRWNBDzj1Y85",
    "note": "Sábado: carrusel de fotos. BLITZ (Múnich) cerró en agosto, se desmontó y saca CHBDX001 (6x12\" en caja de madera, agotada); vuelve con NYD CRUISE XXX-TRA LARGE 1-3/1 en Prinzregentenstraße 1. Internacional (semana con 5 de 6 piezas España). Fuentes: blitz.club, RA GraphQL, Groove 25/12. Fotos: Simon Vorhammer (sala), BLITZ (fachada, caja).",
    "id": "18068338571531657"
+  },
+  {
+   "slug": "atkins_infiniti",
+   "status": "programado",
+   "date": "2026-12-27T13:00",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-27/atkins_infiniti/su_btxt_atkins_infiniti_audio.mp4",
+   "cover": "posts/2026-12-27/atkins_infiniti/cover.jpg",
+   "caption": "posts/2026-12-27/captions/atkins_infiniti.txt",
+   "audio": "base propia engine/techno.py (dub, semilla 875731, 124,9 bpm)",
+   "tags": [
+    "tresorberlin"
+   ],
+   "datos": "posts/2026-12-27/atkins_infiniti/datos/FUENTES.md",
+   "tema": "Techno de Detroit: Juan Atkins, pionero del techno, y la reedición de «Infiniti Collection» en Tresor, que salió dos días antes de su muerte. «Game One», Moritz von Oswald y Model 500.",
+   "note": "Domingo reel con música nuestra (base propia; el anterior de mié/dom, 23/12, fue tema libre). Infiniti Collection (Tresor, 30/10/2026) y muerte de Juan Atkins (1/11/2026). Internacional (semana 4 de 7 España). Fotos de prensa RA, portada Tresor, galleta Discogs Tresor 48. techno.py arreglado: el registro mezclaba entradas de tema libre sin 'seed'."
   }
  ]
 }

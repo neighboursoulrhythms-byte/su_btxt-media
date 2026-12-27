@@ -104,12 +104,12 @@ def make_track(path, dur, style=None, seed=None, log=True):
         except Exception: used = []
     r0 = np.random.default_rng()
     if seed is None:
-        seen = {u["seed"] for u in used}
+        seen = {u.get("seed") for u in used}
         seed = int(r0.integers(1, 10 ** 6))
         while seed in seen: seed = int(r0.integers(1, 10 ** 6))
     r = np.random.default_rng(seed)
     if style is None:
-        last = used[-1]["style"] if used else None
+        last = next((u["style"] for u in reversed(used) if "style" in u), None)
         style = r.choice([s for s in STYLES if s != last])
     bpm = {"dub": r.uniform(122, 127), "rumble": r.uniform(129, 135), "acid": r.uniform(127, 132), "perc": r.uniform(125, 130)}[style]
     bpm = round(float(bpm), 1)
