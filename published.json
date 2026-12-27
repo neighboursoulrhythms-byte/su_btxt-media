@@ -656,7 +656,7 @@
   },
   {
    "slug": "atkins_infiniti",
-   "status": "programado",
+   "status": "publicado",
    "date": "2026-12-27T13:00",
    "format": "reel",
    "via": "windsor",
@@ -673,7 +673,8 @@
    "datos": "posts/2026-12-27/atkins_infiniti/datos/FUENTES.md",
    "tema": "Techno de Detroit: Juan Atkins, pionero del techno, y la reedición de «Infiniti Collection» en Tresor, que salió dos días antes de su muerte. «Game One», Moritz von Oswald y Model 500.",
    "note": "Domingo reel con música nuestra (base propia; el anterior de mié/dom, 23/12, fue tema libre). Infiniti Collection (Tresor, 30/10/2026) y muerte de Juan Atkins (1/11/2026). Internacional (semana 4 de 7 España). Fotos de prensa RA, portada Tresor, galleta Discogs Tresor 48. techno.py arreglado: el registro mezclaba entradas de tema libre sin 'seed'.",
-   "trigger": "trig_01PJfhRYjeoTbTB4TT1dMABi"
+   "trigger": "trig_01PJfhRYjeoTbTB4TT1dMABi",
+   "id": "18191020711424841"
   }
  ]
 }
