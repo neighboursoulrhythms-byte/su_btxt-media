@@ -548,7 +548,7 @@
    ],
    "datos": "posts/2026-12-21/deskomunal/datos/FUENTES.md",
    "trigger": "trig_01MHBu8wHYvL7h1Qx53QkHue",
-   "note": "Lunes reel. Adelantado a las 17:30 porque el concierto es a las 20:00. No decir que la sala desaparece: se va el equipo y buscan relevo. Metricool sigue desconectado (hay que reconectarlo). 21/12 17:30: NO publicado por la API; la regla nueva del PLAYBOOK (lun y vie, reel con la música de Diego) es posterior al recordatorio. Enviado a Diego con enlace, copy y tema. Comprobar el 22/12 con Windsor si salió y anotar el id.",
+   "note": "Lunes reel. Adelantado a las 17:30 porque el concierto es a las 20:00. No decir que la sala desaparece: se va el equipo y buscan relevo. Metricool sigue desconectado (hay que reconectarlo). 21/12 17:30: NO publicado por la API; la regla nueva del PLAYBOOK (lun y vie, reel con la música de Diego) es posterior al recordatorio. Enviado a Diego con enlace, copy y tema. Comprobar el 22/12 con Windsor si salió y anotar el id. 28/12: comprobado con Windsor (media de los últimos 14 días): no aparece en la cuenta. Sigue pendiente Diego (ojo: la caché de Windsor tampoco devuelve los posts del 22 y 26/12, así que puede estar incompleta).",
    "tema": "Concierto en Barcelona: Anna Andreu cierra La Deskomunal, la sala de Sants que ella misma estrenó en 2020. Salas de conciertos y música en directo en Barcelona."
   },
   {
@@ -632,7 +632,7 @@
    "tags": [],
    "datos": "posts/2026-12-25/jamesbrown/datos/FUENTES.md",
    "tema": "Funk y samples: 20 años sin James Brown. El break de «Funky Drummer», tocado por Clyde Stubblefield y sampleado en 2.288 canciones, y el edit de Danny Krivit para DJs.",
-   "note": "Viernes reel con la música de Diego. Efeméride: 20 años de la muerte de James Brown (25/12/2006). Datos propios de WhoSampled (consulta 25/12) y créditos de Discogs. Internacional: la semana iba toda en España. Render sin música; aviso a Diego a las 19:30 por recordatorio. 25/12 19:30: aviso enviado a Diego (push con enlace, tema y copy + .mp4). Comprobar el lunes 28/12 con Windsor si salió y anotar el id.",
+   "note": "Viernes reel con la música de Diego. Efeméride: 20 años de la muerte de James Brown (25/12/2006). Datos propios de WhoSampled (consulta 25/12) y créditos de Discogs. Internacional: la semana iba toda en España. Render sin música; aviso a Diego a las 19:30 por recordatorio. 25/12 19:30: aviso enviado a Diego (push con enlace, tema y copy + .mp4). Comprobar el lunes 28/12 con Windsor si salió y anotar el id. 28/12: comprobado con Windsor (media de los últimos 14 días): no aparece en la cuenta. Sigue pendiente Diego (ojo: la caché de Windsor tampoco devuelve los posts del 22 y 26/12, así que puede estar incompleta).",
    "trigger": "trig_01DShobDsEGv5ChmdPZ5GZ3d"
   },
   {
@@ -675,6 +675,27 @@
    "note": "Domingo reel con música nuestra (base propia; el anterior de mié/dom, 23/12, fue tema libre). Infiniti Collection (Tresor, 30/10/2026) y muerte de Juan Atkins (1/11/2026). Internacional (semana 4 de 7 España). Fotos de prensa RA, portada Tresor, galleta Discogs Tresor 48. techno.py arreglado: el registro mezclaba entradas de tema libre sin 'seed'.",
    "trigger": "trig_01PJfhRYjeoTbTB4TT1dMABi",
    "id": "18191020711424841"
+  },
+  {
+   "slug": "villanos_lapsus",
+   "status": "pendiente Diego",
+   "date": "2026-12-28T19:30",
+   "format": "reel",
+   "via": "Diego (a mano, con su música)",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-28/villanos_lapsus/su_btxt_villanos_lapsus_sin_musica.mp4",
+   "cover": "posts/2026-12-28/villanos_lapsus/cover.jpg",
+   "caption": "posts/2026-12-28/captions/villanos_lapsus.txt",
+   "audio": "lo pone Diego en Instagram (sugerencia: algo de Phase Fatale o de DjRUM)",
+   "tags": [
+    "lapsus_barcelona",
+    "salavillanos"
+   ],
+   "datos": "posts/2026-12-28/villanos_lapsus/datos/FUENTES.md",
+   "tema": "Techno en Madrid: Lapsus, la plataforma barcelonesa de LAUT, se queda la dirección artística de Club Villanos (Sala Villanos). Llegan Phase Fatale, DjRUM, Mathew Jonson y Photek en enero de 2027.",
+   "note": "Lunes reel con la música de Diego. Noticia de la semana (radar 28/12, señal 01) + dato propio: barrido RA Madrid 2026, 56 noches firmadas por el propio club, Nacho Marco 10, DjRUM 414 apuntados (4.º del año en la sala). Render sin música, 37,6 s. Aviso a Diego a las 19:30 por recordatorio."
   }
  ]
 }
