@@ -16,6 +16,10 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 - Mejor que ocupe más espacio en pantalla a que se quede corto: titular de reel a 72-82 px, texto de apoyo a 38-40 px y más tiempo por escena (5-7 s). Si hace falta, el reel puede pasar de 45 s.
 - Cuando un dato sea una lista (artistas, clubs, fechas), se enseña la lista entera en pantalla a modo visual, no solo el nombre que más se repite.
 
+## 1b-bis. Nunca nombrar a RA en los textos (Diego, 28/12)
+- Ni en pantalla ni en el copy: nada de «apuntados en RA», «según RA», «fichas de RA», «entradas vendidas en RA». Los datos se cuentan como nuestros («414 personas apuntadas», «82 artistas en sus carteles»). Solo se nombra a RA si la noticia es sobre RA. El método completo (fuentes) va en datos/FUENTES.md, no en el texto; Excepción: cuando sea de verdad necesario (p. ej., la slide de método de un Índice), y solo ahí.
+- Con Diego se habla siempre en castellano (avisos, resúmenes y respuestas).
+
 ## 1c. Entrega de reels a Diego (28/12)
 - A Diego no le llegan los avisos por correo. Cada reel que tenga que subir él se le manda también por el chat de la sesión con SendUserFile (el .mp4), junto con el Tema y el copy en SendUserMessage, en el momento de producirlo y otra vez a la hora del post.
 

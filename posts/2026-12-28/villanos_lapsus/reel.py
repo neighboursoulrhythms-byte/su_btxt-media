@@ -135,7 +135,7 @@ def s4b(im, d, lt):
 
 def s5(im, d, lt):
     head(im, "DjRUM vuelve a una sala que ya llenó en *marzo.*", Y, 82, lt)
-    if lt > 0.5: para(d, "Aquella noche juntó 414 apuntados en RA, una de las cuatro más seguidas del año en Villanos. El 15 de enero vuelve con CEE, el sello de club de Lapsus, y ya es la fecha de enero con más gente apuntada.", Y + 30)
+    if lt > 0.5: para(d, "Aquella noche juntó a 414 personas apuntadas, una de las cuatro con más tirón del año en Villanos. El 15 de enero vuelve con CEE, el sello de club de Lapsus, y ya es la fecha de enero con más gente apuntada.", Y + 30)
 
 
 def s6(im, d, lt):
