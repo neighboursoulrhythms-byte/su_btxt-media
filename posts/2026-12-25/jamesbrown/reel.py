@@ -72,19 +72,19 @@ def card(title, sub, size=100, kicker=None, first=False):
 
 def end(im, lt):
     d = ImageDraw.Draw(im); d.rectangle((0, 0, W, H), fill=LIME)
-    for t, s, y, k in (("Síguenos:", 112, 760, "head"), ("@su_btxt", 120, 900, "head"), ("Lo que hay debajo del titular.", 36, 1080, "ui")):
+    for t, s, y, k in (("Síguenos:", 112, 760, "head"), ("@su_btxt", 120, 900, "head"), ("La letra pequeña de la música de club.", 34, 1080, "ui")):
         f = F(k, s); d.text(((W - d.textlength(t, font=f)) / 2, y), t, font=f, fill=BLACK)
 
 
 # (base, duración, dibujo, paneo x0→x1, zoom z0→z1)
 SC = [
-    (full(IMG + "hamburg.jpg"), 4.6, card("20 años sin James Brown. Su *batería* sigue sonando.", "Murió un día de Navidad, el de 2006, en Atlanta. Tenía 73 años.", 100, "HOY HACE 20 AÑOS · FUNK", True), 0.45, 0.55, 1.0, 1.05),
-    (poster(IMG + "fd7.jpg", y=230, wk=0.78), 4.8, card("El break más famoso no lo tocó *él.*", "Lo tocó Clyde Stubblefield en «Funky Drummer», grabado en Cincinnati en noviembre de 1969. Su nombre no salía en el single.", 100), 0.5, 0.5, 1.0, 1.04),
-    (poster(IMG + "jb_discogs.jpg", y=260, wk=0.92), 4.4, card("WhoSampled lo encuentra en 2.288 *canciones.*", "«Funky Drummer», de Public Enemy a Dr. Dre. Contadas esta mañana.", 100), 0.5, 0.5, 1.0, 1.04),
-    (full(IMG + "anefo77.jpg"), 5.0, card("En 1971, Brown le regaló sus promos a un *chaval.*", "Era Danny Krivit, de Nueva York. Acabaría pinchando en Body & Soul.", 100), 0.35, 0.6, 1.0, 1.04),
-    (poster(IMG + "jungle_us.jpg", y=230, wk=0.78), 5.0, card("Quince años después, el chaval estiró el *break.*", "Krivit firmó la «Bonus Beat Reprise» de «In The Jungle Groove» (1986): casi tres minutos de batería.", 100), 0.5, 0.5, 1.0, 1.04),
-    (full(IMG + "hamburg.jpg"), 4.6, card("WhoSampled le cuenta 19.607 *samples.*", "Esta noche alguien volverá a pinchar ese break. Igual sin saber de quién es.", 100), 0.9, 0.75, 1.04, 1.1),
-    (None, 1.8, end, 0, 0, 1, 1),
+    (full(IMG + "hamburg.jpg"), 6.2, card("James Brown murió hace 20 años, pero su *batería* sigue sonando cada noche.", "Murió el día de Navidad de 2006 en Atlanta, con 73 años. Desde entonces su música no ha dejado de sonar en las cabinas, aunque muchas veces lo haga a trozos.", 80, "JAMES BROWN · 20 AÑOS · FUNK", True), 0.45, 0.55, 1.0, 1.05),
+    (poster(IMG + "fd7.jpg", y=230, wk=0.78), 6.4, card("El break más famoso de su carrera no lo tocó *él.*", "Lo tocó su batería, Clyde Stubblefield, en «Funky Drummer», que grabaron en Cincinnati en noviembre de 1969. Y su nombre ni siquiera aparecía en el single.", 80), 0.5, 0.5, 1.0, 1.04),
+    (poster(IMG + "jb_discogs.jpg", y=260, wk=0.92), 6.2, card("WhoSampled encuentra ese mismo break en 2.288 *canciones.*", "Va de Public Enemy a Dr. Dre, y lo contamos el día de Navidad. Con los años, a Stubblefield se le acabó conociendo como el batería más sampleado del mundo.", 80), 0.5, 0.5, 1.0, 1.04),
+    (full(IMG + "anefo77.jpg"), 6.2, card("En 1971, James Brown le regaló sus promos a un *chaval* de Nueva York.", "Se llamaba Danny Krivit y con el tiempo acabaría pinchando en Body & Soul, la fiesta neoyorquina que arrancó en 1996.", 80), 0.35, 0.6, 1.0, 1.04),
+    (poster(IMG + "jungle_us.jpg", y=230, wk=0.78), 6.4, card("Quince años después, aquel chaval estiró el break para la *pista.*", "Krivit firmó la «Bonus Beat Reprise» de «In The Jungle Groove», el recopilatorio de 1986: casi tres minutos solo de batería, una herramienta perfecta para mezclar.", 80), 0.5, 0.5, 1.0, 1.04),
+    (full(IMG + "hamburg.jpg"), 6.2, card("En total, WhoSampled le cuenta a James Brown 19.607 *samples.*", "Esta noche alguien volverá a pinchar ese break en algún club, y es muy posible que buena parte de la pista no sepa de quién es.", 80), 0.9, 0.75, 1.04, 1.1),
+    (None, 2.2, end, 0, 0, 1, 1),
 ]
 DUR = sum(s[1] for s in SC)
 
