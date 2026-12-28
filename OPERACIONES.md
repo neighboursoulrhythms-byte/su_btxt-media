@@ -46,3 +46,7 @@
 
 ## 15/12 · Formato que acepta la API
 - Windsor/Instagram solo acepta imágenes entre 4:5 y 1.91:1. El 3:4 (1080×1440) del PLAYBOOK se rechaza: renderizar fotos y carruseles a 1080×1350 (4:5), que es lo más vertical que admite.
+
+## 28/12 · Metricool reconectado
+- Diego reconectó Metricool el 28/12 (blogId 950411, Instagram su_btxt + página de Facebook). Vuelve a ser la vía normal: createScheduledPost en instagram + facebook. Reels de lunes y viernes con autoPublish false (le llega a la app de Metricool con vídeo y copy cargados); además se le manda el .mp4 por el chat. Windsor queda de respaldo.
+- Vídeo: no hay en el banco metraje libre de clubs que no sean elrow ni archivo de artistas. Hasta tener una fuente de vídeo con licencia, los reels se hacen con imágenes en movimiento (cámara, vinilo girando, luz a tempo, flyers que entran) y se pide a salas y promotoras su vídeo de prensa.
