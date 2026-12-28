@@ -10,7 +10,7 @@ from kit import LIME, BLACK, WHITE, F, wordmark, grain
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
 IMG = HERE + "/img/"
-VID = ""
+VID = "/home/claude/banco/videos/"
 def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
 
 
@@ -134,8 +134,8 @@ def s4b(im, d, lt):
 
 
 def s5(im, d, lt):
-    head(im, "DjRUM vuelve a una sala que ya llenó en *marzo.*", Y, 82, lt)
-    if lt > 0.5: para(d, "Aquella noche juntó a 414 personas apuntadas, una de las cuatro con más tirón del año en Villanos. El 15 de enero vuelve con CEE, el sello de club de Lapsus, y ya es la fecha de enero con más gente apuntada.", Y + 30)
+    head(im, "DjRUM vuelve a Villanos, donde ya pinchó en *marzo.*", Y, 80, lt)
+    if lt > 0.5: para(d, "Aquella noche del 28 de marzo fue una de las que más gente movió en la sala en todo el año. Repite el 15 de enero de la mano de CEE, el sello de club de Lapsus, y de momento es la fecha de enero que más interés despierta.", Y + 30)
 
 
 def s6(im, d, lt):
@@ -155,8 +155,9 @@ def end(im, d, lt):
     f3 = F("ui", 34); t3 = "La letra pequeña de la música de club."; d.text(((W - d.textlength(t3, font=f3)) / 2, 1080), t3, font=f3, fill=BLACK)
 
 
-SC = [("img", SALA, 6.0, s1), ("img", CLUB, 6.6, s2), ("img", SALA2, 8.0, s3), ("img", FF, 6.0, s4), ("img", MJ, 5.4, s4b),
-      ("img", DJRUM, 6.8, s5), ("img", CLUB2, 6.4, s6), ("img", SALA3, 6.8, s7), (None, None, 2.4, end)]
+SC = [("vid", ("villanos_2026-10-16_IMG_0749.mp4", 2.0), 6.0, s1), ("vid", ("villanos_2026-10-16_IMG_0750.mp4", 3.0), 6.6, s2), ("vid", ("villanos_2026-10-16_IMG_0751.mp4", 20.0), 8.0, s3),
+      ("img", FF, 6.0, s4), ("img", MJ, 5.4, s4b), ("img", DJRUM, 6.8, s5), ("vid", ("villanos_2026-10-16_IMG_0752.mp4", 4.0), 6.4, s6),
+      ("vid", ("villanos_2026-10-16_IMG_0753.mp4", 2.0), 6.8, s7), (None, None, 2.4, end)]
 
 
 def render(out, stills=None):

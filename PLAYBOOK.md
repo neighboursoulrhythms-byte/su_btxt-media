@@ -58,6 +58,13 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 | Sáb | 13:00 | Foto única o carrusel de fotos |
 | Dom | 13:00 | Reel con música nuestra o lista guardable |
 
+## 6.0 TODO LO HACE LA RUTINA (Diego, 28/12 · manda sobre el resto de §6)
+- Diego no quiere dar OK ni subir nada: «quiero que hagas tú todo; yo solo pongo la música cuando sea estrictamente necesario».
+- **Todos los reels, también los de lunes y viernes, se programan en Metricool con autoPublish true** (Instagram + Facebook) y salen solos.
+- **Música de los reels de lunes y viernes:** canción de la biblioteca de Instagram puesta por la API: en Metricool, `instagramData.audioConfiguration.audioId` con una búsqueda «artista título» que encaje con la pieza (si devuelve varias candidatas, elegir el id exacto y reintentar). Si Metricool no lo acepta, probar Buffer (`search_instagram_audio` → `create_post` con `metadata.instagram.audio`). Solo si ninguna de las dos vías funciona, el reel va a Metricool con autoPublish false y se avisa a Diego (push + .mp4 por chat) para que ponga él la música.
+- Reels de miércoles y domingo: siguen con música nuestra (musica/ o engine/techno.py), como dice §6.
+- A Diego se le avisa siempre de lo que sale (SendUserMessage + SendUserFile), pero no se le pide nada.
+
 ## 6. Reels y música (Diego, 20-21/12)
 - La API no deja poner canciones con licencia ni elegir de la biblioteca de Instagram, y un reel publicado por la API **no deja cambiar el audio después**. Por eso hay dos tipos de reel.
 - **Rotación semanal (4 reels):**
