@@ -34,6 +34,55 @@ def window(base, u, x0, x1, z0, z1):
     return base.resize((W, H), Image.BILINEAR, box=(max(l, 0), t, min(l + cw, base.width), min(t + ch, base.height)))
 
 
+def disc_label(path, size, box=None):
+    src = Image.open(path).convert("RGB")
+    if box: src = src.crop(box)
+    w = min(src.size); src = src.crop(((src.width - w) // 2, (src.height - w) // 2, (src.width - w) // 2 + w, (src.height - w) // 2 + w))
+    return src.resize((size, size), Image.LANCZOS)
+
+
+def circle_mask(size):
+    m = Image.new("L", (size, size), 0); ImageDraw.Draw(m).ellipse((0, 0, size - 1, size - 1), fill=255); return m
+
+
+LABEL45 = disc_label(IMG + "fd7.jpg", 860); M45 = circle_mask(860)
+BG45 = poster(IMG + "fd7.jpg", y=230, wk=0.01)
+
+
+def spin45(lt):
+    """el 7" de King girando de verdad a 45 rpm"""
+    im = BG45.resize((W, H)).copy()
+    rot = LABEL45.rotate(-lt * 270, resample=Image.BICUBIC)
+    im.paste(rot, ((W - 860) // 2, 250), M45)
+    d = ImageDraw.Draw(im); d.ellipse((W // 2 - 14, 250 + 430 - 14, W // 2 + 14, 250 + 430 + 14), fill=(20, 20, 20))
+    return im
+
+
+JUNGLE = Image.open(IMG + "jungle_us.jpg").convert("RGB").resize((700, 700), Image.LANCZOS)
+JBG = poster(IMG + "jungle_us.jpg", y=230, wk=0.01).resize((W, H))
+VINYL = Image.new("RGB", (680, 680), (14, 14, 14)); _d = ImageDraw.Draw(VINYL)
+for r in range(330, 120, -6): _d.ellipse((340 - r, 340 - r, 340 + r, 340 + r), outline=(28 + (r % 12), 28 + (r % 12), 30 + (r % 12)), width=2)
+VINYL.paste(disc_label(IMG + "jungle_us.jpg", 230), (225, 225), circle_mask(230)); MV = circle_mask(680)
+
+
+def lp(lt):
+    """la portada de In The Jungle Groove se abre y sale el disco girando"""
+    im = JBG.copy(); u = min(1.0, lt / 1.6); u = 1 - (1 - u) ** 3
+    rot = VINYL.rotate(-lt * 200, resample=Image.BICUBIC)
+    im.paste(rot, (int(190 + u * 300), 260), MV)
+    im.paste(JUNGLE, (int(190 - u * 150), 250))
+    return im
+
+
+PHOTOS1 = [full(IMG + "hamburg.jpg"), full(IMG + "musicscene1969.jpg")]
+
+
+def intercut(lt):
+    """cortes rápidos entre Hamburgo 1973 y Music Scene 1969"""
+    k = int(lt / 1.55) % 2; u = (lt % 1.55) / 1.55
+    return window(PHOTOS1[k], u, 0.4, 0.6, 1.0 + 0.03 * k, 1.09 + 0.03 * k)
+
+
 def shade(im, start=0.46, k=0.96):
     a = np.asarray(im).astype(np.float32); y = np.linspace(0, 1, H)[:, None, None]
     m = np.clip((0.14 - y) / 0.14, 0, 1) * 0.5 + np.clip((y - start) / (0.655 - start), 0, 1) ** 1.1 * k
@@ -78,12 +127,12 @@ def end(im, lt):
 
 # (base, duración, dibujo, paneo x0→x1, zoom z0→z1)
 SC = [
-    (full(IMG + "hamburg.jpg"), 6.2, card("James Brown murió hace 20 años, pero su *batería* sigue sonando cada noche.", "Murió el día de Navidad de 2006 en Atlanta, con 73 años. Desde entonces su música no ha dejado de sonar en las cabinas, aunque muchas veces lo haga a trozos.", 80, "JAMES BROWN · 20 AÑOS · FUNK", True), 0.45, 0.55, 1.0, 1.05),
-    (poster(IMG + "fd7.jpg", y=230, wk=0.78), 6.4, card("El break más famoso de su carrera no lo tocó *él.*", "Lo tocó su batería, Clyde Stubblefield, en «Funky Drummer», que grabaron en Cincinnati en noviembre de 1969. Y su nombre ni siquiera aparecía en el single.", 80), 0.5, 0.5, 1.0, 1.04),
-    (poster(IMG + "jb_discogs.jpg", y=260, wk=0.92), 6.2, card("WhoSampled encuentra ese mismo break en 2.288 *canciones.*", "Va de Public Enemy a Dr. Dre, y lo contamos el día de Navidad. Con los años, a Stubblefield se le acabó conociendo como el batería más sampleado del mundo.", 80), 0.5, 0.5, 1.0, 1.04),
-    (full(IMG + "anefo77.jpg"), 6.2, card("En 1971, James Brown le regaló sus promos a un *chaval* de Nueva York.", "Se llamaba Danny Krivit y con el tiempo acabaría pinchando en Body & Soul, la fiesta neoyorquina que arrancó en 1996.", 80), 0.35, 0.6, 1.0, 1.04),
-    (poster(IMG + "jungle_us.jpg", y=230, wk=0.78), 6.4, card("Quince años después, aquel chaval estiró el break para la *pista.*", "Krivit firmó la «Bonus Beat Reprise» de «In The Jungle Groove», el recopilatorio de 1986: casi tres minutos solo de batería, una herramienta perfecta para mezclar.", 80), 0.5, 0.5, 1.0, 1.04),
-    (full(IMG + "hamburg.jpg"), 6.2, card("En total, WhoSampled le cuenta a James Brown 19.607 *samples.*", "Esta noche alguien volverá a pinchar ese break en algún club, y es muy posible que buena parte de la pista no sepa de quién es.", 80), 0.9, 0.75, 1.04, 1.1),
+    (intercut, 6.2, card("James Brown murió hace 20 años, pero su *batería* sigue sonando cada noche.", "Murió el día de Navidad de 2006 en Atlanta, con 73 años. Desde entonces su música no ha dejado de sonar en las cabinas, aunque muchas veces lo haga a trozos.", 80, "JAMES BROWN · 20 AÑOS · FUNK", True), 0.45, 0.55, 1.0, 1.05),
+    (spin45, 6.4, card("El break más famoso de su carrera no lo tocó *él.*", "Lo tocó su batería, Clyde Stubblefield, en «Funky Drummer», que grabaron en Cincinnati en noviembre de 1969. Y su nombre ni siquiera aparecía en el single.", 80), 0.5, 0.5, 1.0, 1.04),
+    (full(IMG + "jb_discogs.jpg"), 6.2, card("WhoSampled encuentra ese mismo break en 2.288 *canciones.*", "Va de Public Enemy a Dr. Dre, y lo contamos el día de Navidad. Con los años, a Stubblefield se le acabó conociendo como el batería más sampleado del mundo.", 80), 0.3, 0.7, 1.0, 1.12),
+    (full(IMG + "anefo77.jpg"), 6.2, card("En 1971, James Brown le regaló sus promos a un *chaval* de Nueva York.", "Se llamaba Danny Krivit y con el tiempo acabaría pinchando en Body & Soul, la fiesta neoyorquina que arrancó en 1996.", 80), 0.25, 0.7, 1.0, 1.12),
+    (lp, 6.4, card("Quince años después, aquel chaval estiró el break para la *pista.*", "Krivit firmó la «Bonus Beat Reprise» de «In The Jungle Groove», el recopilatorio de 1986: casi tres minutos solo de batería, una herramienta perfecta para mezclar.", 80), 0.5, 0.5, 1.0, 1.04),
+    (full(IMG + "hamburg.jpg"), 6.2, card("En total, WhoSampled le cuenta a James Brown 19.607 *samples.*", "Esta noche alguien volverá a pinchar ese break en algún club, y es muy posible que buena parte de la pista no sepa de quién es.", 80), 0.95, 0.6, 1.0, 1.16),
     (None, 2.2, end, 0, 0, 1, 1),
 ]
 DUR = sum(s[1] for s in SC)
@@ -96,7 +145,12 @@ def frame(k):
         acc += dur
     lt = t - acc
     if b is None: im = Image.new("RGB", (W, H), LIME); draw(im, lt); return im
-    im = grain(shade(window(b, lt / dur, x0, x1, z0, z1)), 4, 3)
+    im = b(lt) if callable(b) else window(b, lt / dur, x0, x1, z0, z1)
+    rng = np.random.default_rng(k)
+    if not callable(b) or b is intercut:  # temblor y parpadeo de película en las fotos
+        dx, dy = rng.integers(-3, 4, 2); im = im.transform(im.size, Image.AFFINE, (1, 0, dx, 0, 1, dy), Image.BILINEAR)
+        im = Image.eval(im, lambda v, f=float(1 + rng.normal(0, 0.025)): min(255, int(v * f)))
+    im = grain(shade(im), 4, k % 5)
     wordmark(ImageDraw.Draw(im), 64, 140, WHITE, 40); draw(im, lt); return im
 
 

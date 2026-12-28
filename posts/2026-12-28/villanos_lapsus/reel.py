@@ -18,13 +18,20 @@ def load(name, box, focus=(0.5, 0.5)):
     return ImageOps.fit(Image.open(IMG + name).convert("RGB"), box, Image.LANCZOS, centering=focus)
 
 
-def plate(src, lt, dur, top=150, zoom=0.05, dark=False):
-    """foto arriba con fundido a negro hacia el texto"""
+def plate(src, lt, dur, top=150, zoom=0.05, dark=False, sc=0, club=False, slide=False):
+    """foto arriba con fundido a negro; cámara en movimiento, luz que late a 124 bpm en las fotos de la sala"""
     im = Image.new("RGB", (W, H), BLACK)
-    z = 1 + zoom * lt / dur; w, h = src.size; cw, ch = int(w / z), int(h / z)
-    p = src.crop(((w - cw) // 2, (h - ch) // 2, (w - cw) // 2 + cw, (h - ch) // 2 + ch)).resize((w, h))
+    u = lt / dur; z = 1 + 0.16 * (1 - (1 - u) ** 2); w, h = src.size; cw, ch = int(w / z), int(h / z)
+    dirx = 1 if sc % 2 else -1; ox = int(dirx * (w - cw) * (u - 0.5)); oy = int(3 * np.sin(lt * 9.0))
+    l = (w - cw) // 2 + ox; t = (h - ch) // 2 + oy
+    p = src.crop((l, t, l + cw, t + ch)).resize((w, h), Image.BILINEAR)
     a = np.asarray(p).astype(np.float32)
     if dark: a *= 0.78
+    if club:
+        ph = (lt * 124 / 60) % 1.0; a = np.clip(a * (1 + 0.22 * np.exp(-ph * 7)), 0, 255)
+    if slide and lt < 0.6:
+        k = 1 - (1 - lt / 0.6) ** 3; sh = int((1 - k) * W * 0.6)
+        a = np.roll(a, sh, axis=1); a[:, :sh] = 0
     y = np.linspace(0, 1, h)[:, None, None]
     m = np.clip((y - 0.55) / 0.45, 0, 1) ** 1.3
     a = a * (1 - m) + np.array(BLACK) * m
@@ -159,13 +166,15 @@ def render(out, stills=None):
                               "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "14M", "-bufsize", "28M",
                               "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-an", out], stdin=subprocess.PIPE)
     want = set(int(round(s * FPS)) for s in (stills or [])); frames = []; fi = 0
-    for kind, src, dur, draw in SC:
+    for si, (kind, src, dur, draw) in enumerate(SC):
         n = int(round(dur * FPS)); c = Clip(src[0], src[1], dur) if kind == "vid" else None
         for k in range(n):
             lt = k / FPS
             if kind == "img":
                 top = 120
-                im = plate(src, lt, dur, top=top, zoom=0.06, dark=True)
+                im = plate(src, lt, dur, top=top, zoom=0.06, dark=True, sc=si,
+                           club=src is SALA or src is CLUB or src is SALA2 or src is CLUB2 or src is SALA3,
+                           slide=(src is FF or src is DJRUM or src is MJ))
                 im = grain(im, 5, fi % 5); wordmark(ImageDraw.Draw(im), 64, 70, WHITE, 40)
             elif kind == "vid":
                 im = grain(c.next(), 5, fi % 5); wordmark(ImageDraw.Draw(im), 64, 70, WHITE, 40)
