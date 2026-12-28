@@ -678,7 +678,7 @@
   },
   {
    "slug": "villanos_lapsus",
-   "status": "pendiente Diego",
+   "status": "publicado (v3)",
    "date": "2026-12-28T19:30",
    "format": "reel",
    "via": "Metricool (autoPublish false: Diego pone la música desde la app)",
@@ -696,10 +696,11 @@
    ],
    "datos": "posts/2026-12-28/villanos_lapsus/datos/FUENTES.md",
    "tema": "Techno en Madrid: Lapsus, la plataforma barcelonesa de LAUT, se queda la dirección artística de Club Villanos (Sala Villanos). Llegan Phase Fatale, DjRUM, Mathew Jonson y Photek en enero de 2027.",
-   "note": "Lunes reel con la música de Diego. Noticia de la semana (radar 28/12, señal 01) + dato propio: barrido RA Madrid 2026, 56 noches firmadas por el propio club, Nacho Marco 10, DjRUM 414 apuntados (4.º del año en la sala). Render sin música. 28/12 v2 (Diego): textos en pantalla desarrollados (sin frases de 2-3 palabras) y slide con los 82 artistas de los carteles de 2026 en RA (datos/artistas_villanos_2026.txt), 54,4 s. Enviado también por chat. Aviso a Diego a las 19:30 por recordatorio. 28/12 v3 (Diego): imágenes en movimiento (cámara, luz que late a 124 bpm en las fotos de la sala, flyers que entran). 28/12 19:30: aviso enviado a Diego (push + Metricool app; el .mp4 v3 ya se le mandó por chat a las 19:12). 28/12 v4 (Diego, 20:30): vídeo real de Sala Villanos (banco: videos/villanos_2026-10-16_IMG_0749-0753, noche de Danilo Plessow, 16/10/2026) en 5 escenas; slide de DjRUM reescrita sin cifra y sin RA.",
+   "note": "Lunes reel con la música de Diego. Noticia de la semana (radar 28/12, señal 01) + dato propio: barrido RA Madrid 2026, 56 noches firmadas por el propio club, Nacho Marco 10, DjRUM 414 apuntados (4.º del año en la sala). Render sin música. 28/12 v2 (Diego): textos en pantalla desarrollados (sin frases de 2-3 palabras) y slide con los 82 artistas de los carteles de 2026 en RA (datos/artistas_villanos_2026.txt), 54,4 s. Enviado también por chat. Aviso a Diego a las 19:30 por recordatorio. 28/12 v3 (Diego): imágenes en movimiento (cámara, luz que late a 124 bpm en las fotos de la sala, flyers que entran). 28/12 19:30: aviso enviado a Diego (push + Metricool app; el .mp4 v3 ya se le mandó por chat a las 19:12). 28/12 v4 (Diego, 20:30): vídeo real de Sala Villanos (banco: videos/villanos_2026-10-16_IMG_0749-0753, noche de Danilo Plessow, 16/10/2026) en 5 escenas; slide de DjRUM reescrita sin cifra y sin RA. 28/12 20:45: Metricool marca PUBLICADO en Instagram y Facebook (https://facebook.com/reel/1049192297553652) con la v3 (imágenes en movimiento, texto con «414 apuntados en RA»). La v4 con vídeo real queda lista en el repo; sustituirla exige borrar la publicada (pendiente de OK de Diego).",
    "trigger": "trig_014JYNtV9tk7G3DaneYeBJeM",
    "metricool_id": "490532679",
-   "metricool_uuid": "-5832506657781232464"
+   "metricool_uuid": "-5832506657781232464",
+   "facebook_id": "1049192297553652"
   }
  ]
 }
