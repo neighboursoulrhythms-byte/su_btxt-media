@@ -10,6 +10,15 @@ Reglas de Diego (14/12) + guía de rendimiento de Instagram 2025-2026. Manda sob
 - Sin «🇪🇸/» delante del texto. La línea en inglés «🇬🇧/ …» sí, corta.
 - Cada pieza tiene algo propio: opinión, dato nuestro (Índice su_btxt), comparación, ranking propio.
 
+## 1b. Textos en pantalla desarrollados (Diego, 28/12, NORMA para reels, carruseles y notas)
+- Prohibido escribir en frases de dos o tres palabras o en estilo telegrama («DjRUM vuelve.», «Enero suena distinto.», «Con los de casa.»). Eso suena a máquina y no se entiende al leer.
+- Cada titular de reel o slide es una frase completa, con sujeto, verbo y contexto, que se entienda sola (p. ej. «DjRUM vuelve a una sala que ya llenó en marzo.»). El texto de apoyo, 2-3 frases desarrolladas y con conectores, como lo contaría una persona.
+- Mejor que ocupe más espacio en pantalla a que se quede corto: titular de reel a 72-82 px, texto de apoyo a 38-40 px y más tiempo por escena (5-7 s). Si hace falta, el reel puede pasar de 45 s.
+- Cuando un dato sea una lista (artistas, clubs, fechas), se enseña la lista entera en pantalla a modo visual, no solo el nombre que más se repite.
+
+## 1c. Entrega de reels a Diego (28/12)
+- A Diego no le llegan los avisos por correo. Cada reel que tenga que subir él se le manda también por el chat de la sesión con SendUserFile (el .mp4), junto con el Tema y el copy en SendUserMessage, en el momento de producirlo y otra vez a la hora del post.
+
 ## 2. Formatos (variar, nunca la misma plantilla seguida)
 - **REGLA FIJA (Diego, 14/12): la portada de todo post de feed lleva una FOTO real.** Nunca una portada solo de texto (nota crema o fondo negro). Las notas de texto van como slide 2 o siguientes.
 - **Reels: 3-4 por semana.** El gancho está en el **fotograma 0**: el texto principal ya visible desde el primer frame (sin animación de entrada en la primera escena), 3-6 palabras grandes, en la zona central 3:4. Primer plano de acción (pista, cabina, luz), nunca logo. 15-45 s; hasta 90 s si la historia lo pide.

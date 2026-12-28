@@ -51,9 +51,10 @@ class Clip:
 def head(im, text, y_bottom, size, lt, anim=True):
     k = 1.0 if not anim else ease(lt / 0.35)
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    kit.headline(layer, 64, y_bottom, text, size, maxw=W - 130)
+    top = kit.headline(layer, 64, y_bottom, text, size, maxw=W - 130)
     if k < 1: layer.putalpha(layer.split()[3].point(lambda v: int(v * k)))
     im.paste(layer, (0, int((1 - k) * 60)), layer)
+    return top
 
 
 def small(d, text, y, col=LIME, size=32):
@@ -83,48 +84,61 @@ _c = Image.open(IMG + "club.png").convert("RGB"); CLUB2 = ImageOps.fit(_c.crop((
 _s = Image.open(IMG + "sala.jpg").convert("RGB"); SALA3 = ImageOps.fit(_s.crop((240, 60, 760, 575)), (1080, 1240), Image.LANCZOS)
 SQ = ()
 
-Y = 1560
+Y = 1440
+NAMES = ['Acid Hero', 'Acid Pauli', 'Andres Morales', 'Aries', 'Axel Boman', 'Cal Jader', 'CARISTA', 'Cinthie', 'Clyde', 'COEO', 'Crazy P', 'Dam Swindle', 'Damian Schwartz', 'Dan Shake', 'Danilo Plessow', 'Dave Lee', 'DJ Deep', 'DJ F', 'DJ Marcelle', 'DJ MBA', 'DJ Mois', 'DjRUM', 'ESTRELLA OR', 'Etienne De Crecy', 'F-on', 'Flaca', 'Floyd Lavine', 'freedomB', 'Hercules & Love Affair', 'Horse Meat Disco', 'ISAAC ARGA', 'Ivan Smagghe', 'Javi Frias', 'Jeremy Underground', 'Jimpster', 'Jose Rico', 'Kiko Navarro', 'KLAU', 'Kraak & Smaak', 'Kyle Hall', 'La Ind0', 'Laurence Guy', 'Lefto Early Bird', 'Lindstrom', 'Madame Excuse', 'Marcellus Pittman', 'Marcos Boricua', 'Mari.te', 'Matthew Herbert', 'Maya B', 'Mena G', 'Mount Kimbie', 'Nacho Marco', 'Nickodemus', 'Nil Cast', 'Nils Hoffmann', 'okgiorgio', 'Omar-S', 'Onelia', 'Paquita Gordon', 'Quantic', 'Rafa Santos', 'Rasto', 'Rayko', 'Romare', 'Sadar Bahar', 'Sama Yax', 'Satoshi Tomiie', 'SENDA FATAL', 'Specter', 'Steve Bug', 'Susobrino', 'System Olympia', 'Tarzsa', 'tINI', 'Tom Parada', 'Toni Aparisi', 'Tour-Maubourg', 'unsui', 'xacome', 'You_el', 'Yuksek']
 
 
 def s1(im, d, lt):
-    small(d, "CLUB VILLANOS · MADRID · LAPSUS", Y - 330)
-    head(im, "La casa de LAUT ya programa un club de *Madrid.*", Y, 92, lt, anim=False)
-    para(d, "Lapsus lleva la dirección artística de Club Villanos. Sin fecha de fin.", Y + 30)
+    top = head(im, "Lapsus, el equipo de LAUT en Barcelona, se pone al frente de un club de *Madrid.*", Y, 80, lt, anim=False)
+    small(d, "CLUB VILLANOS · MADRID · LAPSUS", top - 56)
+    para(d, "Lapsus ha tomado la dirección artística de Club Villanos, la parte de club de la Sala Villanos. Empezaron a trabajar con la sala en octubre y el acuerdo no tiene fecha de fin.", Y + 30)
 
 
 def s2(im, d, lt):
-    head(im, "«Que el club sea el *cabeza* de cartel.»", Y, 96, lt)
-    if lt > 0.5: para(d, "Es su frase de siempre, dicen Albert Salinas y Mario G. Quelart. Ahora la prueban donde estuvo la Sala Caracol.", Y + 30)
+    head(im, "Su lema es que el mayor éxito de un club es que el propio club sea el *cabeza* de cartel.", Y, 76, lt)
+    if lt > 0.5: para(d, "Lo dicen Albert Salinas, fundador de Lapsus, y Mario G. Quelart, su director artístico. Ahora lo ponen a prueba en el local de la calle Bernardino Obregón donde estuvo la Sala Caracol durante unos 30 años.", Y + 30)
 
 
 def s3(im, d, lt):
-    head(im, "Villanos ya iba por *libre.*", Y, 104, lt)
-    if lt > 0.5: para(d, "En 2026, el propio club firmó 56 noches en su sala. Nacho Marco pinchó en 10.", Y + 30)
+    ov = Image.new("RGB", (W, H), BLACK); im.paste(Image.blend(im, ov, 0.82))
+    d = ImageDraw.Draw(im); wordmark(d, 64, 70, WHITE, 40)
+    head(im, "En 2026, Villanos ya se programaba casi todo por su *cuenta.*", 420, 72, 1.0, anim=False)
+    para(d, "El propio club firmó 56 noches en su sala. Por sus carteles de este año han pasado %d artistas:" % len(NAMES), 445, size=38)
+    f = F("ui", 31); x, y = 66, 600; lh = 44
+    for i, n in enumerate(NAMES):
+        t = n + ("  ·  " if i < len(NAMES) - 1 else "")
+        k = min(1.0, max(0.0, (lt - 0.3 - i * 0.025) / 0.25))
+        if k <= 0: break
+        if x + d.textlength(n, font=f) > W - 66: x = 66; y += lh
+        col = LIME if n in ("Nacho Marco", "Acid Hero") else (236, 232, 222)
+        col = tuple(int(c * k) for c in col)
+        d.text((x, y), t, font=f, fill=col); x += d.textlength(t, font=f)
+    if lt > 3.2: para(d, "En lima, los dos que más repiten: Nacho Marco, en cartel 9 noches, y Acid Hero, en 5.", y + 70, col=LIME, size=32)
 
 
 def s4(im, d, lt):
-    head(im, "Enero suena *distinto.*", Y, 104, lt)
-    if lt > 0.5: para(d, "Tras un año de mucho disco y house, ALTEREGO abre el martes 5 con Phase Fatale.", Y + 30)
+    head(im, "El sonido de enero no se va a parecer al del año que *acaba.*", Y, 78, lt)
+    if lt > 0.5: para(d, "Después de un 2026 con mucho disco y mucho house, el ciclo nuevo lo abre ALTEREGO el martes 5 de enero, víspera de Reyes, con Phase Fatale en la cabina.", Y + 30)
 
 
 def s4b(im, d, lt):
-    head(im, "Mathew Jonson, en *directo.*", Y, 100, lt)
-    if lt > 0.5: para(d, "Sábado 16 de enero. Photek, el 29.", Y + 30)
+    head(im, "La segunda quincena trae a Mathew Jonson en *directo.*", Y, 80, lt)
+    if lt > 0.5: para(d, "Será el sábado 16 de enero. Dos semanas después, el viernes 29, llega Photek, uno de los nombres grandes del drum and bass británico.", Y + 30)
 
 
 def s5(im, d, lt):
-    head(im, "DjRUM *vuelve.*", Y, 112, lt)
-    if lt > 0.5: para(d, "En marzo juntó 414 apuntados, una de las cuatro noches más seguidas del año en la sala. El 15 de enero viene con CEE, el sello de club de Lapsus.", Y + 30)
+    head(im, "DjRUM vuelve a una sala que ya llenó en *marzo.*", Y, 82, lt)
+    if lt > 0.5: para(d, "Aquella noche juntó 414 apuntados en RA, una de las cuatro más seguidas del año en Villanos. El 15 de enero vuelve con CEE, el sello de club de Lapsus, y ya es la fecha de enero con más gente apuntada.", Y + 30)
 
 
 def s6(im, d, lt):
-    head(im, "Y con los de *casa.*", Y, 104, lt)
-    if lt > 0.5: para(d, "Relativa Radio, Casa Pangea y MATE también tendrán noche. Más sonido, más luz e imagen nueva del estudio madrileño Lamworld.", Y + 30)
+    head(im, "Los colectivos de Madrid también van a tener su *noche.*", Y, 80, lt)
+    if lt > 0.5: para(d, "Lapsus quiere trabajar de forma estable con ALTEREGO, Relativa Radio, Casa Pangea y MATE. Promete, además, mejor sonido, más luz y una imagen nueva firmada por el estudio madrileño Lamworld.", Y + 30)
 
 
 def s7(im, d, lt):
-    head(im, "Que llene el *club.*", Y, 108, lt)
-    if lt > 0.5: para(d, "Lapsus dice que parte de la noche de Madrid se ha ido a las afueras. Si Villanos llena por su nombre y no por el del invitado, habrá ganado la apuesta.", Y + 30)
+    head(im, "La apuesta saldrá bien si la gente va a Villanos sin mirar el *cartel.*", Y, 78, lt)
+    if lt > 0.5: para(d, "Lapsus cuenta que parte de la noche de Madrid se ha ido a salas de las afueras por las condiciones de algunos clubs. Si Villanos llena por su propio nombre, habrá ganado algo más que una buena temporada.", Y + 30)
 
 
 def end(im, d, lt):
@@ -134,8 +148,8 @@ def end(im, d, lt):
     f3 = F("ui", 34); t3 = "La letra pequeña de la música de club."; d.text(((W - d.textlength(t3, font=f3)) / 2, 1080), t3, font=f3, fill=BLACK)
 
 
-SC = [("img", SALA, 4.6, s1), ("img", CLUB, 4.6, s2), ("img", SALA2, 4.2, s3), ("img", FF, 4.6, s4), ("img", MJ, 3.2, s4b),
-      ("img", DJRUM, 4.8, s5), ("img", CLUB2, 4.6, s6), ("img", SALA3, 4.8, s7), (None, None, 2.2, end)]
+SC = [("img", SALA, 6.0, s1), ("img", CLUB, 6.6, s2), ("img", SALA2, 8.0, s3), ("img", FF, 6.0, s4), ("img", MJ, 5.4, s4b),
+      ("img", DJRUM, 6.8, s5), ("img", CLUB2, 6.4, s6), ("img", SALA3, 6.8, s7), (None, None, 2.4, end)]
 
 
 def render(out, stills=None):

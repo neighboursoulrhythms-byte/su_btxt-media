@@ -66,3 +66,6 @@ Referentes: la crónica y la columna de la prensa musical española (Nando Cruz,
 - Cierre del caption: «Lo que hay debajo del titular, en @su_btxt.» (o variante).
 - Precisión: nunca plurales o generalizaciones que la fuente no dice (Leipzig: un club, ost:end, no «clubs»).
 - Reels: rótulo final de 1 s con «Síguenos: @su_btxt».
+
+## Textos en pantalla (Diego, 28/12)
+- Nada de frases de dos o tres palabras ni estilo telegrama en reels y slides: «parece que hablamos en indio». Frases completas y desarrolladas, aunque ocupen más. Ver PLAYBOOK §1b.
