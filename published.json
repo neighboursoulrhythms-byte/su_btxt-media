@@ -701,6 +701,29 @@
    "metricool_id": "490532679",
    "metricool_uuid": "-5832506657781232464",
    "facebook_id": "1049192297553652"
+  },
+  {
+   "slug": "indice04_cierre",
+   "status": "programado",
+   "date": "2026-12-29T19:30",
+   "format": "carousel",
+   "via": "metricool (autoPublish true)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2026-12-29/indice04_cierre/s1-s8.jpg",
+   "caption": "posts/2026-12-29/captions/indice04_cierre.txt",
+   "tags": [
+    "speckaclub",
+    "thebassementclub",
+    "laboratorio_octogon",
+    "moog_barcelona"
+   ],
+   "datos": "posts/2026-12-29/indice04_cierre/datos/FUENTES.md",
+   "metricool_id": "491548613",
+   "metricool_uuid": "2782913409593331378",
+   "note": "Índice Nº 04 (semana 28/12-3/1). Barrido completo RA GraphQL 29/12 ~08:00: 1/10-28/12/2026 (3.514 registros, 2.572 noches de club) y mismo periodo 2025. Madrid: 561 de 1.066 a las 6:00 en punto; 137 a las 8:00 o más (Octogon 24, Lasociaciøn 20; 46 en ubicación por anunciar). Barcelona: 406 de 1.304 a las 3:00 o antes; 8 a las 8:00 o más. Nochevieja: Madrid 9 de 20, Barcelona 5 de 41. Fotos de sala de RA (Specka, berlinClub, The Bassement, Moog)."
   }
  ]
 }
