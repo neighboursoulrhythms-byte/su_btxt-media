@@ -1,0 +1,763 @@
+{
+ "otono2026": {
+  "Madrid": {
+   "registros": 1341,
+   "unicas": 1296,
+   "clasif": {
+    "noche": 1066,
+    "tardeo_o_dia": 186,
+    "mas_de_24h_o_error": 41,
+    "cancelada": 3
+   },
+   "noches": 1066,
+   "media": 5.87,
+   "mediana": 6.0,
+   "antes_3": 4.8,
+   "de3a559": 28.5,
+   "a_las_6": 53.2,
+   "pasan_de_6": 14.1,
+   "desde_7": 13.5,
+   "desde_8": 12.9,
+   "n_desde_8": 137,
+   "exactas": [
+    [
+     "6:00",
+     561
+    ],
+    [
+     "5:30",
+     165
+    ],
+    [
+     "8:00",
+     59
+    ],
+    [
+     "5:00",
+     58
+    ],
+    [
+     "4:00",
+     50
+    ],
+    [
+     "10:00",
+     37
+    ],
+    [
+     "3:00",
+     26
+    ],
+    [
+     "9:00",
+     19
+    ]
+   ],
+   "salas_8": [
+    [
+     "Laboratorio Octogon",
+     24
+    ],
+    [
+     "Lasociaciøn",
+     20
+    ],
+    [
+     "TBA - LFO",
+     15
+    ],
+    [
+     "X Private Club",
+     15
+    ],
+    [
+     "TBA - Powered by: Void Acoustics",
+     10
+    ],
+    [
+     "TBA",
+     9
+    ],
+    [
+     "The Bassement",
+     5
+    ],
+    [
+     "Mondo",
+     4
+    ]
+   ]
+  },
+  "Barcelona": {
+   "registros": 1910,
+   "unicas": 1821,
+   "clasif": {
+    "noche": 1304,
+    "tardeo_o_dia": 453,
+    "mas_de_24h_o_error": 41,
+    "cancelada": 23
+   },
+   "noches": 1304,
+   "media": 4.43,
+   "mediana": 5.0,
+   "antes_3": 19.0,
+   "de3a559": 45.6,
+   "a_las_6": 34.6,
+   "pasan_de_6": 1.2,
+   "desde_7": 0.8,
+   "desde_8": 0.6,
+   "n_desde_8": 8,
+   "exactas": [
+    [
+     "6:00",
+     447
+    ],
+    [
+     "5:00",
+     333
+    ],
+    [
+     "3:00",
+     158
+    ],
+    [
+     "2:30",
+     111
+    ],
+    [
+     "2:00",
+     61
+    ],
+    [
+     "3:30",
+     49
+    ],
+    [
+     "5:30",
+     32
+    ],
+    [
+     "-1:00",
+     15
+    ]
+   ],
+   "salas_8": [
+    [
+     "TBA",
+     3
+    ],
+    [
+     "Imperial Private Club",
+     2
+    ],
+    [
+     "City Hall",
+     1
+    ],
+    [
+     "TBA - NEAR BARCELONA 30 MIN BY CAR",
+     1
+    ],
+    [
+     "TBA - SECRET VILLA (the venue details will be emailed to ticket holders before the event)",
+     1
+    ]
+   ]
+  },
+  "Valencia": {
+   "registros": 238,
+   "unicas": 232,
+   "clasif": {
+    "cancelada": 1,
+    "noche": 182,
+    "tardeo_o_dia": 47,
+    "mas_de_24h_o_error": 2
+   },
+   "noches": 182,
+   "media": 5.1,
+   "mediana": 4.75,
+   "antes_3": 8.8,
+   "de3a559": 42.3,
+   "a_las_6": 12.6,
+   "pasan_de_6": 36.3,
+   "desde_7": 36.3,
+   "desde_8": 1.6,
+   "n_desde_8": 3,
+   "exactas": [
+    [
+     "3:30",
+     66
+    ],
+    [
+     "7:30",
+     46
+    ],
+    [
+     "6:00",
+     23
+    ],
+    [
+     "7:00",
+     17
+    ],
+    [
+     "2:00",
+     7
+    ],
+    [
+     "3:00",
+     7
+    ],
+    [
+     "2:30",
+     3
+    ],
+    [
+     "1:30",
+     3
+    ]
+   ],
+   "salas_8": [
+    [
+     "Spook Club",
+     2
+    ],
+    [
+     "LA Rítmica Club",
+     1
+    ]
+   ]
+  },
+  "Bilbao": {
+   "registros": 25,
+   "unicas": 24,
+   "clasif": {
+    "noche": 20,
+    "mas_de_24h_o_error": 1,
+    "tardeo_o_dia": 3
+   },
+   "noches": 20,
+   "media": 5.03,
+   "mediana": 6.0,
+   "antes_3": 15.0,
+   "de3a559": 15.0,
+   "a_las_6": 70.0,
+   "pasan_de_6": 0.0,
+   "desde_7": 0.0,
+   "desde_8": 0.0,
+   "n_desde_8": 0,
+   "exactas": [
+    [
+     "6:00",
+     14
+    ],
+    [
+     "5:00",
+     2
+    ],
+    [
+     "4:00",
+     1
+    ],
+    [
+     "-1:00",
+     1
+    ],
+    [
+     "2:30",
+     1
+    ],
+    [
+     "1:00",
+     1
+    ]
+   ],
+   "salas_8": []
+  }
+ },
+ "otono2025": {
+  "Madrid": {
+   "registros": 1293,
+   "unicas": 1184,
+   "clasif": {
+    "noche": 1019,
+    "mas_de_24h_o_error": 31,
+    "tardeo_o_dia": 128,
+    "cancelada": 6
+   },
+   "noches": 1019,
+   "media": 5.89,
+   "mediana": 6.0,
+   "antes_3": 6.4,
+   "de3a559": 17.1,
+   "a_las_6": 65.4,
+   "pasan_de_6": 11.5,
+   "desde_7": 11.2,
+   "desde_8": 10.8,
+   "n_desde_8": 110,
+   "exactas": [
+    [
+     "6:00",
+     663
+    ],
+    [
+     "5:30",
+     115
+    ],
+    [
+     "8:00",
+     49
+    ],
+    [
+     "5:00",
+     40
+    ],
+    [
+     "10:00",
+     19
+    ],
+    [
+     "0:59",
+     17
+    ],
+    [
+     "9:00",
+     17
+    ],
+    [
+     "1:00",
+     15
+    ]
+   ],
+   "salas_8": [
+    [
+     "TBA - Secret Location (Madrid)",
+     18
+    ],
+    [
+     "TBA - Powered by: Void Acoustics",
+     16
+    ],
+    [
+     "Lasociaciøn",
+     15
+    ],
+    [
+     "X Private Club",
+     11
+    ],
+    [
+     "TBA - Club 110",
+     7
+    ],
+    [
+     "Laboratorio Octogon",
+     7
+    ],
+    [
+     "Sala Muv",
+     7
+    ],
+    [
+     "The Bassement",
+     5
+    ]
+   ]
+  },
+  "Barcelona": {
+   "registros": 2152,
+   "unicas": 2094,
+   "clasif": {
+    "noche": 1568,
+    "tardeo_o_dia": 453,
+    "mas_de_24h_o_error": 57,
+    "cancelada": 16
+   },
+   "noches": 1568,
+   "media": 4.25,
+   "mediana": 5.0,
+   "antes_3": 17.7,
+   "de3a559": 51.6,
+   "a_las_6": 29.3,
+   "pasan_de_6": 1.8,
+   "desde_7": 1.3,
+   "desde_8": 1.0,
+   "n_desde_8": 16,
+   "exactas": [
+    [
+     "6:00",
+     453
+    ],
+    [
+     "3:00",
+     442
+    ],
+    [
+     "5:00",
+     297
+    ],
+    [
+     "2:30",
+     158
+    ],
+    [
+     "2:00",
+     68
+    ],
+    [
+     "5:30",
+     33
+    ],
+    [
+     "0:59",
+     20
+    ],
+    [
+     "4:00",
+     20
+    ]
+   ],
+   "salas_8": [
+    [
+     "TBA - secret location",
+     7
+    ],
+    [
+     "Imperial Private Club",
+     3
+    ],
+    [
+     "Bikini Club",
+     1
+    ],
+    [
+     "TBA",
+     1
+    ],
+    [
+     "TBA - Un lugar Mágico.",
+     1
+    ],
+    [
+     "Atlantic Sound",
+     1
+    ],
+    [
+     "TBA - XTR∆ R∆DI",
+     1
+    ],
+    [
+     "TBA - SIDERAL",
+     1
+    ]
+   ]
+  },
+  "Valencia": {
+   "registros": 107,
+   "unicas": 103,
+   "clasif": {
+    "noche": 78,
+    "tardeo_o_dia": 24,
+    "mas_de_24h_o_error": 1
+   },
+   "noches": 78,
+   "media": 6.26,
+   "mediana": 7.5,
+   "antes_3": 7.7,
+   "de3a559": 11.5,
+   "a_las_6": 15.4,
+   "pasan_de_6": 65.4,
+   "desde_7": 65.4,
+   "desde_8": 0.0,
+   "n_desde_8": 0,
+   "exactas": [
+    [
+     "7:30",
+     43
+    ],
+    [
+     "6:00",
+     12
+    ],
+    [
+     "7:00",
+     8
+    ],
+    [
+     "3:30",
+     6
+    ],
+    [
+     "2:00",
+     2
+    ],
+    [
+     "-1:00",
+     1
+    ],
+    [
+     "3:00",
+     1
+    ],
+    [
+     "5:00",
+     1
+    ]
+   ],
+   "salas_8": []
+  },
+  "Bilbao": {
+   "registros": 15,
+   "unicas": 15,
+   "clasif": {
+    "noche": 10,
+    "tardeo_o_dia": 3,
+    "mas_de_24h_o_error": 1,
+    "cancelada": 1
+   },
+   "noches": 10,
+   "media": 6.0,
+   "mediana": 6.0,
+   "antes_3": 0.0,
+   "de3a559": 10.0,
+   "a_las_6": 80.0,
+   "pasan_de_6": 10.0,
+   "desde_7": 10.0,
+   "desde_8": 0.0,
+   "n_desde_8": 0,
+   "exactas": [
+    [
+     "6:00",
+     8
+    ],
+    [
+     "5:00",
+     1
+    ],
+    [
+     "7:00",
+     1
+    ]
+   ],
+   "salas_8": []
+  }
+ },
+ "nochevieja2026": {
+  "Madrid": {
+   "registros": 43,
+   "unicas": 43,
+   "clasif": {
+    "noche": 30,
+    "tardeo_o_dia": 9,
+    "mas_de_24h_o_error": 4
+   },
+   "noches": 30,
+   "media": 7.15,
+   "mediana": 6.0,
+   "antes_3": 3.3,
+   "de3a559": 3.3,
+   "a_las_6": 53.3,
+   "pasan_de_6": 40.0,
+   "desde_7": 40.0,
+   "desde_8": 30.0,
+   "n_desde_8": 9,
+   "exactas": [
+    [
+     "6:00",
+     16
+    ],
+    [
+     "8:00",
+     4
+    ],
+    [
+     "7:00",
+     3
+    ],
+    [
+     "10:00",
+     3
+    ],
+    [
+     "14:00",
+     2
+    ],
+    [
+     "5:30",
+     1
+    ],
+    [
+     "2:00",
+     1
+    ]
+   ],
+   "salas_8": [
+    [
+     "Lula Club",
+     1
+    ],
+    [
+     "TBA - Powered by: Void Acoustics",
+     1
+    ],
+    [
+     "Cadavra",
+     1
+    ],
+    [
+     "Specka",
+     1
+    ],
+    [
+     "TBA - Secret Location / Carabanchel",
+     1
+    ],
+    [
+     "Sala Muv",
+     1
+    ],
+    [
+     "Laboratorio Octogon",
+     1
+    ],
+    [
+     "TBA - LFO",
+     1
+    ]
+   ]
+  },
+  "Barcelona": {
+   "registros": 65,
+   "unicas": 63,
+   "clasif": {
+    "noche": 53,
+    "mas_de_24h_o_error": 3,
+    "tardeo_o_dia": 7
+   },
+   "noches": 53,
+   "media": 6.04,
+   "mediana": 6.0,
+   "antes_3": 0.0,
+   "de3a559": 28.3,
+   "a_las_6": 49.1,
+   "pasan_de_6": 28.3,
+   "desde_7": 22.6,
+   "desde_8": 9.4,
+   "n_desde_8": 5,
+   "exactas": [
+    [
+     "6:00",
+     23
+    ],
+    [
+     "5:00",
+     6
+    ],
+    [
+     "7:30",
+     4
+    ],
+    [
+     "4:00",
+     4
+    ],
+    [
+     "3:00",
+     4
+    ],
+    [
+     "7:00",
+     3
+    ],
+    [
+     "6:30",
+     3
+    ],
+    [
+     "10:00",
+     2
+    ]
+   ],
+   "salas_8": [
+    [
+     "TBA - Secret Warehouse (Barcelona)",
+     1
+    ],
+    [
+     "DETROIT CLUB",
+     1
+    ],
+    [
+     "TBA",
+     1
+    ],
+    [
+     "Isla del Oasis - Camp de l’Arpa",
+     1
+    ],
+    [
+     "7833 Soundlab",
+     1
+    ]
+   ]
+  },
+  "Valencia": {
+   "registros": 8,
+   "unicas": 7,
+   "clasif": {
+    "mas_de_24h_o_error": 3,
+    "noche": 3,
+    "tardeo_o_dia": 1
+   },
+   "noches": 3,
+   "media": 5.67,
+   "mediana": 6.0,
+   "antes_3": 0.0,
+   "de3a559": 33.3,
+   "a_las_6": 33.3,
+   "pasan_de_6": 33.3,
+   "desde_7": 33.3,
+   "desde_8": 0.0,
+   "n_desde_8": 0,
+   "exactas": [
+    [
+     "3:30",
+     1
+    ],
+    [
+     "6:00",
+     1
+    ],
+    [
+     "7:30",
+     1
+    ]
+   ],
+   "salas_8": []
+  },
+  "Bilbao": {
+   "registros": 1,
+   "unicas": 1,
+   "clasif": {
+    "noche": 1
+   },
+   "noches": 1,
+   "media": 4.0,
+   "mediana": 4.0,
+   "antes_3": 0.0,
+   "de3a559": 100.0,
+   "a_las_6": 0.0,
+   "pasan_de_6": 0.0,
+   "desde_7": 0.0,
+   "desde_8": 0.0,
+   "n_desde_8": 0,
+   "exactas": [
+    [
+     "4:00",
+     1
+    ]
+   ],
+   "salas_8": []
+  }
+ }
+}
