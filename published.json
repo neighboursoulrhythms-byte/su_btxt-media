@@ -704,7 +704,7 @@
   },
   {
    "slug": "indice04_cierre",
-   "status": "programado",
+   "status": "publicado",
    "date": "2026-12-29T19:30",
    "format": "carousel",
    "via": "metricool (autoPublish true)",
@@ -723,7 +723,26 @@
    "datos": "posts/2026-12-29/indice04_cierre/datos/FUENTES.md",
    "metricool_id": "491548613",
    "metricool_uuid": "2782913409593331378",
-   "note": "Índice Nº 04 (semana 28/12-3/1). Barrido completo RA GraphQL 29/12 ~08:00: 1/10-28/12/2026 (3.514 registros, 2.572 noches de club) y mismo periodo 2025. Madrid: 561 de 1.066 a las 6:00 en punto; 137 a las 8:00 o más (Octogon 24, Lasociaciøn 20; 46 en ubicación por anunciar). Barcelona: 406 de 1.304 a las 3:00 o antes; 8 a las 8:00 o más. Nochevieja: Madrid 9 de 20, Barcelona 5 de 41. Fotos de sala de RA (Specka, berlinClub, The Bassement, Moog)."
+   "note": "Índice Nº 04 (semana 28/12-3/1). Barrido completo RA GraphQL 29/12 ~08:00: 1/10-28/12/2026 (3.514 registros, 2.572 noches de club) y mismo periodo 2025. Madrid: 561 de 1.066 a las 6:00 en punto; 137 a las 8:00 o más (Octogon 24, Lasociaciøn 20; 46 en ubicación por anunciar). Barcelona: 406 de 1.304 a las 3:00 o antes; 8 a las 8:00 o más. Nochevieja: Madrid 9 de 20, Barcelona 5 de 41. Fotos de sala de RA (Specka, berlinClub, The Bassement, Moog). 30/12: Metricool lo marca publicado en Facebook (https://facebook.com/122096378841570145/posts/122113800549570145) e Instagram (https://www.instagram.com/p/Dhiu3-uCFec/, aviso: no se pudieron poner todas las etiquetas; laboratorio_octogon quedó fuera)."
+  },
+  {
+   "slug": "rave_tapes",
+   "status": "programado",
+   "date": "2026-12-30T19:30",
+   "format": "reel",
+   "via": "metricool (autoPublish true)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2026-12-30/rave_tapes/su_btxt_rave_tapes_audio.mp4",
+   "cover": "posts/2026-12-30/rave_tapes/cover.jpg",
+   "caption": "posts/2026-12-30/captions/rave_tapes.txt",
+   "audio": "tema libre: Adhesion – «Perspex Storm... Zero Exponentiation ~nullity~» (CC BY 3.0), crédito en rótulo final",
+   "tags": [],
+   "datos": "posts/2026-12-30/rave_tapes/datos/FUENTES.md",
+   "tema": "Rave británico y jungle: 1.731 cintas de raves del Reino Unido de 1988 a 1995 (acid house, hardcore, jungle) en el Internet Archive, con Grooverider, Dreamscape y The Sanctuary de Milton Keynes. Medimos cómo sube el tempo de 126 a 174 bpm.",
+   "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, 27/12, fue base propia). Radar 30/12 señal 07. Datos propios: 1.731 grabaciones (IA, 5 ítems), mediana de tempo por año 126,5→174 bpm (1989-1995), The Sanctuary 387 vs Londres 159, Grooverider 94 noches. Internacional (semana: lun, mar y jue España). Flyers de la web de fans (escaneos Phatmedia). 40 s. Sin etiquetas: ningún handle verificado."
   }
  ]
 }
