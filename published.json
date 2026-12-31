@@ -746,6 +746,29 @@
    "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, 27/12, fue base propia). Radar 30/12 señal 07. Datos propios: 1.731 grabaciones (IA, 5 ítems), mediana de tempo por año 126,5→174 bpm (1989-1995), The Sanctuary 387 vs Londres 159, Grooverider 94 noches. Internacional (semana: lun, mar y jue España). Flyers de la web de fans (escaneos Phatmedia). 40 s. Sin etiquetas: ningún handle verificado.",
    "metricool_id": "493602609",
    "metricool_uuid": "-6205456400825433431"
+  },
+  {
+   "slug": "la_agenda_31dic",
+   "status": "programado",
+   "date": "2026-12-31T13:00",
+   "format": "carousel",
+   "via": "metricool (autoPublish true)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2026-12-31/agenda/s1-s7.jpg",
+   "caption": "posts/2026-12-31/captions/agenda.txt",
+   "tags": [
+    "oscarmulerooficial",
+    "cadavra.club",
+    "thebassementclub",
+    "speckaclub"
+   ],
+   "datos": "posts/2026-12-31/agenda/datos/FUENTES.md",
+   "metricool_id": "495649655",
+   "metricool_uuid": "3787001187569847082",
+   "note": "LA AGENDA 31/12-3/1: 13 Madrid + 13 Barcelona, con estado de taquilla (RA GraphQL 31/12 07:59-08:10). 68 fiestas Madrid / 90 Barcelona; agotadas 5 y 10. Slide 6: Laster Residents Night 16/1 con 1.206 apuntados (siguiente en Madrid 119; BCN 801). Adelantada a las 13:00 por Nochevieja (planes de tarde y taquilla de la mañana). Portada Oscar Mulero (prensa RA)."
   }
  ]
 }
