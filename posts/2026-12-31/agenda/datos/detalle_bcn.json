@@ -1,0 +1,1657 @@
+{
+ "2545713": {
+  "id": "2545713",
+  "title": "East End Dubs presents extENDed NYE [LAST 30 TICKETS]",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:00:00.000",
+  "endTime": "2027-01-01T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 1852,
+  "content": "LIMITED CAPACITY!!! \n\nVip Table : +34 664 799 497\n\nEast End Dubs returns to Barcelona for an extENDed set at the amazing Esferic, right in the heart of the city.\n\nAn extENDed set , in one of the city’s most unique spaces ,will be the only extENDed event by East End Dubs this year.\n\nLimited capacity.\nDon’t miss this one!!!",
+  "lineup": "<artist id=\"35624\">East End Dubs</artist> (5hours dj set)\n<artist id=\"65818\">Max Haas</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "Esferic Bcn",
+   "address": "Plaça de Dante, 08038 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "East End Dubs",
+    "contentUrl": "/dj/eastenddubs",
+    "image": "https://static.ra.co/images/profiles/square/eastenddubs.jpg?dateUpdated=1521113500000"
+   },
+   {
+    "name": "Max Haas",
+    "contentUrl": "/dj/maximilianohaas",
+    "image": "https://static.ra.co/images/profiles/square/maximilianohaas.jpg?dateUpdated=1743439492973"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Loud-Contact"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st release entry before 2am",
+    "priceRetail": 49,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release entry before 2am",
+    "priceRetail": 59,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "3rd release entry before 2am",
+    "priceRetail": 69,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "4th release entry before 2am",
+    "priceRetail": 79,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "5th release entry before 2am",
+    "priceRetail": 89,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "6th release entry before 2am",
+    "priceRetail": 99,
+    "validType": "VALID"
+   },
+   {
+    "title": "Early Entry before 00.00",
+    "priceRetail": 69,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2555057": {
+  "id": "2555057",
+  "title": "Studio Stereo NYE pres. Cabanne (Perlon, Yoyaku), Hugo Martinez & secret guests - 20 TICKETS",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-02T06:00:00.000",
+  "cost": "50",
+  "isTicketed": true,
+  "attending": 248,
+  "content": "**DOORS OPEN AT 00:30**\n\nStudio Stereo NYE lands a massive line-up with the legend Cabanne from Yoyaku and Ibiza revelation artist Hugo Martinez.\n\nCabanne and Hugo Martinez will play in the Dancing Room after Adrià & Pau Rosés warm up. Meanwhile, the Listening Room shifts inward with couple CMYK and our secret guests delivering a more intimate record selection.\n\nMinimum age: 21\nRight of admission reserved.\n\nAUDIOPHILE space:\n\n•⁠  ⁠Listening room : powered by Bang & Olufsen\n•⁠  ⁠Dancing room : Powered by Suave Lab x Audiodise Acoustics sound system\n\n* VENUE NOW EQUIPPED WITH AIR CONDITIONING*\n•⁠  ⁠HOURS: 00:30 to 06:00 (Listening Room 00:30 to 05:00) *\n•⁠  ⁠COME EARLY, THE TERRACE CLOSES AT 00:00***\n•⁠  ⁠LIMITED CAPACITY *\n•⁠  ⁠NO TICKETS AT THE DOOR *\n•⁠  ⁠NO RE-ENTRY *\n*CLOAKROOM AVAILABLE*\n•⁠  ⁠EVENT RESERVED TO ADULTS ONLY***\n•⁠  ⁠THE ADDRESS WILL BE COMMUNICATED BY E-MAIL AT 6 P.M. ON THE DAY OF THE EVENT TO TICKET HOLDERS ONLY***\n•⁠  ⁠PLEASE RESPECT THE HOUR MENTIONED ON YOUR TICKET OR WE WILL CHARGE YOU ON TOP AND/OR HAVE TO DENY YOU THE ENTRANCE *\n•⁠ MINIMUM AGE 21yo / RIGHT OF ADMISSION RESERVED",
+  "lineup": "<artist id=\"13554\">Cabanne</artist>, <artist id=\"128875\">Hugo Martinez</artist>, <artist id=\"87378\">Pau Rosés</artist>, <artist id=\"94508\">Adria (ES)</artist>, <artist id=\"46054\">CMYK</artist>, & Secret Guests",
+  "minimumAge": 21,
+  "venue": {
+   "name": "TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona",
+   "address": null,
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Cabanne",
+    "contentUrl": "/dj/cabanne",
+    "image": "https://static.ra.co/images/profiles/cabanne.jpg?dateUpdated=1500300632000"
+   },
+   {
+    "name": "Hugo Martinez",
+    "contentUrl": "/dj/hugomartinez",
+    "image": "https://static.ra.co/images/profiles/square/hugomartinez.jpg?dateUpdated=1698835565000"
+   },
+   {
+    "name": "Pau Rosés",
+    "contentUrl": "/dj/pauroses",
+    "image": "https://static.ra.co/images/profiles/square/pauroses.jpg?dateUpdated=1552314928000"
+   },
+   {
+    "name": "Adria (ES)",
+    "contentUrl": "/dj/adria-es",
+    "image": "https://static.ra.co/images/profiles/square/adria-es.jpg?dateUpdated=1573741262000"
+   },
+   {
+    "name": "CMYK",
+    "contentUrl": "/dj/cmyk",
+    "image": "https://static.ra.co/images/profiles/square/cmyk.jpg?dateUpdated=1604880000000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Studio Stereo"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st release (entry before 01:00) // 25€ + RA FEE",
+    "priceRetail": 28.75,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release (entry before 01:00) // 30€ + RA FEE",
+    "priceRetail": 34.5,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release (entry before 02:00) // 30€ + RA FEE",
+    "priceRetail": 34.5,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release (entry before 02:00) // 35€ + RA FEE",
+    "priceRetail": 40.25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Late release (entry before 02:00) // 40€ + RA FEE",
+    "priceRetail": 46,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release (entry anytime) // 35€ + RA FEE",
+    "priceRetail": 40.25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release (entry anytime) // 40€ + RA FEE",
+    "priceRetail": 46,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Late release (entry anytime) // 45€ + RA FEE",
+    "priceRetail": 51.75,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Late release (entry before 01:00) // 35€ + RA FEE",
+    "priceRetail": 40.25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Last release (entry before 02:00) // 50€ + RA FEE",
+    "priceRetail": 57.5,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Last release (entry before 01:00) // 45€ + RA FEE",
+    "priceRetail": 51.75,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Last release (entry anytime) // 65€ + RA FEE",
+    "priceRetail": 74.75,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2574913": {
+  "id": "2574913",
+  "title": "CAP D'ANY with Nathalie Seres & Cosmo",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-01T06:00:00.000",
+  "cost": "15 - 30€",
+  "isTicketed": true,
+  "attending": 339,
+  "content": "Queremos que tu primer recuerdo de 2027 sea bailar un tema que te pases enero buscando.\nHemos juntado a Cosmo y Nathalie Seres para una noche de las que brillan, con un toque vieja escuela y espacio para que la música se salga del guión.\n\nCosmo abrirá la noche. Se formó en su ciudad natal, Seúl, ahora vive en Berlín, donde actualmente está muy vinculada a Giegling. \nEn sus sets el house y el techno se mezclan despacio: grooves con peso, ecos dub y melodías percusivas que mantienen la pista en movimiento mientras todo lo demás cambia casi sin que te enteres.\n\nA partir de las 02:30, Nathalie Seres tomará el relevo. Afincada en Barcelona, residente de Panorama Bar donde capitanea Sister, su propia noche allí.\nEs 100% only vinyl y posee ese instinto tan difícil de encontrar con el que cambiar de terreno en dos discos y que la pista se vaya con ella. \n\nA las cuatro, ambas compartirán cabina para un cierre B2B de dos horas. Un último viaje a dos manos, donde sus universos musicales se cruzan y la noche encuentra su propio ritmo hasta las seis.\n\nCAP D’ANY \n01:00 - 02:30 Cosmo\n02:30 - 04:00 Nathalie Seres\n04:00 - 06:00 Cosmo b2b Nathalie Seres \n\nLAUT, Vila i Vilà 63\n\nArtwork by @lateclastudio",
+  "lineup": "<artist id=\"60770\">Nathalie Seres</artist>\n<artist id=\"82524\">Cosmo (KR)</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "LAUT",
+   "address": "Carrer de Vila i Vilà, 63, 08004 Barcelona, Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Nathalie Seres",
+    "contentUrl": "/dj/nathalieseres",
+    "image": "https://static.ra.co/images/profiles/square/nathalieseres.jpg?dateUpdated=1767091710227"
+   },
+   {
+    "name": "Cosmo (KR)",
+    "contentUrl": "/dj/cosmo-kr",
+    "image": "https://static.ra.co/images/profiles/square/cosmo-kr.jpg?dateUpdated=1788964533873"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "LAUT"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird",
+    "priceRetail": 16.65,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release",
+    "priceRetail": 22.2,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release",
+    "priceRetail": 27.8,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Final release",
+    "priceRetail": 33.35,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2591231": {
+  "id": "2591231",
+  "title": "New Year's Eve: Vitalic + Uroz",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-01T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 285,
+  "content": "",
+  "lineup": "<artist id=\"633\">Vitalic</artist> @uroz",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Moog Club",
+   "address": "Arc del Teatre, 3; 08001 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Vitalic",
+    "contentUrl": "/dj/vitalic",
+    "image": "https://static.ra.co/images/profiles/square/vitalic.jpg?dateUpdated=1477313917270"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "MOOG Club"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "3rd release",
+    "priceRetail": 35,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Final release",
+    "priceRetail": 45,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2599745": {
+  "id": "2599745",
+  "title": "OBLICUO NEW YEAR'S RITUAL curated by Planet Venus",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T21:00:00.000",
+  "endTime": "2027-01-01T04:00:00.000",
+  "cost": "30",
+  "isTicketed": true,
+  "attending": 125,
+  "content": "This year Venus is aligned with Earth somehow, so we can celebrate another cycle around the Sun together. For the occasion we're preparing a cozy ritual and welcome the new year together, with a special themed dinner prepared by La Mamba Negra Productions and three special sound journey to separate, transit and incorporate into the new year. \n\nTwo types of access will be available for the full experience or just for the party. Spots are very limited so grab it before it's sold out <3 ",
+  "lineup": "<artist id=\"124518\">Marta Mer</artist> & <artist id=\"106817\">ONA (SP)</artist>  \n<artist id=\"109909\">CAMILLA</artist> \n<artist id=\"123092\">Ale Hope</artist> & <artist id=\"151641\">Virgi Nou</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Oblicuo Hi-Fi",
+   "address": "Carrer de la Riera de Sant Miquel, 59, Gràcia, 08006 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Marta Mer",
+    "contentUrl": "/dj/martamer",
+    "image": "https://static.ra.co/images/profiles/square/martamer.jpg?dateUpdated=1689373578000"
+   },
+   {
+    "name": "ONA (SP)",
+    "contentUrl": "/dj/ona-sp",
+    "image": "https://static.ra.co/images/profiles/square/ona-sp.jpg?dateUpdated=1773695319707"
+   },
+   {
+    "name": "CAMILLA",
+    "contentUrl": "/dj/camilla",
+    "image": "https://static.ra.co/images/profiles/square/camilla.jpg?dateUpdated=1681376958000"
+   },
+   {
+    "name": "Ale Hope",
+    "contentUrl": "/dj/alehope",
+    "image": "https://static.ra.co/images/profiles/square/alehope.jpg?dateUpdated=1795228059510"
+   },
+   {
+    "name": "Virgi Nou",
+    "contentUrl": "/dj/virginou",
+    "image": "https://static.ra.co/images/profiles/square/virginou.jpg?dateUpdated=1731528439000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Planet Venus"
+   },
+   {
+    "name": "CLHUB.ART"
+   },
+   {
+    "name": "OblicuoHiFi"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Full Experience (Dinner & party) - Entrance from 21h",
+    "priceRetail": 62.5,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "New Year's Party - Entrance from 23,30h (drink or cava&uva included)",
+    "priceRetail": 36.35,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2618900": {
+  "id": "2618900",
+  "title": "Cap d'Any en Raval: 33|45 a 45|33",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T20:00:00.000",
+  "endTime": "2027-01-01T04:00:00.000",
+  "cost": "0",
+  "isTicketed": true,
+  "attending": 111,
+  "content": "Hey, amigxs! This NYE we’re spinning from 33 to 78 RPM. \n\nWe’re bringing together a killer line-up with a very familiar feel. \n\nFriends of the 33 and some of the finest names from the underground scene will be taking over the decks at 33|45, 45|33 and 78|33.\n\nWe’re kicking things off at 8 PM in 33|45 and 45|33, going on until very, very late - with an after party in 78|33. \n\nLet’s toast to the new year surrounded by familiar faces, alternative sounds, plenty of dancing and good vibes.\n\nTimeline:\n\n33|45 & 45|33 \n20H - 04H • Free entry - ticket purchase with 0 value is just for the RA algorithm ;) \nAccess will be handled according to capacity. The ticket does not guarantee access if the capacity limit is reached - but worry not - we will have in place the ‘one in one out policy’ and everyone will get to enjoy the party. :) \n\n!! Please note that the 33|45|33 ticket does NOT give access to the 78|33 after event !!\n\n78|33 AFTER HOURS \n02H - TILL LAAAATE\n\nLimited number of tickets for the after party in 78|33 are available at 33|45, 45|33, on the 78|33Soundlab RA account and at Bifragma Discos in Raval.\n\nThree spots, one barrio and another good excuse to get together and celebrate our way: among friends and with good underground music.\n\nSee you at the party!",
+  "lineup": "<artist id=\"124069\">Omen</artist> <artist id=\"108931\">MENTA</artist> <artist id=\"4542\">DJ Frankie</artist> <artist id=\"173502\">Ed Warner</artist> <artist id=\"166089\">Faka (AR)</artist> MiniMarc The Deserter",
+  "minimumAge": 18,
+  "venue": {
+   "name": "33/45 Bar",
+   "address": "Carrer de Joaquín Costa, 4, 08001 Barcelona, España",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Omen",
+    "contentUrl": "/dj/omen-ar",
+    "image": "https://static.ra.co/images/profiles/square/omen-ar.jpg?dateUpdated=1774391897270"
+   },
+   {
+    "name": "MENTA",
+    "contentUrl": "/dj/menta",
+    "image": "https://static.ra.co/images/profiles/square/menta.jpg?dateUpdated=1775608772900"
+   },
+   {
+    "name": "DJ Frankie",
+    "contentUrl": "/dj/djfrankie",
+    "image": "https://static.ra.co/images/profiles/djfrankie.jpg?dateUpdated=1223073245000"
+   },
+   {
+    "name": "Ed Warner",
+    "contentUrl": "/dj/edwarner",
+    "image": "https://static.ra.co/images/profiles/square/edwarner.jpg?dateUpdated=1764240263000"
+   },
+   {
+    "name": "Faka (AR)",
+    "contentUrl": "/dj/faka-ar",
+    "image": "https://static.ra.co/images/profiles/square/faka-ar.jpg?dateUpdated=1796138939507"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "334533BCN"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "General admission",
+    "priceRetail": 28.4,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "33|45",
+    "priceRetail": 0,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "45|33",
+    "priceRetail": 0,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2595336": {
+  "id": "2595336",
+  "title": "HUNKY FUNKY New Year's Eve: Helena Guedes + J Glytta",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T00:30:00.000",
+  "endTime": "2027-01-01T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 1129,
+  "content": "HUNKY FUNKY – CAP D’ANY\n\nWhere fantasy meets groove!\n\nQue el 2027 ens trobi ballant! \n\nLa Paloma acomiada l’any per la porta gran amb una edició especial de Hunky Funky, on el disco, el funk i la fantasia s’apoderen de la pista.\n\nOrquestra en directe, roller girls, dancers, MC i DJs donaran vida a una nit plena de ball, espectacle i diversió.\n\nDes de Porto rebem Helena Guedes, DJ i selectora que ens farà viatjar pel soul, el funk, el boogie, el disco i el house. L’acompanyarà J Glytta, talent de l’escena barcelonina, amb una selecció irresistible per ballar fins a l’alba.\n\nDress code: Creativitat sense límits! Atreveix-te a brillar com sempre has volgut. Aquesta és la teva nit!\n\nReuneix els teus còmplices i vine a celebrar-ho amb nosaltres per la porta gran.\n\nÚltima festa de l’any. Primer ball del 2027. Let’s get funky!\n\n\nHUNKY FUNKY – NOCHEVIEJA\n\nWhere fantasy meets groove!\n\n\n¡Que el 2027 nos encuentre bailando! \n\nLa Paloma despide el año por todo lo alto con una edición especial de Hunky Funky, donde el disco, el funk y la fantasía se apoderan de la pista.\n\nOrquesta en directo, roller girls, dancers, MC y DJs darán vida a una noche llena de baile, espectáculo y diversión.\n\nDesde Oporto recibimos a Helena Guedes, DJ y selectora que nos hará viajar entre el soul, el funk, el boogie, el disco y el house. La acompañará J Glytta, talento de la escena barcelonesa, con una selección irresistible para bailar hasta el amanecer.\n\nDress code: ¡Creatividad sin límites! Atrévete a brillar como siempre has querido. ¡Esta es tu noche!\n\nReúne a tus cómplices y ven a celebrarlo con nosotros por todo lo alto.\n\nÚltima fiesta del año. Primer baile de 2027. Let’s get funky!\n\nHUNKY FUNKY – NEW YEAR’S EVE\n\nWhere fantasy meets groove!\n\n\nLet’s welcome 2027 on the dancefloor! \n\nLa Paloma is sending off the year in style with a special edition of Hunky Funky, where disco, funk and fantasy take over the dancefloor.\n\nA live orchestra, roller girls, dancers, an MC and DJs will bring a night full of dancing, show-stopping performances and fun to life.\n\nAll the way from Porto, we welcome Helena Guedes, DJ and selector, taking us on a journey through soul, funk, boogie, disco and house. Joining her is J Glytta, a rising talent from Barcelona’s music scene, with an irresistible selection to keep us dancing until sunrise.\n\nDress code: No limits to creativity! Dare to shine just the way you’ve always dreamed of. This is your night!\n\nGather your crew and come celebrate with us in style.\n\nThe last party of the year. The first dance of 2027. Let’s get funky!",
+  "lineup": "<artist id=\"87845\">Helena Guedes</artist> \nJ-Glytta",
+  "minimumAge": 18,
+  "venue": {
+   "name": "La Paloma",
+   "address": "Calle Tigre 27, 08001 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Helena Guedes",
+    "contentUrl": "/dj/helenaguedes",
+    "image": "https://static.ra.co/images/profiles/helenaguedes.jpg?dateUpdated=1555584885507"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "La Paloma"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird (includes a drink)",
+    "priceRetail": 34,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release (includes a drink)",
+    "priceRetail": 39,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release (includes a drink)",
+    "priceRetail": 44,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "3rd Release (includes drink)",
+    "priceRetail": 49,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Last release (includes a drink)",
+    "priceRetail": 54,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "VIP x 5 people (bottle included)",
+    "priceRetail": 350,
+    "validType": "VALID"
+   },
+   {
+    "title": "Presidential Box – Maximum 15 people (1 bottle x 5 people)",
+    "priceRetail": 1800,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2524908": {
+  "id": "2524908",
+  "title": "(LAST TICKETS) Output pres NYD 2027 with Richie Hawtin ",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T13:00:00.000",
+  "endTime": "2027-01-01T21:00:00.000",
+  "cost": "40",
+  "isTicketed": true,
+  "attending": 3666,
+  "content": "Richie Hawtin was just the start\n\nTwo stages, one day to open 2027\n- Forest Experience with Richie Hawtin, Adiel, Flug and Laia\n- Club Experience by Les Enfants Brillants × checkpoint with Red Axes, Ivan Smagghe, Charlotte b2b, Sampol and Raf&Rod\n\nFRI, JAN 1st\nDiverbosc\n13:00 — 21:00",
+  "lineup": "OPEN AIR - FOREST STAGE:\n19:00 - 21:00 <artist id=\"45485\">Adiel</artist> \n17:00 - 19:00 <artist id=\"55\">Richie Hawtin</artist> \n15:00 - 17:00 <artist id=\"16515\">Flug</artist>  \n13:00 - 15:00 <artist id=\"116354\">Laia</artist> \n\nCLUB STAGE by Les Enfants x ■Checkpoint: \n19:00 - 21:00 <artist id=\"14131\">Red Axes</artist>\n17:00 - 19:00 <artist id=\"1584\">Shonky</artist> b2b <artist id=\"572\">Ivan Smagghe</artist> \n15:00 - 17:00 <artist id=\"50373\">Charlotte (FR)</artist> \n13:00 - 15:00 <artist id=\"16855\">Sampol</artist> b2b <artist id=\"137296\">Raf & Rod</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Bosc Tancat / Diverbosc",
+   "address": "C/ Riu Sec, s/n, 08290, Cerdanyola Del Valles, Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Adiel",
+    "contentUrl": "/dj/adiel",
+    "image": "https://static.ra.co/images/profiles/square/adiel.jpg?dateUpdated=1794052569857"
+   },
+   {
+    "name": "Richie Hawtin",
+    "contentUrl": "/dj/richiehawtin",
+    "image": "https://static.ra.co/images/profiles/square/richiehawtin.jpg?dateUpdated=1790782480877"
+   },
+   {
+    "name": "Flug",
+    "contentUrl": "/dj/flug",
+    "image": "https://static.ra.co/images/profiles/square/flug.jpg?dateUpdated=1752710809317"
+   },
+   {
+    "name": "Laia",
+    "contentUrl": "/dj/laia",
+    "image": "https://static.ra.co/images/profiles/square/laia.jpg?dateUpdated=1779141635000"
+   },
+   {
+    "name": "Red Axes",
+    "contentUrl": "/dj/redaxes",
+    "image": "https://static.ra.co/images/profiles/square/redaxes.jpg?dateUpdated=1770282343703"
+   },
+   {
+    "name": "Shonky",
+    "contentUrl": "/dj/shonky",
+    "image": "https://static.ra.co/images/profiles/square/shonky.jpg?dateUpdated=1470754294000"
+   },
+   {
+    "name": "Ivan Smagghe",
+    "contentUrl": "/dj/ivansmagghe",
+    "image": "https://static.ra.co/images/profiles/square/ivansmagghe.jpg?dateUpdated=1769075612620"
+   },
+   {
+    "name": "Charlotte (FR)",
+    "contentUrl": "/dj/charlotte-fr",
+    "image": "https://static.ra.co/images/profiles/square/charlotte-fr.jpg?dateUpdated=1739984632000"
+   },
+   {
+    "name": "Sampol",
+    "contentUrl": "/dj/sampol",
+    "image": "https://static.ra.co/images/profiles/square/sampol.jpg?dateUpdated=1733480094000"
+   },
+   {
+    "name": "Raf & Rod",
+    "contentUrl": "/dj/rafrod",
+    "image": "https://static.ra.co/images/profiles/square/rafrod.jpg?dateUpdated=1770943816923"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "checkpoint ■"
+   },
+   {
+    "name": "INPUT High Fidelity Dance Club"
+   },
+   {
+    "name": "Les Enfants Brillants"
+   },
+   {
+    "name": "Output Barcelona"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "16:00 Shuttle bus - Paral·lel, 1 to Diverbosc",
+    "priceRetail": 10,
+    "validType": "VALID"
+   },
+   {
+    "title": "Final release output + entrada free after party INPUT",
+    "priceRetail": 80,
+    "validType": "VALID"
+   },
+   {
+    "title": "Early access: entry before 15:30 PM",
+    "priceRetail": 65,
+    "validType": "VALID"
+   },
+   {
+    "title": "Early access: entry before 14:30 PM",
+    "priceRetail": 50,
+    "validType": "VALID"
+   },
+   {
+    "title": "STAGE EXP - AREA B (VIP access)",
+    "priceRetail": 120,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2539520": {
+  "id": "2539520",
+  "title": "Loud-Contact NYE  NYD at Andami Secret Vila w/ Onur Ozer,Francesco Del Garda [SOLD OUT]",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T02:00:00.000",
+  "endTime": "2027-01-02T02:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 1275,
+  "content": "NYE + NYD\n24h Marathon at our favorite vila.\nNew indoor stage + outdoor stage.\n\nLIMITED CAPACITY!!! COME EARLY!!!",
+  "lineup": "<artist id=\"798\">Onur Özer</artist> \n<artist id=\"15134\">Francesco Del Garda</artist> \n<artist id=\"66679\">Gabbs</artist> \n<artist id=\"74173\">Brasi</artist> \n<artist id=\"88388\">Enrica Falqui</artist> \n<artist id=\"71178\">Lumiere</artist> \n<artist id=\"160268\">C.ru.z</artist> \n<artist id=\"112011\">MARYO</artist> \n<artist id=\"125616\">Ter Steven</artist> \nTest13",
+  "minimumAge": null,
+  "venue": {
+   "name": "TBA",
+   "address": null,
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Onur Özer",
+    "contentUrl": "/dj/onurozer",
+    "image": "https://static.ra.co/images/profiles/square/onurozer.jpg?dateUpdated=1673965645000"
+   },
+   {
+    "name": "Francesco Del Garda",
+    "contentUrl": "/dj/francescodelgarda",
+    "image": "https://static.ra.co/images/profiles/square/francescodelgarda.jpg?dateUpdated=1468832399743"
+   },
+   {
+    "name": "Gabbs",
+    "contentUrl": "/dj/gabbs",
+    "image": "https://static.ra.co/images/profiles/square/gabbs.jpg?dateUpdated=1779356391133"
+   },
+   {
+    "name": "Brasi",
+    "contentUrl": "/dj/brasi",
+    "image": "https://static.ra.co/images/profiles/square/brasi.jpg?dateUpdated=1739890706640"
+   },
+   {
+    "name": "Enrica Falqui",
+    "contentUrl": "/dj/enricafalqui",
+    "image": "https://static.ra.co/images/profiles/square/enricafalqui.jpg?dateUpdated=1783862125453"
+   },
+   {
+    "name": "Lumiere",
+    "contentUrl": "/dj/lumiere-1",
+    "image": "https://static.ra.co/images/profiles/lumiere-1.jpg?dateUpdated=1557758037000"
+   },
+   {
+    "name": "C.ru.z",
+    "contentUrl": "/dj/c.ru.z",
+    "image": "https://static.ra.co/images/profiles/square/c.ru.z.jpg?dateUpdated=1748519266143"
+   },
+   {
+    "name": "MARYO",
+    "contentUrl": "/dj/maryo",
+    "image": "https://static.ra.co/images/profiles/square/maryo.jpg?dateUpdated=1741795406647"
+   },
+   {
+    "name": "Ter Steven",
+    "contentUrl": "/dj/tersteven",
+    "image": "https://static.ra.co/images/profiles/square/tersteven.jpg?dateUpdated=1689152106000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Loud-Contact"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st release ",
+    "priceRetail": 25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release ",
+    "priceRetail": 29,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "3rd release",
+    "priceRetail": 35,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "4th release",
+    "priceRetail": 39,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "5th release ",
+    "priceRetail": 45,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "6th release ",
+    "priceRetail": 49,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "7th release",
+    "priceRetail": 55,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "8th release ",
+    "priceRetail": 59,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "9th release",
+    "priceRetail": 69.8,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Final Release (LAST TICKETS)",
+    "priceRetail": 79,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Final Release [78€ +RA fee]",
+    "priceRetail": 89,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2614769": {
+  "id": "2614769",
+  "title": "Torax NYD",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T17:00:00.000",
+  "endTime": "2027-01-02T06:00:00.000",
+  "cost": "",
+  "isTicketed": false,
+  "attending": 44,
+  "content": "Drink included with ticket accesing to the club before 6pm.",
+  "lineup": "Torax:\n<artist id=\"60129\">Altinbas</artist> + Baylas Live + <artist id=\"83115\">GiGi FM</artist> + <artist id=\"50760\">Haruka</artist> + <artist id=\"14293\">Marco Shuttle</artist> \n\nÀtic: <artist id=\"105548\">Albal</artist> b2b <artist id=\"106069\">Juguete</artist> + Chediego b2b <artist id=\"7642\">Javier Carballo</artist> + <artist id=\"106817\">ONA (SP)</artist> + <artist id=\"140775\">SANTANA</artist> b2b <artist id=\"121636\">servei</artist> \n\nBar",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Razzmatazz",
+   "address": "C Almogavers 122 - C Pamplona 88; Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Altinbas",
+    "contentUrl": "/dj/altinbas",
+    "image": "https://static.ra.co/images/profiles/square/altinbas.jpg?dateUpdated=1691777201590"
+   },
+   {
+    "name": "GiGi FM",
+    "contentUrl": "/dj/gigifm",
+    "image": "https://static.ra.co/images/profiles/square/gigifm.jpg?dateUpdated=1686227502000"
+   },
+   {
+    "name": "Haruka",
+    "contentUrl": "/dj/haruka",
+    "image": "https://static.ra.co/images/profiles/square/haruka.jpg?dateUpdated=1765517561997"
+   },
+   {
+    "name": "Marco Shuttle",
+    "contentUrl": "/dj/marcoshuttle",
+    "image": "https://static.ra.co/images/profiles/marcoshuttle.jpg?dateUpdated=1698940549000"
+   },
+   {
+    "name": "Albal",
+    "contentUrl": "/dj/albal",
+    "image": "https://static.ra.co/images/profiles/square/albal.jpg?dateUpdated=1756913500000"
+   },
+   {
+    "name": "Juguete",
+    "contentUrl": "/dj/juguete",
+    "image": "https://static.ra.co/images/profiles/square/juguete.jpg?dateUpdated=1645448833000"
+   },
+   {
+    "name": "Javier Carballo",
+    "contentUrl": "/dj/javiercarballo",
+    "image": "https://static.ra.co/images/profiles/square/javiercarballo.jpg?dateUpdated=1797142472900"
+   },
+   {
+    "name": "ONA (SP)",
+    "contentUrl": "/dj/ona-sp",
+    "image": "https://static.ra.co/images/profiles/square/ona-sp.jpg?dateUpdated=1773695319707"
+   },
+   {
+    "name": "SANTANA",
+    "contentUrl": "/dj/santana-es",
+    "image": "https://static.ra.co/images/profiles/square/santana-es.jpg?dateUpdated=1779020114330"
+   },
+   {
+    "name": "servei",
+    "contentUrl": "/dj/servei",
+    "image": "https://static.ra.co/images/profiles/square/servei.jpg?dateUpdated=1681445925070"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Miles Away"
+   },
+   {
+    "name": "Human Club"
+   }
+  ],
+  "tickets": []
+ },
+ "2606864": {
+  "id": "2606864",
+  "title": "Noizer pres. Flug, Laia, Montero (OUTPUT AFTER PARTY)",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T22:00:00.000",
+  "endTime": "2027-01-02T06:00:00.000",
+  "cost": "20",
+  "isTicketed": true,
+  "attending": 109,
+  "content": "",
+  "lineup": "<artist id=\"116354\">Laia</artist> \n<artist id=\"16515\">Flug</artist> \n<artist id=\"60348\">Montero</artist>",
+  "minimumAge": 21,
+  "venue": {
+   "name": "Les Enfants Brillants",
+   "address": "Carrer de Guàrdia, 3, 08001 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Laia",
+    "contentUrl": "/dj/laia",
+    "image": "https://static.ra.co/images/profiles/square/laia.jpg?dateUpdated=1779141635000"
+   },
+   {
+    "name": "Flug",
+    "contentUrl": "/dj/flug",
+    "image": "https://static.ra.co/images/profiles/square/flug.jpg?dateUpdated=1752710809317"
+   },
+   {
+    "name": "Montero",
+    "contentUrl": "/dj/montero",
+    "image": "https://static.ra.co/images/profiles/square/montero.jpg?dateUpdated=1770380996907"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Les Enfants Brillants"
+   },
+   {
+    "name": "Noizer"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "3rd release",
+    "priceRetail": 22.6,
+    "validType": "VALID"
+   },
+   {
+    "title": "Final release",
+    "priceRetail": 25,
+    "validType": "VALID"
+   },
+   {
+    "title": "Early access: entry before 01:00 AM",
+    "priceRetail": 10,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2613248": {
+  "id": "2613248",
+  "title": "Astin: Angel Molina All Night Long",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T23:59:00.000",
+  "endTime": "2027-01-02T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 55,
+  "content": "",
+  "lineup": "Astin:\n<artist id=\"79247\">Ángel Molina</artist> All Night Long",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Nitsa Club",
+   "address": "Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Ángel Molina",
+    "contentUrl": "/dj/angelmolina-es",
+    "image": "https://static.ra.co/images/profiles/square/angelmolina-es.jpg?dateUpdated=1790948777523"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "NitsaClub"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st release",
+    "priceRetail": 21.5,
+    "validType": "VALID"
+   },
+   {
+    "title": "2nd release",
+    "priceRetail": 23.65,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2539860": {
+  "id": "2539860",
+  "title": "AUDIODISE New Year's Day Festival - 4 stages - 36 artists  - 2pm-2am",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T14:00:00.000",
+  "endTime": "2027-01-02T02:00:00.000",
+  "cost": "50",
+  "isTicketed": true,
+  "attending": 742,
+  "content": "Audiodise opens 2027 with its New Year's Day Festival: 12 hours, 4 stages and 4 different sounds at Seaseaclub, right on the Mediterranean seafront at Port Forum.\n\nFrom the open-air Terrace powered by the in-house Audiodise sound system, to the Funktion-One club, the brand new L-Acoustics Balcony and an intimate Chill-out powered by a 6-point Gauss sound system that carries on late into the night, each space has its own identity, its own sound and its own crew. Expect Deetron presenting his Soulmate project, Amaliah b2b Danielle closing the club with an extended set, Fireground live, plus a deep bench of Barcelona's finest selectors and the collectives that shape the city's scene.\n\nAs always, the Audiodise production crew brings its own high-fidelity sound and light production to transform the venue into something you have never experienced before. The best way to start the year: daylight, sea views, good people and great music.\n\n____ NEW: BOTTLE SERVICE TABLES\n\nNew Year's Day is a day to share with friends and family, so for the first time we are opening a limited number of tables. This year the Terrace sound faces the Seaseaclub stage instead of the yacht, and the tables are placed right behind and around the DJ booth and behind the pool, in the heart of the action.\n\n– Thai Balinese bed · 8 guests · 800€ (only 6 available)\n– Large sofa · 5 guests · 500€ (only 4 available)\n– Small sofa · 4 guests · 400€ (only 3 available)\n\nEvery table includes event tickets for all its guests and one bottle of your choice (vodka, rum, tequila, gin…). Extra bottles can be ordered on the day. The Terrace stage is open until 23:00 and is dismantled afterwards, so tables close at 23:00.\n\n____ LINE UP\n\n4 STAGES - 4 SOUNDS\n\n- TERRACE (14:00-23:00)\nTIBI DABO\nVICTOR (extended set)\nFIREGROUND (live)\nDEETRON pres. SOULMATE\n\n- CLUB (15:00-02:00)\nADRIA b2b ERICO\nNATE SU\nGIAC b2b REFLEX BLUE\nGIAMMARCO ORSINI\nAMALIAH b2b DANIELLE (extended set)\n\n- BALCONY (14:00-23:00)\nCOCOZO b2b GROENOGEN b2b RAPHI\nJAMES ANDREW & HEELS & SOULS\nTAXI DRIVERS b2b SWANN\nCABANNE b2b HUGO MARTINEZ (extended set)\n\n- CHILL-OUT (15:00-02:00) - Gauss 6-point sound system\nIRENE & BALOU\nNANCY b2b ARNALD\nVIKK b2b PERRO JIMBO\nVINCE VOID b2b DIESCO b2b ALEX GARCIA\nPAU ROSÉS b2b PEKKULIAR b2b PEONY\n\nSet times will be shared in the set times section closer to the event.\n\n____ ACCESS\n\nCarrer del Port Esportiu, 14P, 08930 Barcelona\n\nArea: Port Forum\nMetro: El Maresme Forum (L4)\nTram: Port Forum (T4/T6)\nTaxi: 15/20 min from Pl. Espanya / 15/20 min from Pl. Catalunya\n\n_____ HOURS\n\nOpening: 14:00\nClosing: 02:00\n\n_____ TICKETS\n\nPlease book your ticket and respect the entry time mentioned on it, otherwise we will have to charge you the difference or deny you entry. In any case, we recommend coming as early as possible.\n\n_____ SERVICES\n\nFOOD available on site.\nFRESH JUICES, HANGOVER SHOTS, COCKTAILS & DRINKS available on site.\nCLOAKROOM available on site.\nCHILL-OUT STAGE and COSY AREAS available.",
+  "lineup": "<artist id=\"101213\">Amaliah</artist>, <artist id=\"13554\">Cabanne</artist>, <artist id=\"81806\">Danielle (UK)</artist>, <artist id=\"869\">Deetron</artist> pres. Soulmate, <artist id=\"102884\">Fireground</artist> (live), <artist id=\"39963\">Giammarco Orsini</artist>, <artist id=\"64395\">Victor (DE)</artist> \n<artist id=\"78057\">Heels & Souls</artist>, <artist id=\"128875\">Hugo Martinez</artist>, <artist id=\"103650\">James Andrew</artist>, <artist id=\"72840\">Nate S.U</artist>, <artist id=\"120954\">Reflex Blue</artist> , <artist id=\"169962\">Taxi Drivers</artist> , <artist id=\"87810\">Tibi Dabo</artist> \n<artist id=\"94508\">Adria (ES)</artist>, <artist id=\"105311\">Alex Garcia (2)</artist>, <artist id=\"134576\">arnald</artist>, <artist id=\"137088\">Balou (2)</artist>, Cocozo, <artist id=\"104347\">Diesco</artist>, <artist id=\"162541\">Erico Rampas</artist>, <artist id=\"142081\">giac.</artist>, Groenogen, Irene, <artist id=\"136461\">Nancy (3)</artist>, <artist id=\"87378\">Pau Rosés</artist>, <artist id=\"85471\">pekkuliar</artist>, <artist id=\"135099\">peony</artist>, <artist id=\"113358\">Perro Jimbo</artist>, Raphi, <artist id=\"109493\">Swann</artist>, <artist id=\"85003\">VIKk</artist>, <artist id=\"103882\">Vince Void</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "Seaseaclub Barcelona",
+   "address": "Carrer Port Esportiu, 14P, 08930 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Amaliah",
+    "contentUrl": "/dj/amaliah",
+    "image": "https://static.ra.co/images/profiles/square/amaliah.jpg?dateUpdated=1776779437433"
+   },
+   {
+    "name": "Cabanne",
+    "contentUrl": "/dj/cabanne",
+    "image": "https://static.ra.co/images/profiles/cabanne.jpg?dateUpdated=1500300632000"
+   },
+   {
+    "name": "Danielle (UK)",
+    "contentUrl": "/dj/danielle",
+    "image": "https://static.ra.co/images/profiles/square/danielle.jpg?dateUpdated=1798292858877"
+   },
+   {
+    "name": "Deetron",
+    "contentUrl": "/dj/deetron",
+    "image": "https://static.ra.co/images/profiles/deetron.jpg?dateUpdated=1573633544000"
+   },
+   {
+    "name": "Fireground",
+    "contentUrl": "/dj/fireground",
+    "image": "https://static.ra.co/images/profiles/square/fireground.jpg?dateUpdated=1796729862747"
+   },
+   {
+    "name": "Giammarco Orsini",
+    "contentUrl": "/dj/giammarcoorsini",
+    "image": "https://static.ra.co/images/profiles/square/giammarcoorsini.jpg?dateUpdated=1796645341983"
+   },
+   {
+    "name": "Victor (DE)",
+    "contentUrl": "/dj/victor-de",
+    "image": "https://static.ra.co/images/profiles/square/victor-de.jpg?dateUpdated=1558483200000"
+   },
+   {
+    "name": "Heels & Souls",
+    "contentUrl": "/dj/heelssouls",
+    "image": "https://static.ra.co/images/profiles/square/heelssouls.jpg?dateUpdated=1763597247870"
+   },
+   {
+    "name": "Hugo Martinez",
+    "contentUrl": "/dj/hugomartinez",
+    "image": "https://static.ra.co/images/profiles/square/hugomartinez.jpg?dateUpdated=1698835565000"
+   },
+   {
+    "name": "James Andrew",
+    "contentUrl": "/dj/jamesandrew",
+    "image": "https://static.ra.co/images/profiles/square/jamesandrew.jpg?dateUpdated=1634822857000"
+   },
+   {
+    "name": "Nate S.U",
+    "contentUrl": "/dj/natesu-au",
+    "image": "https://static.ra.co/images/profiles/square/natesu-au.jpg?dateUpdated=1497887630000"
+   },
+   {
+    "name": "Reflex Blue",
+    "contentUrl": "/dj/reflexblue",
+    "image": "https://static.ra.co/images/profiles/square/reflexblue.jpg?dateUpdated=1794484739450"
+   },
+   {
+    "name": "Taxi Drivers",
+    "contentUrl": "/dj/taxidrivers",
+    "image": "https://static.ra.co/images/profiles/square/taxidrivers.jpg?dateUpdated=1758623356523"
+   },
+   {
+    "name": "Tibi Dabo",
+    "contentUrl": "/dj/tibidabo",
+    "image": "https://static.ra.co/images/profiles/square/tibidabo.jpg?dateUpdated=1790674528887"
+   },
+   {
+    "name": "Adria (ES)",
+    "contentUrl": "/dj/adria-es",
+    "image": "https://static.ra.co/images/profiles/square/adria-es.jpg?dateUpdated=1573741262000"
+   },
+   {
+    "name": "Alex Garcia (2)",
+    "contentUrl": "/dj/alexgarcia-2",
+    "image": "https://static.ra.co/images/profiles/square/alexgarcia-2.jpg?dateUpdated=1709137860000"
+   },
+   {
+    "name": "arnald",
+    "contentUrl": "/dj/arnald",
+    "image": "https://static.ra.co/images/profiles/square/arnald.jpg?dateUpdated=1704421018000"
+   },
+   {
+    "name": "Balou (2)",
+    "contentUrl": "/dj/balou-2",
+    "image": "https://static.ra.co/images/profiles/square/balou-2.jpg?dateUpdated=1769424237000"
+   },
+   {
+    "name": "Diesco",
+    "contentUrl": "/dj/diesco",
+    "image": "https://static.ra.co/images/profiles/square/diesco.jpg?dateUpdated=1744099996427"
+   },
+   {
+    "name": "Erico Rampas",
+    "contentUrl": "/dj/ericorampas",
+    "image": "https://static.ra.co/images/profiles/square/ericorampas.jpg?dateUpdated=1746107698367"
+   },
+   {
+    "name": "giac.",
+    "contentUrl": "/dj/giac.",
+    "image": "https://static.ra.co/images/profiles/square/giac..jpg?dateUpdated=1743675719510"
+   },
+   {
+    "name": "Nancy (3)",
+    "contentUrl": "/dj/nancy-3",
+    "image": "https://static.ra.co/images/profiles/square/nancy-3.jpg?dateUpdated=1762783930920"
+   },
+   {
+    "name": "Pau Rosés",
+    "contentUrl": "/dj/pauroses",
+    "image": "https://static.ra.co/images/profiles/square/pauroses.jpg?dateUpdated=1552314928000"
+   },
+   {
+    "name": "pekkuliar",
+    "contentUrl": "/dj/pekkuliar",
+    "image": "https://static.ra.co/images/profiles/square/pekkuliar.jpg?dateUpdated=1545093729000"
+   },
+   {
+    "name": "peony",
+    "contentUrl": "/dj/peony",
+    "image": "https://static.ra.co/images/profiles/square/peony.jpg?dateUpdated=1707393064000"
+   },
+   {
+    "name": "Perro Jimbo",
+    "contentUrl": "/dj/perrojimbo",
+    "image": "https://static.ra.co/images/profiles/square/perrojimbo.jpg?dateUpdated=1751280186227"
+   },
+   {
+    "name": "Swann",
+    "contentUrl": "/dj/swann-1",
+    "image": "https://static.ra.co/images/profiles/square/swann-1.jpg?dateUpdated=1657717284000"
+   },
+   {
+    "name": "VIKk",
+    "contentUrl": "/dj/vikk",
+    "image": "https://static.ra.co/images/profiles/square/vikk.jpg?dateUpdated=1543498994000"
+   },
+   {
+    "name": "Vince Void",
+    "contentUrl": "/dj/vincevoid",
+    "image": "https://static.ra.co/images/profiles/square/vincevoid.jpg?dateUpdated=1635855023000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Seaseaclub Barcelona"
+   },
+   {
+    "name": "AUDIODISE"
+   },
+   {
+    "name": "Studio Stereo"
+   },
+   {
+    "name": "Alta Fidelidad"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Chill-out space for 8 incl. 1 bottle",
+    "priceRetail": 919.95,
+    "validType": "VALID"
+   },
+   {
+    "title": "Chill-out space for 5 incl. 1 bottle",
+    "priceRetail": 575,
+    "validType": "VALID"
+   },
+   {
+    "title": "Chill-out space for 4 incl. 1 bottle",
+    "priceRetail": 460,
+    "validType": "VALID"
+   },
+   {
+    "title": "Last release (entry before 15:00) // 24€ + RA fee",
+    "priceRetail": 27.6,
+    "validType": "VALID"
+   },
+   {
+    "title": "Last release (entry before 16:00) // 30€ + RA fee",
+    "priceRetail": 34.5,
+    "validType": "VALID"
+   },
+   {
+    "title": "Last release (entry anytime) // 39€ + RA fee",
+    "priceRetail": 44.85,
+    "validType": "VALID"
+   },
+   {
+    "title": "Group x4 - Last release (before 15:00) // 69€ + RA fee",
+    "priceRetail": 79.35,
+    "validType": "VALID"
+   },
+   {
+    "title": "Group x4 - Last release (before 16:00) // 78€ + RA fee",
+    "priceRetail": 89.7,
+    "validType": "VALID"
+   },
+   {
+    "title": "Group x4 - Last release (before 17:00) // 87€ + RA fee",
+    "priceRetail": 100.05,
+    "validType": "VALID"
+   },
+   {
+    "title": "Group x4 - Last release (entry anytime) // 96€ + RA fee",
+    "priceRetail": 110.4,
+    "validType": "VALID"
+   },
+   {
+    "title": "Last release (entry before 17:00) // 33€ + RA fee",
+    "priceRetail": 37.95,
+    "validType": "VALID"
+   },
+   {
+    "title": "PRICE AT THE DOOR : 50 EUROS",
+    "priceRetail": 50,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2610901": {
+  "id": "2610901",
+  "title": "NOM presents MAZE28 (Extended Set)",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T23:59:00.000",
+  "endTime": "2027-01-03T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 424,
+  "content": "NOM presents MAZE 28 (4-Hour Extended Set)\n\nNOM welcomes Maze 28, the Albanian producer and DJ who has become one of the most exciting new names in progressive house.\n\nMaze 28 is the project of Mario Zefi from Durrës, Albania. He started making beats as a kid, found his way to the underground sound as a teenager, and released his first record as Maze 28 in 2020, at just 18. Since then he has topped the Beatport charts, released music alongside names like Hernán Cattaneo, Cid Inc., Silver Panda and Ruben Karapetyan, and had his tracks played by artists such as Paul van Dyk, Dosem and Stan Kolev.\n\nIn 2026 he took the next big step. His track Tell Me Again was picked by James Grant for Anjunadeep's Movement Vol. 6, and his music has since appeared on Anjunadeep and Balance Music, two of the most respected labels in the scene. He also played Balance Croatia, cementing his place on the international circuit.\n\nHis sound is raw, groovy and full of energy, but with control and tension. It's progressive house built for long, deep journeys. That's why we're giving him the time he deserves: a 4-hour extended set to take the dancefloor exactly where he wants it to go.\n\nlocal support by Bruno DLV",
+  "lineup": "<artist id=\"187535\">Maze 28</artist> \n@brunodlv",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Bikini Club",
+   "address": "L'Illia, Avinguda Diagonal, 547, 08029 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Maze 28",
+    "contentUrl": "/dj/maze28",
+    "image": "https://static.ra.co/images/profiles/square/maze28.jpg?dateUpdated=1792092858000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "NOM Barcelona"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "XMAS  TICKET - ENTRY BEFORE 01:00AM – EARLY ACCES LIMITED TICKETS",
+    "priceRetail": 0,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "EARLY BIRD TICKET",
+    "priceRetail": 5,
+    "validType": "VALID"
+   },
+   {
+    "title": "1st release",
+    "priceRetail": 10,
+    "validType": "VALID"
+   },
+   {
+    "title": "2nd release",
+    "priceRetail": 14,
+    "validType": "VALID"
+   },
+   {
+    "title": "VIP BACKSTAGE EXPERIENCE",
+    "priceRetail": 50,
+    "validType": "VALID"
+   },
+   {
+    "title": "VIP TABLE BACKSTAGE ( 500 euro credit spendable)",
+    "priceRetail": 500,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2609108": {
+  "id": "2609108",
+  "title": "DETROIT CLUB PRESENTS: A SACO",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T19:00:00.000",
+  "endTime": "2027-01-03T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 342,
+  "content": " Vuelve A Saco! A L’Hospitalet. La mítica fiesta que dio lugar a la cuna del Indie llevado a la pista de baile, y capitaneada por  Amable Dj aterriza en Detroit club en formato tardeo y hasta que el cuerpo aguante. \n\nEn esta ocasión le acompaña Legoteque, y se proponen que las guitarra vuelvan a mezclarse con la electrónica como en aquellos 90 , en la ciudad que vio nacer el mejor club de indie del mundo .",
+  "lineup": "<artist id=\"106974\">Amable</artist> \n<artist id=\"131380\">Legoteque</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "DETROIT CLUB",
+   "address": "Passatge Can Polític, 13, b, 08907 Hospitalet de Llobregat, Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Amable",
+    "contentUrl": "/dj/amable",
+    "image": "https://static.ra.co/images/profiles/square/amable.jpg?dateUpdated=1774950316000"
+   },
+   {
+    "name": "Legoteque",
+    "contentUrl": "/dj/legoteque",
+    "image": "https://static.ra.co/images/profiles/square/legoteque.jpg?dateUpdated=1698337414000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "BEAT MAG MUSIC"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird",
+    "priceRetail": 14.75,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2606089": {
+  "id": "2606089",
+  "title": "(free) *Day time* Magicroom x Mad Radio with Valdivia, Marcelo Cura, Crisalide, Guido Vissà",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T11:00:00.000",
+  "endTime": "2027-01-02T19:30:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 87,
+  "content": "*Magicroom x Mad Radio*\n\nHey People, Magicroom lands again in Barcelona for a day time event hosted by the best Pizza bar and record store in the city.\n\n*Morning time* -- Starts at 11.00 am\n\nFree entry until maximum capacity, first come first served ;)\n\nBest music proposal, only vinyl sessions with local talents and resident djs:\n\nVALDIVIA\nMARCELO CURA\nCRISALIDE\nGUIDO VISSA'\n\nSee you there :)",
+  "lineup": "<artist id=\"173239\">Valdivia</artist> \n<artist id=\"82941\">Marcelo Cura</artist> \n<artist id=\"172841\">Crisalide</artist> \n<artist id=\"136484\">Guido Vissà</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "Mad Radio Barcelona",
+   "address": "Barcelona, 08003, Carrer de Sant Pere Més Alt, 31",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Valdivia",
+    "contentUrl": "/dj/valdivia",
+    "image": "https://static.ra.co/images/profiles/square/valdivia.jpg?dateUpdated=1778679346557"
+   },
+   {
+    "name": "Marcelo Cura",
+    "contentUrl": "/dj/marcelocura-fr",
+    "image": "https://static.ra.co/images/profiles/square/marcelocura-fr.jpg?dateUpdated=1535638826000"
+   },
+   {
+    "name": "Crisalide",
+    "contentUrl": "/dj/crisalide",
+    "image": "https://static.ra.co/images/profiles/square/crisalide.jpg?dateUpdated=1788394842457"
+   },
+   {
+    "name": "Guido Vissà",
+    "contentUrl": "/dj/guidovissa",
+    "image": "https://static.ra.co/images/profiles/square/guidovissa.jpg?dateUpdated=1796809378830"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "MAGICROOM__"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Free entry",
+    "priceRetail": 0,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2584603": {
+  "id": "2584603",
+  "title": "Les Enfants pres. Alex Pott b2b Ion Pananides",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T23:59:00.000",
+  "endTime": "2027-01-03T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 41,
+  "content": "",
+  "lineup": "<artist id=\"22924\">Alex Pott</artist> b2b <artist id=\"23148\">Ion Pananides</artist> \nVultur\n<artist id=\"20124\">Jean Bressan</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "Les Enfants Brillants",
+   "address": "Carrer de Guàrdia, 3, 08001 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Alex Pott",
+    "contentUrl": "/dj/alexpott",
+    "image": "https://static.ra.co/images/profiles/alexpott.jpg?dateUpdated=1431631721543"
+   },
+   {
+    "name": "Ion Pananides",
+    "contentUrl": "/dj/ionpananides",
+    "image": "https://static.ra.co/images/profiles/ionpananides.jpg?dateUpdated=1421358831447"
+   },
+   {
+    "name": "Jean Bressan",
+    "contentUrl": "/dj/jeanbressan",
+    "image": "https://static.ra.co/images/profiles/jeanbressan.jpg?dateUpdated=1486494468953"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Les Enfants Brillants"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird",
+    "priceRetail": 5.5,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release",
+    "priceRetail": 11.3,
+    "validType": "VALID"
+   },
+   {
+    "title": "2nd release",
+    "priceRetail": 15,
+    "validType": "VALID"
+   },
+   {
+    "title": "Final release",
+    "priceRetail": 20,
+    "validType": "VALID"
+   },
+   {
+    "title": "Early access: entry before 01:00 AM",
+    "priceRetail": 6,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2555059": {
+  "id": "2555059",
+  "title": "Studio Stereo x &friends pres. Taxi Drivers",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T21:30:00.000",
+  "endTime": "2027-01-03T03:30:00.000",
+  "cost": "25",
+  "isTicketed": true,
+  "attending": 37,
+  "content": "&friends visit us with Taxi Drivers\n\nTaxi Drivers is a Paris-based duo made up of Garçon and Erudit Sound, two producers and DJs from the French capital. Their house sound draws a precise roadmap between retro turbulence and modern currents.\n\nTaxi Drivers, Rancel b2b Rele and Alexxx will play in the Dancing Room.\nMeanwhile, the Listening Room shift inwards with Whereisgio and Lorenzo Del Po delivering a more intimate set.\n\nMinimum age: 21\nRight of admission reserved\n\nAUDIOPHILE space:\n\n•⁠  ⁠Listening room : powered by Bang & Olufsen\n•⁠  ⁠Dancing room : Powered by Suave Lab x Audiodise Acoustics sound system\n\n* VENUE NOW EQUIPPED WITH AIR CONDITIONING*\n•⁠  ⁠HOURS: 21:30 to 3:30 (Listening Room 21:30 to 02) *\n•⁠  ⁠COME EARLY, THE TERRACE CLOSES AT 00:00***\n•⁠  ⁠LIMITED CAPACITY *\n•⁠  ⁠NO TICKETS AT THE DOOR *\n•⁠  ⁠NO RE-ENTRY *\n*CLOAKROOM AVAILABLE*\n•⁠  ⁠EVENT RESERVED TO ADULTS ONLY***\n•⁠  ⁠THE ADDRESS WILL BE COMMUNICATED BY E-MAIL AT 6 P.M. ON THE DAY OF THE EVENT TO TICKET HOLDERS ONLY***\n•⁠  ⁠PLEASE RESPECT THE HOUR MENTIONED ON YOUR TICKET OR WE WILL CHARGE YOU ON TOP AND/OR HAVE TO DENY YOU THE ENTRANCE *",
+  "lineup": "<artist id=\"169962\">Taxi Drivers</artist>, <artist id=\"104774\">Rancel</artist> b2b <artist id=\"133503\">Rele</artist>, <artist id=\"151753\">Alexxx</artist>\n<artist id=\"181268\">Whereisgio</artist>, <artist id=\"132065\">lorenzo del po</artist>",
+  "minimumAge": 21,
+  "venue": {
+   "name": "TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona",
+   "address": null,
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Taxi Drivers",
+    "contentUrl": "/dj/taxidrivers",
+    "image": "https://static.ra.co/images/profiles/square/taxidrivers.jpg?dateUpdated=1758623356523"
+   },
+   {
+    "name": "Rancel",
+    "contentUrl": "/dj/rancel",
+    "image": "https://static.ra.co/images/profiles/square/rancel.jpg?dateUpdated=1639490637000"
+   },
+   {
+    "name": "Rele",
+    "contentUrl": "/dj/rele",
+    "image": "https://static.ra.co/images/profiles/square/rele.jpg?dateUpdated=1779828935047"
+   },
+   {
+    "name": "Alexxx",
+    "contentUrl": "/dj/alexxx",
+    "image": "https://static.ra.co/images/profiles/square/alexxx.jpg?dateUpdated=1731412992000"
+   },
+   {
+    "name": "Whereisgio",
+    "contentUrl": "/dj/whereisgio",
+    "image": "https://static.ra.co/images/profiles/square/whereisgio.jpg?dateUpdated=1776763802000"
+   },
+   {
+    "name": "lorenzo del po",
+    "contentUrl": "/dj/lorenzodelpo",
+    "image": "https://static.ra.co/images/profiles/square/lorenzodelpo.jpg?dateUpdated=1763634037233"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Studio Stereo"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st Release (entry before 22:00) // 12€ + 1,80€ RA fee",
+    "priceRetail": 13.8,
+    "validType": "VALID"
+   },
+   {
+    "title": "2nd Release (entry before 22:00) // 15€ + 2,25€ RA fee",
+    "priceRetail": 17.25,
+    "validType": "VALID"
+   },
+   {
+    "title": "1st Release (entry before 23:00) // 15€ + 2,25€ RA fee",
+    "priceRetail": 17.25,
+    "validType": "VALID"
+   },
+   {
+    "title": "2nd Release (entry before 23:00) // 18€ + 2,70€ RA fee",
+    "priceRetail": 20.7,
+    "validType": "VALID"
+   },
+   {
+    "title": "1st Release (entry before 00:00) // 18€ + 2,70€ RA fee",
+    "priceRetail": 20.7,
+    "validType": "VALID"
+   },
+   {
+    "title": "2nd Release (entry before 00:00) // 21€ + 3,15€ RA fee",
+    "priceRetail": 24.15,
+    "validType": "VALID"
+   },
+   {
+    "title": "Late Release (entry before 01.00) // 23€ + 3,45€ RA fee",
+    "priceRetail": 26.45,
+    "validType": "VALID"
+   },
+   {
+    "title": "Very Late Release (entry AFTER 01:00) // 22€ + 3,30€ RA fee",
+    "priceRetail": 25.3,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2613840": {
+  "id": "2613840",
+  "title": "Move Your Body",
+  "date": "2027-01-03T00:00:00.000",
+  "startTime": "2027-01-03T23:59:00.000",
+  "endTime": "2027-01-04T06:00:00.000",
+  "cost": "10€",
+  "isTicketed": true,
+  "attending": 21,
+  "content": "",
+  "lineup": "GonZalo\nNico Etorena",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Macarena Club",
+   "address": "Carrer Nou de Sant Francesc, 5; 08002 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [],
+  "promoters": [
+   {
+    "name": "MacarenaClub"
+   },
+   {
+    "name": "Move Your Body"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Guest list (before 01h or full capacity)",
+    "priceRetail": 0,
+    "validType": "VALID"
+   },
+   {
+    "title": "General admission",
+    "priceRetail": 11.35,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2604843": {
+  "id": "2604843",
+  "title": "'Flash Dance': Siria DJ + Mr Majestyk",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T18:00:00.000",
+  "endTime": "2027-01-03T00:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 220,
+  "content": "Comencem l'any amb un duo amb una llarga trajectòria rere els plats i una importància enorme a la nit barcelonina: Siria DJ i Mr Majestyk. Siria és una de les fundadores de La Mandanga, la festa setmanal que es realitza els dijous a Razzmatazz, i que gira al voltant de la música que més va marcar a les generacions dels 80s, 90s i 00s: des de hits de pop i electrònica fins a reggaeton i clàssics del folklore espanyol. Acompanyant-la tindrem a Mr Majestyk, un altre habitual de La Mandanga, i també un dels principals impulsors dels esdeveniments ‘Throwback 80s, 90s i 00s’ de la ciutat. Dues eminències amb un coneixement musical enorme i moltes ganes de fer-nos ballar tota la tarda en un format b2b que promet un inici d'any immillorable.\n\nEmpezamos el año con un dúo con una larga trayectoria tras los platos y una importancia enorme en la noche barcelonesa: Siria DJ y Mr Majestyk. Siria es una de las fundadoras de La Mandanga, fiesta semanal que se realiza los jueves en Razzmatazz, y que gira alrededor de la música que más marcó a las generaciones de los 80s, 90s y 00s: desde hits de pop y electrónica hasta reggaeton y clásicos del folklore español. Junto a ella tendremos a Mr Majestyk, otro habitual de La Mandanga, así como uno de los principales artífices de los eventos ‘Throwback 80s, 90s y 00s’ de la ciudad. Dos eminencias con un conocimiento musical enorme y muchas ganas de hacernos bailar toda la tarde en un formato b2b que promete un inicio de año inmejorable.\n\nWe start the year with a duo with a long history behind the plates and a huge importance in the Barcelona night: Siria DJ and Mr Majestyk. Siria is one of the founders of La Mandanga, the weekly party that takes place on Thursdays in Razzmatazz, and that revolves around the music that most marked the generations of the 80s, 90s and 00s: from pop and electronic hits to reggaeton and classics of Spanish folklore. Accompanying her, we will have Mr Majestyk, another regular from La Mandanga, and also one of the main architects of the events ‘Throwback 80s, 90s and 00s’ of the city. Two eminences with enormous musical knowledge and eager to make us dance all afternoon in a b2b format that promises an unbeatable start to the year.",
+  "lineup": "Siria Dj\n<artist id=\"157673\">Mr Majestyk</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "La Paloma",
+   "address": "Calle Tigre 27, 08001 Barcelona",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Mr Majestyk",
+    "contentUrl": "/dj/mrmajestyk",
+    "image": "https://static.ra.co/images/profiles/square/mrmajestyk.jpg?dateUpdated=1739754048000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "La Paloma"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early Bird (Includes drink)",
+    "priceRetail": 17,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd Release (Includes drink)",
+    "priceRetail": 18.5,
+    "validType": "VALID"
+   },
+   {
+    "title": "VIP x 5 people (bottle included)",
+    "priceRetail": 350,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2605469": {
+  "id": "2605469",
+  "title": "Nitsa: Kölsch · MARA BRAVO / Setaoc Mass · Wata Igarashi · Alex Lauks",
+  "date": "2027-01-15T00:00:00.000",
+  "startTime": "2027-01-15T23:59:00.000",
+  "endTime": "2027-01-16T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 171,
+  "content": "",
+  "lineup": "Nitsa:\n<artist id=\"24430\">Kolsch</artist>\n<artist id=\"131081\">MARA BRAVO</artist> \n\nAstin:\n<artist id=\"17892\">Setaoc Mass</artist> \n<artist id=\"29846\">Wata Igarashi</artist> \n<artist id=\"105775\">Alex Lauks</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Nitsa Club",
+   "address": "Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain",
+   "area": {
+    "name": "Barcelona"
+   }
+  },
+  "artists": [
+   {
+    "name": "Kolsch",
+    "contentUrl": "/dj/kolsch",
+    "image": "https://static.ra.co/images/profiles/square/kolsch.jpg?dateUpdated=1642091771000"
+   },
+   {
+    "name": "MARA BRAVO",
+    "contentUrl": "/dj/marabravo",
+    "image": "https://static.ra.co/images/profiles/square/marabravo.jpg?dateUpdated=1795016493027"
+   },
+   {
+    "name": "Setaoc Mass",
+    "contentUrl": "/dj/setaocmass",
+    "image": "https://static.ra.co/images/profiles/square/setaocmass.jpg?dateUpdated=1784884335493"
+   },
+   {
+    "name": "Wata Igarashi",
+    "contentUrl": "/dj/wataigarashi",
+    "image": "https://static.ra.co/images/profiles/square/wataigarashi.jpg?dateUpdated=1592386647000"
+   },
+   {
+    "name": "Alex Lauks",
+    "contentUrl": "/dj/alexlauks",
+    "image": "https://static.ra.co/images/profiles/square/alexlauks.jpg?dateUpdated=1645091050000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "NitsaClub"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st release",
+    "priceRetail": 23.65,
+    "validType": "VALID"
+   },
+   {
+    "title": "2nd release",
+    "priceRetail": 26.9,
+    "validType": "VALID"
+   }
+  ]
+ }
+}

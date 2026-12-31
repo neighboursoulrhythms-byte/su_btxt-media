@@ -1,0 +1,1353 @@
+{
+ "2559287": {
+  "id": "2559287",
+  "title": "Plus One X Studio76 NYE W/ Stanislav Tolkachev + Svreca + SAINT SINNER",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-01T14:00:00.000",
+  "cost": "20",
+  "isTicketed": true,
+  "attending": 254,
+  "content": "Una vez más, despedimos el año y damos la bienvenida al 2027 de la mano de Studio76 en una de las fechas más especiales de nuestra temporada.\n\nLos maestros de ceremonia serán Stanislav Tolkachev, Svreca, Saint Sinner y Jesús Riaño que están acompañados por todo nuestro equipo para despedir el año como más nos gusta: bailando, rodeados de amigos y compartiendo una noche especial en familia.\n\nNos vemos en la pista.",
+  "lineup": "<artist id=\"42159\">Stanislav Tolkachev</artist> \n<artist id=\"2424\">Svreca</artist> \n<artist id=\"105821\">SAINT SINNER</artist> \n<artist id=\"39953\">Jesus Riaño</artist> \n<artist id=\"115330\">Kevin Matto</artist> \n<artist id=\"115859\">Systematic Method</artist> \n<artist id=\"115410\">Ali-Az</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "TBA - Powered by: Void Acoustics",
+   "address": "",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Stanislav Tolkachev",
+    "contentUrl": "/dj/stanislavtolkachev",
+    "image": "https://static.ra.co/images/profiles/square/stanislavtolkachev.jpg?dateUpdated=1786086795160"
+   },
+   {
+    "name": "Svreca",
+    "contentUrl": "/dj/svreca",
+    "image": "https://static.ra.co/images/profiles/svreca.jpg?dateUpdated=1496998503000"
+   },
+   {
+    "name": "SAINT SINNER",
+    "contentUrl": "/dj/saintsinner",
+    "image": "https://static.ra.co/images/profiles/square/saintsinner.jpg?dateUpdated=1646905295000"
+   },
+   {
+    "name": "Jesus Riaño",
+    "contentUrl": "/dj/jesusriano",
+    "image": "https://static.ra.co/images/profiles/jesusriano.jpg?dateUpdated=1752772448613"
+   },
+   {
+    "name": "Kevin Matto",
+    "contentUrl": "/dj/kevinmatto",
+    "image": "https://static.ra.co/images/profiles/square/kevinmatto.jpg?dateUpdated=1668506532000"
+   },
+   {
+    "name": "Systematic Method",
+    "contentUrl": "/dj/systematicmethod",
+    "image": "https://static.ra.co/images/profiles/square/systematicmethod.jpg?dateUpdated=1669715317000"
+   },
+   {
+    "name": "Ali-Az",
+    "contentUrl": "/dj/ali-az",
+    "image": "https://static.ra.co/images/profiles/square/ali-az.jpg?dateUpdated=1751408544217"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Plus One"
+   },
+   {
+    "name": "ENTITY powered by VOID ACOUSTCS"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Cuota de socios - Early Bird",
+    "priceRetail": 22.75,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "Cuota de socios - 1st Release",
+    "priceRetail": 30.7,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "Cuota de socios - 2nd Release",
+    "priceRetail": 35.25,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "Cuota de socios - 3rd Release",
+    "priceRetail": 39.05,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "Cuota de socios - Final Release",
+    "priceRetail": 43.4,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2470555": {
+  "id": "2470555",
+  "title": "Sigh Club NYE Edition",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-01T08:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 200,
+  "content": "Four New Year's Eves, countless memories. SIGH and CDVR come together to close one year and welcome another in the place that brings us all together: the dancefloor.\n\n\"I won’t go to sleep when the sun comes up over Gran Vía and we’ve begun our best Day One.\n\nI’ll remind you afterwards, and again the week after, of all the back and forth across the dancefloor and upstairs, the glorious sounds blending with love and heightened senses, and the broken conversations that slowly fade away.\n\nI’ll remind you of moments from dinner, from last year, from the years before, from things I’ve been told over and over and things I’ve made up myself.\n\nI’ll remember you even years from now, if you come and dance with us this 31st.\"\n\nWE OPEN AT 01:00 / ABRIMOS A LAS 01:00\n\n__We are a club committed to creating an equal and safe space on the dance floor where no form of racism, homophobia, or LGBTQ+phobia is tolerated. Our goal is to provide a safe celebration for all.",
+  "lineup": "<artist id=\"14641\">DMX Krew</artist> (live)\n<artist id=\"33035\">Laurine</artist> & <artist id=\"42180\">Cecilio</artist> \n<artist id=\"161420\">Borja S</artist>\n<artist id=\"107995\">Free Zing</artist>\n<artist id=\"139686\">DANIL0</artist>\n<artist id=\"115994\">Nurias</artist>\n<artist id=\"78391\">F. Vinuesa</artist> b2b <artist id=\"135224\">tekka (2)</artist> aka <artist id=\"191924\">Angela Grief</artist>\n<artist id=\"121332\">Luska</artist>\n<artist id=\"186792\">Margott (ES)</artist> \n<artist id=\"181656\">ESSTI</artist>\n<artist id=\"71198\">Cesc (ES)</artist> b2b <artist id=\"127774\">Avo (ES)</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Cadavra",
+   "address": "C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "DMX Krew",
+    "contentUrl": "/dj/dmxkrew",
+    "image": "https://static.ra.co/images/profiles/dmxkrew.jpg?dateUpdated=1270046055000"
+   },
+   {
+    "name": "Laurine",
+    "contentUrl": "/dj/laurine",
+    "image": "https://static.ra.co/images/profiles/laurine.jpg?dateUpdated=1787144435867"
+   },
+   {
+    "name": "Cecilio",
+    "contentUrl": "/dj/cecilio",
+    "image": "https://static.ra.co/images/profiles/square/cecilio.jpg?dateUpdated=1797629029353"
+   },
+   {
+    "name": "Borja S",
+    "contentUrl": "/dj/borjas",
+    "image": "https://static.ra.co/images/profiles/square/borjas.jpg?dateUpdated=1745706521113"
+   },
+   {
+    "name": "Free Zing",
+    "contentUrl": "/dj/freezing",
+    "image": "https://static.ra.co/images/profiles/square/freezing.jpg?dateUpdated=1791373374217"
+   },
+   {
+    "name": "DANIL0",
+    "contentUrl": "/dj/danil0",
+    "image": "https://static.ra.co/images/profiles/square/danil0.jpg?dateUpdated=1711361327000"
+   },
+   {
+    "name": "Nurias",
+    "contentUrl": "/dj/nurias",
+    "image": "https://static.ra.co/images/profiles/square/nurias.jpg?dateUpdated=1784060734687"
+   },
+   {
+    "name": "F. Vinuesa",
+    "contentUrl": "/dj/fvinuesa",
+    "image": "https://static.ra.co/images/profiles/square/fvinuesa.jpg?dateUpdated=1795581697430"
+   },
+   {
+    "name": "tekka (2)",
+    "contentUrl": "/dj/tekka-2",
+    "image": "https://static.ra.co/images/profiles/square/tekka-2.jpg?dateUpdated=1705315810000"
+   },
+   {
+    "name": "Angela Grief",
+    "contentUrl": "/dj/angelagrief",
+    "image": "https://static.ra.co/images/profiles/square/angelagrief.jpg?dateUpdated=1794914164000"
+   },
+   {
+    "name": "Luska",
+    "contentUrl": "/dj/luska",
+    "image": "https://static.ra.co/images/profiles/square/luska.jpg?dateUpdated=1765400481167"
+   },
+   {
+    "name": "Margott (EX)",
+    "contentUrl": "/dj/margottes",
+    "image": "https://static.ra.co/images/profiles/square/margottes.jpg?dateUpdated=1792664813000"
+   },
+   {
+    "name": "ESSTI",
+    "contentUrl": "/dj/essti",
+    "image": "https://static.ra.co/images/profiles/square/essti.jpg?dateUpdated=1777367103000"
+   },
+   {
+    "name": "Cesc (ES)",
+    "contentUrl": "/dj/cesc-es",
+    "image": "https://static.ra.co/images/profiles/square/cesc-es.jpg?dateUpdated=1493942400000"
+   },
+   {
+    "name": "Avo (ES)",
+    "contentUrl": "/dj/avo-es",
+    "image": "https://static.ra.co/images/profiles/square/avo-es.jpg?dateUpdated=1697753116000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Sigh"
+   },
+   {
+    "name": "cadavraclub"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird (+1 drink till 1:30) - RA Fee included.",
+    "priceRetail": 32.95,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "1st Release (+1 drink till 1:30) - RA Fee included.",
+    "priceRetail": 38.4,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "2nd Release (+1 drink till 1:30) - RA Fee included.",
+    "priceRetail": 43.9,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "3rd Release (+1 drink till 1:30) - RA Fee included.",
+    "priceRetail": 49.4,
+    "validType": "NOLONGERONSALE"
+   },
+   {
+    "title": "4th Release (+1 drink till 1:30) - RA Fee included.",
+    "priceRetail": 54.9,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Final Release (+1 drink till 1:30) - RA Fee included.",
+    "priceRetail": 70,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2599452": {
+  "id": "2599452",
+  "title": "40Hz Club X Modulate NYE Special",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-01T10:00:00.000",
+  "cost": "20€",
+  "isTicketed": true,
+  "attending": 101,
+  "content": "40HzClub x MODULATE — NEW YEAR'S EVE 2027\n\nDos colectivos, una misma frecuencia. 40Hz y Modulate unimos fuerzas para despedir el año y dar la bienvenida a 2027 como mejor sabemos hacerlo.\n\nPara esta ocasión volvemos a nuestras raíces: localización secreta, horario extendido, sonido de infarto y una selección musical a la altura de la noche.\n\nDesde Reino Unido vuelve Duburban, productor y DJ cuyo sonido transita entre el jungle y los breaks más contundentes y orientados a la pista.\n\nNos acompaña también Modesto, un veterano y auténtico artesano de la noche madrileña, que nos mostrará su faceta más conectada con los sonidos de Reino Unido.\n\nEl vinilo tendrá un papel protagonista durante la noche: El gaditano Pan, además de nuestros residentes Cedrik y Trefusis, tomarán los platos como único instrumento para desplegar sus respectivas selecciones.\n\nEl talento local llega de la mano de uno de los capos detrás de Locos X DNB: Wethin, y el novel Rollerto, que debuta en nuestra cabina.\n\nCierran el cartel nuestros habituales y queridos residentes DBA y Aglaia.\n\nUna noche para volver a lo esencial, para dar comienzo a una nueva etapa, a un nuevo año.\n\nWELCOME 2027",
+  "lineup": "Duburban (UK)\n<artist id=\"119271\">Modesto</artist>\n<artist id=\"173746\">PAN (12)</artist> (vinyl set)\nWethin\n<artist id=\"8412\">Cedrik</artist>\n<artist id=\"179170\">DBA (ES)</artist>\n<artist id=\"115241\">Trefusis</artist>\nRollerto",
+  "minimumAge": 18,
+  "venue": {
+   "name": "TBA - Secret Location / Carabanchel",
+   "address": null,
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Modesto",
+    "contentUrl": "/dj/modesto",
+    "image": "https://static.ra.co/images/profiles/square/modesto.jpg?dateUpdated=1677062083000"
+   },
+   {
+    "name": "PAN (12)",
+    "contentUrl": "/dj/pan-12",
+    "image": "https://static.ra.co/images/profiles/square/pan-12.jpg?dateUpdated=1764669221000"
+   },
+   {
+    "name": "Cedrik",
+    "contentUrl": "/dj/cedrik",
+    "image": "https://static.ra.co/images/profiles/cedrik.jpg?dateUpdated=1273860200000"
+   },
+   {
+    "name": "DBA (ES)",
+    "contentUrl": "/dj/dba-es",
+    "image": "https://static.ra.co/images/profiles/square/dba-es.jpg?dateUpdated=1778767889603"
+   },
+   {
+    "name": "Trefusis",
+    "contentUrl": "/dj/trefusis",
+    "image": "https://static.ra.co/images/profiles/square/trefusis.jpg?dateUpdated=1668435836000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "40HzClub"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early Bird (+1 consumición)",
+    "priceRetail": 22.75,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st Release (incl. 1 consumición)",
+    "priceRetail": 25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd Release (incl. 1 consumición)",
+    "priceRetail": 28.4,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "FINAL RELEASE (incl. 1 consumición)",
+    "priceRetail": 34.1,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2583684": {
+  "id": "2583684",
+  "title": "NYE EXTENDED – LAMMER / Gerardo Niva B2B KIM SWIM / LOVEFOXY",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-01T08:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 62,
+  "content": "APERTURA DE PUERTAS A LAS 01:00 // DOORS OPEN AT 01:00 ",
+  "lineup": "NYE – <artist id=\"114563\">LAMMER</artist> / <artist id=\"2730\">Gerardo Niva</artist> B2B <artist id=\"106993\">KIM SWIM</artist>/ <artist id=\"106373\">LOVEFOXY</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "Mondo",
+   "address": "Sala Cocó - C. Alcalá, 20, Centro, 28014 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "LAMMER",
+    "contentUrl": "/dj/lammer",
+    "image": "https://static.ra.co/images/profiles/square/lammer.jpg?dateUpdated=1666859621000"
+   },
+   {
+    "name": "Gerardo Niva",
+    "contentUrl": "/dj/gerardoniva",
+    "image": "https://static.ra.co/images/profiles/square/gerardoniva.jpg?dateUpdated=1730214625000"
+   },
+   {
+    "name": "KIM SWIM",
+    "contentUrl": "/dj/kimswim",
+    "image": "https://static.ra.co/images/profiles/square/kimswim.jpg?dateUpdated=1764142220930"
+   },
+   {
+    "name": "LOVEFOXY",
+    "contentUrl": "/dj/lovefoxy",
+    "image": "https://static.ra.co/images/profiles/square/lovefoxy.jpg?dateUpdated=1744131263000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Mondo"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Entry",
+    "priceRetail": 54.55,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entry",
+    "priceRetail": 56.8,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entry",
+    "priceRetail": 68.2,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2615780": {
+  "id": "2615780",
+  "title": "NYE SERVICE",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T13:00:00.000",
+  "endTime": "2026-12-31T19:00:00.000",
+  "cost": "0",
+  "isTicketed": true,
+  "attending": 773,
+  "content": "Ven a celebrar con nosotros el último servicio del año en nuestro formato de tarde.\n\nBrindaremos con una copita de cava por el nuevo año.\n\nEntrada libre con QR hasta completar aforo.\n\n----------\n\nCome say goodbye to the year with us.\n\nFree entry with QR until capacity is reached.",
+  "lineup": "<artist id=\"106368\">Yahaira</artist> <artist id=\"97210\">Toni Aparisi</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Nubel",
+   "address": "Ronda de Atocha 2, 28012 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Yahaira",
+    "contentUrl": "/dj/yahaira",
+    "image": "https://static.ra.co/images/profiles/square/yahaira.jpg?dateUpdated=1646307298000"
+   },
+   {
+    "name": "Toni Aparisi",
+    "contentUrl": "/dj/toniaparisi",
+    "image": "https://static.ra.co/images/profiles/square/toniaparisi.jpg?dateUpdated=1582038355000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Gilda Club"
+   },
+   {
+    "name": "Nubel"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "General admission",
+    "priceRetail": 0,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2590220": {
+  "id": "2590220",
+  "title": "New Year's Eve 2027 - Halley Club",
+  "date": "2026-12-31T00:00:00.000",
+  "startTime": "2026-12-31T23:59:00.000",
+  "endTime": "2027-01-01T08:00:00.000",
+  "cost": "20€ - 30€",
+  "isTicketed": true,
+  "attending": 79,
+  "content": "¡¡NEW YEAR`S EVE 26/27!! Extended Time\n\nApertura de puertas 01am\nEntrada + Consumición hasta las 03am",
+  "lineup": "<artist id=\"68066\">SOSANDLOW</artist> \n<artist id=\"3109\">Alvaro Cabana</artist> \n<artist id=\"101978\">TEEMON&POOMBA</artist>\n<artist id=\"19075\">David Ponziano</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Specka",
+   "address": "Calle Orense, 26 bajos Madrid 28020",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "SOSANDLOW",
+    "contentUrl": "/dj/sosandlow",
+    "image": "https://static.ra.co/images/profiles/sosandlow.jpg?dateUpdated=1480001921000"
+   },
+   {
+    "name": "Alvaro Cabana",
+    "contentUrl": "/dj/alvarocabana",
+    "image": "https://static.ra.co/images/profiles/alvarocabana.jpg?dateUpdated=1428380803550"
+   },
+   {
+    "name": "TEEMON&POOMBA",
+    "contentUrl": "/dj/teemonpoomba",
+    "image": "https://static.ra.co/images/profiles/square/teemonpoomba.jpg?dateUpdated=1627051051000"
+   },
+   {
+    "name": "David Ponziano",
+    "contentUrl": "/dj/davidponziano",
+    "image": "https://static.ra.co/images/profiles/davidponziano.jpg?dateUpdated=1462183412470"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Halley"
+   },
+   {
+    "name": "specka1989"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird (consumición hasta la 3am)",
+    "priceRetail": 20.35,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release (consumición hasta la 3am)",
+    "priceRetail": 22.6,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2st release (consumición hasta la 3am)",
+    "priceRetail": 24.85,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "3st release (consumición hasta las 03:00)",
+    "priceRetail": 28.25,
+    "validType": "VALID"
+   },
+   {
+    "title": "4st release (consumición hasta la 3am)",
+    "priceRetail": 33.9,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2577489": {
+  "id": "2577489",
+  "title": "Laster Club presents NEW YEAR'S DAY curated by Oscar Mulero",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T18:00:00.000",
+  "endTime": "2027-01-02T06:00:00.000",
+  "cost": "40",
+  "isTicketed": true,
+  "attending": 650,
+  "content": "01.01.2027 - LASTER x BASSEMENT MADRID\nNEW YEAR'S DAY - 12H UNDER THE RED LIGHT\n\nThe Spanish techno movement kick Madrid once again.\nDoors open at 18h till 6h AM.\n\nSee you under the red light\n\nNO HATE / NO HOMOPHOBIA / NO GENDER / NO DISCRIMINATION / NO RACISM\nJUST RESPECT / JUST DANCE\n\nNO PHONES ON OUR DANCEFLOOR",
+  "lineup": "<artist id=\"2043\">Oscar Mulero</artist> invites\n<artist id=\"4426\">Dasha Rush</artist> VS <artist id=\"9400\">Adriana Lopez</artist> \n<artist id=\"55501\">Luigi Tozzi</artist> LIVE\n<artist id=\"2953\">Steffi</artist> \n<artist id=\"71914\">Roll Dann</artist> \n\n12H EXTENDED From 18 till 6AM",
+  "minimumAge": 18,
+  "venue": {
+   "name": "The Bassement",
+   "address": "C. de Galileo, 2628015 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Oscar Mulero",
+    "contentUrl": "/dj/oscarmulero",
+    "image": "https://static.ra.co/images/profiles/square/oscarmulero.jpg?dateUpdated=1795615850230"
+   },
+   {
+    "name": "Dasha Rush",
+    "contentUrl": "/dj/dasharush",
+    "image": "https://static.ra.co/images/profiles/square/dasharush.jpg?dateUpdated=1503904828000"
+   },
+   {
+    "name": "Adriana Lopez",
+    "contentUrl": "/dj/adrianalopez",
+    "image": "https://static.ra.co/images/profiles/square/adrianalopez.jpg?dateUpdated=1797787453077"
+   },
+   {
+    "name": "Luigi Tozzi",
+    "contentUrl": "/dj/luigitozzi",
+    "image": "https://static.ra.co/images/profiles/luigitozzi.jpg?dateUpdated=1487006527080"
+   },
+   {
+    "name": "Steffi",
+    "contentUrl": "/dj/steffi",
+    "image": "https://static.ra.co/images/profiles/square/steffi.jpg?dateUpdated=1796306341247"
+   },
+   {
+    "name": "Roll Dann",
+    "contentUrl": "/dj/rolldann",
+    "image": "https://static.ra.co/images/profiles/square/rolldann.jpg?dateUpdated=1758723916800"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Laster Club"
+   },
+   {
+    "name": "The Bassement Club"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st release",
+    "priceRetail": 27.6,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release",
+    "priceRetail": 29.8,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "3rd release",
+    "priceRetail": 33.1,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "4th Release",
+    "priceRetail": 38.65,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "5th Release",
+    "priceRetail": 44.15,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2606745": {
+  "id": "2606745",
+  "title": "CHRØMA: NEW YEAR´S DAY - SPECIAL VINYL NIGHT",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T22:00:00.000",
+  "endTime": "2027-01-02T06:00:00.000",
+  "cost": "16€",
+  "isTicketed": true,
+  "attending": 688,
+  "content": "TICKETS 16€: 99% SOLD OUT!!\n\nIs it the industrial vibe? Is it the line-up of artists? Is it the ease with which it makes you lose yourself?\nThe answer lies in what motivates you to come back.\n\nWrap yourself in Chrøma's nights.\nWe are not responsible for what happens afterward",
+  "lineup": "<artist id=\"124957\">Tarkno</artist> , <artist id=\"24298\">Horacio Cruz</artist> , <artist id=\"176004\">JAIROSKUN</artist> , <artist id=\"132802\">MVPDJ</artist> , BENGALO , <artist id=\"161696\">Crissis</artist> , <artist id=\"171043\">KTV (ES)</artist> , SAME",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Sala ART",
+   "address": "P.º de la Florida, 2, 28008 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Tarkno",
+    "contentUrl": "/dj/tarkno",
+    "image": "https://static.ra.co/images/profiles/square/tarkno.jpg?dateUpdated=1785412269243"
+   },
+   {
+    "name": "Horacio Cruz",
+    "contentUrl": "/dj/horaciocruz",
+    "image": "https://static.ra.co/images/profiles/square/horaciocruz.jpg?dateUpdated=1572825600000"
+   },
+   {
+    "name": "JAIROSKUN",
+    "contentUrl": "/dj/jairoskun",
+    "image": "https://static.ra.co/images/profiles/square/jairoskun.jpg?dateUpdated=1770321508630"
+   },
+   {
+    "name": "MVPDJ",
+    "contentUrl": "/dj/mvpdj",
+    "image": "https://static.ra.co/images/profiles/square/mvpdj.jpg?dateUpdated=1700655169000"
+   },
+   {
+    "name": "Crissis",
+    "contentUrl": "/dj/crissis",
+    "image": "https://static.ra.co/images/profiles/square/crissis.jpg?dateUpdated=1760972652710"
+   },
+   {
+    "name": "KTV (ES)",
+    "contentUrl": "/dj/ktv-es",
+    "image": "https://static.ra.co/images/profiles/square/ktv-es.jpg?dateUpdated=1760626604657"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Chrøma Events"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Acceso GRATIS hasta las 00:00 o hasta completar aforo",
+    "priceRetail": 0,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Entradas Promo (Acceso con 1 copa hasta la 00:30h)",
+    "priceRetail": 13.25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "TAQUILLA ONLINE / PRECIO EN PUERTA (1 copa hasta las 3:00h)",
+    "priceRetail": 33.2,
+    "validType": "VALID"
+   },
+   {
+    "title": "RESERVADO PARA 6 PERSONAS CON 1 BOTELLA",
+    "priceRetail": 165.95,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entrada con 1 copa hasta las 00:30h, después solo acceso",
+    "priceRetail": 15.5,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Entrada con 1 copa hasta las 00:30h, después solo acceso",
+    "priceRetail": 17.7,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Entrada con 1 copa hasta las 00:30h, después solo acceso",
+    "priceRetail": 19.9,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2601405": {
+  "id": "2601405",
+  "title": "Symbole: New Year's Gathering",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T17:00:00.000",
+  "endTime": "2027-01-02T10:00:00.000",
+  "cost": "",
+  "isTicketed": false,
+  "attending": 42,
+  "content": "NEW YEAR'S GATHERING · Symbole\n\nWe start the year the way we know best: together, on the dancefloor.\n\nA first gathering to welcome 2027 with the community, from late afternoon till the very end. Nine acts, two of them live, across one long day at LFO.\n\nFriday 01.01.2027 · 17:00 – END · LFO, Madrid",
+  "lineup": "<artist id=\"28327\">Architectural</artist> \n<artist id=\"182865\">Cristal Roto</artist> \nEgoz (live)\n<artist id=\"178611\">exuvia</artist>\n<artist id=\"108799\">ISA (ES)</artist> & exuvia pres. Isabel & Fernando\n<artist id=\"192902\">Jorge Fons (2)</artist>\n<artist id=\"148455\">Maria Cue</artist> \n<artist id=\"160896\">Montse</artist> \n<artist id=\"118448\">Yeiks</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "TBA - LFO",
+   "address": null,
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Architectural",
+    "contentUrl": "/dj/architectural",
+    "image": "https://static.ra.co/images/profiles/architectural.jpg?dateUpdated=1572886048000"
+   },
+   {
+    "name": "Cristal Roto",
+    "contentUrl": "/dj/cristalroto",
+    "image": "https://static.ra.co/images/profiles/square/cristalroto.jpg?dateUpdated=1789831127033"
+   },
+   {
+    "name": "exuvia",
+    "contentUrl": "/dj/exuvia",
+    "image": "https://static.ra.co/images/profiles/square/exuvia.jpg?dateUpdated=1772708598000"
+   },
+   {
+    "name": "ISA (ES)",
+    "contentUrl": "/dj/isa-es",
+    "image": "https://static.ra.co/images/profiles/square/isa-es.jpg?dateUpdated=1652870523000"
+   },
+   {
+    "name": "Jorge Fons (2)",
+    "contentUrl": "/dj/jorgefons-2",
+    "image": "https://static.ra.co/images/profiles/square/jorgefons-2.jpg?dateUpdated=1796832579000"
+   },
+   {
+    "name": "Maria Cue",
+    "contentUrl": "/dj/mariacue",
+    "image": "https://static.ra.co/images/profiles/square/mariacue.jpg?dateUpdated=1725293450000"
+   },
+   {
+    "name": "Montse",
+    "contentUrl": "/dj/montse",
+    "image": "https://static.ra.co/images/profiles/square/montse.jpg?dateUpdated=1787176681193"
+   },
+   {
+    "name": "Yeiks",
+    "contentUrl": "/dj/yeiks",
+    "image": "https://static.ra.co/images/profiles/square/yeiks.jpg?dateUpdated=1675420978203"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Symbole"
+   },
+   {
+    "name": "LFO.exp"
+   }
+  ],
+  "tickets": []
+ },
+ "2579041": {
+  "id": "2579041",
+  "title": "PLAYGIRL NYD 01/01/2027",
+  "date": "2027-01-01T00:00:00.000",
+  "startTime": "2027-01-01T22:00:00.000",
+  "endTime": "2027-01-02T06:00:00.000",
+  "cost": "€",
+  "isTicketed": true,
+  "attending": 923,
+  "content": "New year, new gremlin.\nWet, loud and out of control after midnight. Just like us.\n\nAnd there’s no better way to start the year than surrounded by the collectives helping the city’s nightlife grow!!\n\nThis year the family grows. We’re opening the doors of Teatro Magno to Madrid’s own.\n\nDifferent crews. Two floors. One big celebration.\n\nPlus, we’re bringing someone very special from Berlin to start 2027 with us…\n\nKATY DE JESUS.\nStraight from Berlin: Regular at Golden Gate and Panorama Bar, kicking off 2027 with us.\nBorn in Luxembourg, rooted in Portugal, at home in Berlin. Heard on Rinse FM and The Lot Radio, and live at Gay Haze. Her sets are playful and intuitive, switching languages mid-groove.\n\nAnd around her, the whole family: our residents, our friends and the crews that make Madrid move.\n\nEZEKIEL\nFounder of Lipstick Club in Madrid\nDJ & Performance artist and DJ.\nServing an underground queer vision to the booth.\n\nFUKCNORMAL\nMadrid DJ & curator. Behind La Intuición, founding resident at Enigma.\nUnderground techno, classic house, hypnotic percussive journeys.\nNo formula. Only dancefloor urgency.\n\nMIQUELISSIMO & DISTORT\nThe Dirtybeat crew. Madrid’s queer underground, dissident by default.\nFrom OHM Berlin to Razzmatazz. Back after a sold-out Vol. 18.\nSexy rhythms. Basslines made for hips.\n\nNINA GGG\nColombian audiovisual artist, DJ & producer. Madrid-based PLAYGIRL resident. Raised in Bogotá’s underground. Past residencies at Videoclub and Bulto. House, techno, Latin heat. High energy, no brakes.\n\nRUBÉN SECADURAS\nMadrid DJ. PLAYGIRL resident, rooted in the city’s LGBTQ+ underground.\nDriving techno, distorted house, sharp breaks. Pure 90s club energy.\nBuilt for dark dancefloors, restless bodies and open minds.\n\nHOST · MISS KHRISTO\n\nTwo floors. Same family, just bigger.\nSet times soon.\n\nLife is a playground.\n\n",
+  "lineup": "ATÍCO\n<artist id=\"24000\">Ezekiel</artist> \n<artist id=\"146233\">Nina GGG</artist> \n<artist id=\"148388\">Rubén Secaduras</artist>\n \nPLAYGROUND\n<artist id=\"157266\">FUKCNORMAL</artist> \n<artist id=\"83775\">Katy De Jesus</artist>\n<artist id=\"161431\">MIQUELISSIMO</artist> Y <artist id=\"119749\">DISTORT (ES)</artist> \n\nHOST: MISS KHRISTO",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Club Magno",
+   "address": "c. de cedaceros 7, Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Ezekiel",
+    "contentUrl": "/dj/ezekiel",
+    "image": "https://static.ra.co/images/profiles/ezekiel.jpg?dateUpdated=1388603897753"
+   },
+   {
+    "name": "Nina GGG",
+    "contentUrl": "/dj/ninaggg",
+    "image": "https://static.ra.co/images/profiles/square/ninaggg.jpg?dateUpdated=1763993791000"
+   },
+   {
+    "name": "Rubén Secaduras",
+    "contentUrl": "/dj/rubensecaduras",
+    "image": "https://static.ra.co/images/profiles/square/rubensecaduras.jpg?dateUpdated=1724850808000"
+   },
+   {
+    "name": "FUKCNORMAL",
+    "contentUrl": "/dj/fukcnormal",
+    "image": "https://static.ra.co/images/profiles/square/fukcnormal.jpg?dateUpdated=1739267345000"
+   },
+   {
+    "name": "Katy De Jesus",
+    "contentUrl": "/dj/katydejesus",
+    "image": "https://static.ra.co/images/profiles/square/katydejesus.jpg?dateUpdated=1789561620667"
+   },
+   {
+    "name": "MIQUELISSIMO",
+    "contentUrl": "/dj/miquelissimo",
+    "image": "https://static.ra.co/images/profiles/square/miquelissimo.jpg?dateUpdated=1744336009000"
+   },
+   {
+    "name": "DISTORT (ES)",
+    "contentUrl": "/dj/distort-es",
+    "image": "https://static.ra.co/images/profiles/square/distort-es.jpg?dateUpdated=1792074534267"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Playgirlparty"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird",
+    "priceRetail": 35,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release",
+    "priceRetail": 40,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Final release",
+    "priceRetail": 45,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2577464": {
+  "id": "2577464",
+  "title": "BSMT LIVE pres. Richie Hawtin",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T23:00:00.000",
+  "endTime": "2027-01-03T06:00:00.000",
+  "cost": "25",
+  "isTicketed": true,
+  "attending": 258,
+  "content": "El 2 de enero de 2027, BASSMNT Club recibe a una auténtica leyenda del techno: Richie Hawtin.\n\nPionero de la electrónica y referente mundial del sonido minimal, Hawtin llega a Madrid para ofrecer una sesión única, marcada por ritmos hipnóticos, precisión sonora y una visión vanguardista del techno.\nUna oportunidad imprescindible para vivir de cerca a uno de los artistas que han cambiado la historia de la música electrónica.\n\nBSMT LIVE PRES. RICHIE HAWTIN. El año empieza en la pista de baile.",
+  "lineup": "<artist id=\"55\">Richie Hawtin</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "The Bassement",
+   "address": "C. de Galileo, 2628015 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Richie Hawtin",
+    "contentUrl": "/dj/richiehawtin",
+    "image": "https://static.ra.co/images/profiles/square/richiehawtin.jpg?dateUpdated=1790782480877"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "The Bassement Club"
+   },
+   {
+    "name": "BSMT LIVE"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Ticket - BACKSTAGE AREA",
+    "priceRetail": 90.4,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Ticket - EARLY ENTRY hasta las 00 - 5th Release",
+    "priceRetail": 41.8,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Ticket - GENERAL ACCESS - 4th Release",
+    "priceRetail": 46.35,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Ticket - GENERAL ACCESS - 5th Release",
+    "priceRetail": 50.85,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Ticket - EARLY ENTRY hasta las 00 - Last Release",
+    "priceRetail": 45.2,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Ticket - BACKSTAGE AREA - Last Release",
+    "priceRetail": 113,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2572177": {
+  "id": "2572177",
+  "title": "38º Aniversario Specka | SOLD OUT SOLO ENTRADAS EN PUERTA",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T23:59:00.000",
+  "endTime": "2027-01-03T06:00:00.000",
+  "cost": "18€ - 30€",
+  "isTicketed": true,
+  "attending": 96,
+  "content": "SOLD OUT (SOLO ENTRADAS EN PUERTA HASTA COMPLETAR AFORO).\n\nCelebramos el 38 aniversario de Specka con una noche muy especial, compartirán cabina 404 Error y Rosy Specka revisitando los clásicos del siglo XX que marcaron el inicio de todo.\n\nUn viaje a las raíces, al sonido que nos hizo familia. \nPorque hay templos que no se visitan: se habitan.\n\nWe are celebrating Specka’s 38th anniversary with a very special night: 404 Error and Rosy Specka will share the DJ booth, revisiting the 20th-century classics that started it all.\n\nA journey back to our roots—to the sound that turned us into a family.\nBecause there are some temples you don’t just visit; you inhabit them.",
+  "lineup": "<artist id=\"153012\">Rosy Specka</artist>\n404 Error",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Specka",
+   "address": "Calle Orense, 26 bajos Madrid 28020",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Rosy Specka",
+    "contentUrl": "/dj/rosyspecka",
+    "image": "https://static.ra.co/images/profiles/square/rosyspecka.jpg?dateUpdated=1732183423000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "specka1989"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1er Lanzamiento + 1 Consumición (Antes de las 1am)",
+    "priceRetail": 20.35,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2º Lanzamiento + 1 Consumición (Antes de las 1am)",
+    "priceRetail": 22.6,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "3º Lanzamiento + 1 Consumición (Antes de las 1am)",
+    "priceRetail": 24.85,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "4º Lanzamiento + 1 Consumición (Antes de las 1am)",
+    "priceRetail": 28.25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "Final release",
+    "priceRetail": 33.9,
+    "validType": "SOLDOUT"
+   }
+  ]
+ },
+ "2583686": {
+  "id": "2583686",
+  "title": "DJ Gigola / Gerardo Niva / TOCCORORO",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T23:59:00.000",
+  "endTime": "2027-01-03T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 90,
+  "content": "",
+  "lineup": "<artist id=\"83185\">DJ Gigola</artist> / <artist id=\"2730\">Gerardo Niva</artist> / <artist id=\"105888\">TOCCORORO</artist>",
+  "minimumAge": null,
+  "venue": {
+   "name": "Mondo",
+   "address": "Sala Cocó - C. Alcalá, 20, Centro, 28014 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "DJ Gigola",
+    "contentUrl": "/dj/djgigola",
+    "image": "https://static.ra.co/images/profiles/square/djgigola.jpg?dateUpdated=1795092340687"
+   },
+   {
+    "name": "Gerardo Niva",
+    "contentUrl": "/dj/gerardoniva",
+    "image": "https://static.ra.co/images/profiles/square/gerardoniva.jpg?dateUpdated=1730214625000"
+   },
+   {
+    "name": "TOCCORORO",
+    "contentUrl": "/dj/toccororo",
+    "image": "https://static.ra.co/images/profiles/square/toccororo.jpg?dateUpdated=1774370607077"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Mondo"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Entry + 1 Drink before 1AM",
+    "priceRetail": 30.7,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entry + 1 Drink before 1AM",
+    "priceRetail": 34.1,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entry + 1 Drink before 1AM",
+    "priceRetail": 36.35,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entry + 1 Drink before 1AM",
+    "priceRetail": 39.75,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2606378": {
+  "id": "2606378",
+  "title": "MATINAL - ANGER x TECHNETIUM",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T07:00:00.000",
+  "endTime": "2027-01-02T12:00:00.000",
+  "cost": "15",
+  "isTicketed": true,
+  "attending": 101,
+  "content": "MATINAL vuelve el sábado 2 de enero de 2027. Anger x Technetium se unen para el primer matinal del año: Hardtechno, Neorave y Schranz desde las 07:00 hasta el cierre.\n\nLine-up (A-Z): Jay Jay, Kitae, Picotres, Teri Makasih, White2Black.\n\nClub privado, solo socios. Es obligatorio rellenar el formulario de registro antes de acceder. La ubicación y el enlace al formulario se enviarán por correo a todos los compradores el día antes del evento.\n\n---\n\nMATINAL returns on Saturday 2 January 2027. Anger x Technetium join forces for the first matinal session of the year: Hardtechno, Neorave and Schranz from 07:00 until close.\n\nPrivate club, members only. Completing the registration form is mandatory before entry. Location and form link will be emailed to all buyers the day before the event.",
+  "lineup": "Jey Jey \n<artist id=\"114639\">KITAE</artist> \nTeri Makasih\n<artist id=\"166109\">Picotres</artist>\nWhite2Black",
+  "minimumAge": 18,
+  "venue": {
+   "name": "TBA - Madrid",
+   "address": null,
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "KITAE",
+    "contentUrl": "/dj/kitae",
+    "image": "https://static.ra.co/images/profiles/square/kitae.jpg?dateUpdated=1684919120000"
+   },
+   {
+    "name": "Picotres",
+    "contentUrl": "/dj/picotres",
+    "image": "https://static.ra.co/images/profiles/square/picotres.jpg?dateUpdated=1752578156000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "ENTITY powered by VOID ACOUSTCS"
+   },
+   {
+    "name": "TECHNETIUM"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird",
+    "priceRetail": 15,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release",
+    "priceRetail": 18,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release",
+    "priceRetail": 20,
+    "validType": "VALID"
+   },
+   {
+    "title": "Final release",
+    "priceRetail": 25,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2570335": {
+  "id": "2570335",
+  "title": "BOILER GROOVES",
+  "date": "2027-01-02T00:00:00.000",
+  "startTime": "2027-01-02T18:00:00.000",
+  "endTime": "2027-01-03T23:59:00.000",
+  "cost": "10€/11€/13€/14€",
+  "isTicketed": true,
+  "attending": 71,
+  "content": "Después de una primera edición que nos dejó con ganas de más, Boiler Grooves (EXIT) vuelve el próximo 2 de enero con una nueva tarde dedicada al house y al groove. \n\nEsta vez contaremos con 2 salas, pero manteniendo la esencia de la primera edición: buena música, un ambiente cercano y una pista donde disfrutar sin prisas.\n\nQueremos seguir apostando por una fiesta en la que la música sea la protagonista, con ritmos que inviten a bailar y un público que comparta nuestra pasión por el house.\n\n¡Nos vemos en la pista!",
+  "lineup": "@joseca_33 \n@gallar_djo \n@gonjoek \n@pregooooo \n@laguaridaestudios",
+  "minimumAge": 18,
+  "venue": {
+   "name": "Hangar48 Club",
+   "address": "C. de Bailén, 24, 28005 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [],
+  "promoters": [
+   {
+    "name": "Hangar48 Club"
+   },
+   {
+    "name": "EXIT"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Early bird 1 copa o 2 tercios",
+    "priceRetail": 11.1,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "1st release: 1 consumicion (1 copa o 2 tercios)",
+    "priceRetail": 12.25,
+    "validType": "SOLDOUT"
+   },
+   {
+    "title": "2nd release: 1 consumicion (1 copa o 2 tercios)",
+    "priceRetail": 13.35,
+    "validType": "VALID"
+   },
+   {
+    "title": "3rd release: 1 consumicion (1 copa o 2 tercios)",
+    "priceRetail": 14.45,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2600303": {
+  "id": "2600303",
+  "title": "BOSSA TARDEO: COTTO, Héctor Pericet, NINETIES",
+  "date": "2027-01-03T00:00:00.000",
+  "startTime": "2027-01-03T18:00:00.000",
+  "endTime": "2027-01-03T23:59:00.000",
+  "cost": "0 & 16",
+  "isTicketed": true,
+  "attending": 64,
+  "content": "Los domingos por la tarde en Madrid tienen su propio ritmo.\n\nEn BOSSA, el Minimal Deep Tech y el Tech House toman la pista con groove, bajos con peso y una cuidada selección musical.\n\nEl punto de encuentro para quienes comparten una misma forma de entender la música.\n\n—————\n\nSunday afternoons in Madrid have their own rhythm.\n\nAt BOSSA, Minimal Deep Tech and Tech House take over the dancefloor with deep basslines, groove and a carefully curated music selection.\n\nA meeting point for those who share the same approach to music.",
+  "lineup": "COTTO\n<artist id=\"175083\">Héctor Pericet</artist>\nNINETIES",
+  "minimumAge": 18,
+  "venue": {
+   "name": "EL SÓTANO",
+   "address": "Calle de las Maldonadas, 6, 28005 Madrid, España",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Héctor Pericet",
+    "contentUrl": "/dj/hectorpericet",
+    "image": "https://static.ra.co/images/profiles/square/hectorpericet.jpg?dateUpdated=1767088647000"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "EL SOTANO"
+   },
+   {
+    "name": "BOSSA"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Entrada gratis hasta las 19:00h sin consumición",
+    "priceRetail": 0,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entrada con consumición",
+    "priceRetail": 16,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2604750": {
+  "id": "2604750",
+  "title": "RIOT CLUB: Deltapeak, AROK SHIVA, Galileo",
+  "date": "2027-01-03T00:00:00.000",
+  "startTime": "2027-01-03T23:59:00.000",
+  "endTime": "2027-01-04T05:30:00.000",
+  "cost": "0 & 16",
+  "isTicketed": true,
+  "attending": 109,
+  "content": "Prepárense para ser abducidxs todos los domingos. Riot Club es un perfecto viaje por la galaxia musical más actual de la escena Techno, Hardtechno, Trance, progressive...\n\nWelcome to the Neorave planet!\n\n------------------------------------------\n\nPrepare to be abducted every Sunday . Riot Club is a perfect journey through the universe of the Techno, Hardtechno, Trance, Progressive scene.\n\nWelcome to the Neorave planet!",
+  "lineup": "<artist id=\"117866\">Deltapeak</artist> \nAROK SHIVA \n<artist id=\"178324\">Galileo</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "EL SÓTANO",
+   "address": "Calle de las Maldonadas, 6, 28005 Madrid, España",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Deltapeak",
+    "contentUrl": "/dj/deltapeak",
+    "image": "https://static.ra.co/images/profiles/square/deltapeak.jpg?dateUpdated=1748019907810"
+   },
+   {
+    "name": "Galileo",
+    "contentUrl": "/dj/galileo",
+    "image": "https://static.ra.co/images/profiles/square/galileo.jpg?dateUpdated=1788981772103"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "EL SOTANO"
+   },
+   {
+    "name": "RiotClubMadrid"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Entrada gratis hasta la 1:00h sin consumición",
+    "priceRetail": 0,
+    "validType": "VALID"
+   },
+   {
+    "title": "Entrada con consumición",
+    "priceRetail": 16,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2619234": {
+  "id": "2619234",
+  "title": "Laster Club presents RESIDENTS NIGHT vol. II",
+  "date": "2027-01-16T00:00:00.000",
+  "startTime": "2027-01-16T23:59:00.000",
+  "endTime": "2027-01-17T06:00:00.000",
+  "cost": "20",
+  "isTicketed": true,
+  "attending": 1206,
+  "content": "Saturday 16.01.2027\nLASTER x BASSMENT MADRID\n\nThe Spanish techno movement kick Madrid once again.\nDoors open at 00h till end.\n\nSee you under the red light, Laster People\n\nNO HATE / NO HOMOPHOBIA / NO GENDER / NO DISCRIMINATION / NO RACISM\nJUST RESPECT / JUST DANCE\n\nNO PHONES ON OUR DANCEFLOOR\n\n+18",
+  "lineup": "<artist id=\"149543\">Liszt</artist> B2B <artist id=\"53151\">D-Leria</artist> \n<artist id=\"71914\">Roll Dann</artist> B2B <artist id=\"64782\">Nastia Reigel</artist> \n<artist id=\"113164\">Shadow Hrym (ES)</artist> B2B <artist id=\"63882\">Hadone</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "The Bassement",
+   "address": "C. de Galileo, 2628015 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Liszt",
+    "contentUrl": "/dj/liszt",
+    "image": "https://static.ra.co/images/profiles/square/liszt.jpg?dateUpdated=1726743466000"
+   },
+   {
+    "name": "D-Leria",
+    "contentUrl": "/dj/d-leria",
+    "image": "https://static.ra.co/images/profiles/square/d-leria.jpg?dateUpdated=1748999525767"
+   },
+   {
+    "name": "Roll Dann",
+    "contentUrl": "/dj/rolldann",
+    "image": "https://static.ra.co/images/profiles/square/rolldann.jpg?dateUpdated=1758723916800"
+   },
+   {
+    "name": "Nastia Reigel",
+    "contentUrl": "/dj/nastiareigel",
+    "image": "https://static.ra.co/images/profiles/square/nastiareigel.jpg?dateUpdated=1794783548243"
+   },
+   {
+    "name": "Shadow Hrym (ES)",
+    "contentUrl": "/dj/shadowhrym-es",
+    "image": "https://static.ra.co/images/profiles/square/shadowhrym-es.jpg?dateUpdated=1760435928563"
+   },
+   {
+    "name": "Hadone",
+    "contentUrl": "/dj/hadone",
+    "image": "https://static.ra.co/images/profiles/square/hadone.jpg?dateUpdated=1771957051700"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "Laster Club"
+   },
+   {
+    "name": "The Bassement Club"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "1st release",
+    "priceRetail": 20,
+    "validType": "VALID"
+   }
+  ]
+ },
+ "2600864": {
+  "id": "2600864",
+  "title": "Roots x Jazzy Club with Onur Özer + Gabbs",
+  "date": "2027-01-08T00:00:00.000",
+  "startTime": "2027-01-08T23:00:00.000",
+  "endTime": "2027-01-09T06:00:00.000",
+  "cost": "",
+  "isTicketed": true,
+  "attending": 60,
+  "content": "Roots x Jazzy Club\n\nOn January 8th, Roots joins forces with Jazzy Club at The Bassement Madrid to kick off 2027 with two of the underground's most distinctive selectors.\n\nOnur Özer, a master of the obscure with an unmistakable musical identity, meets Gabbs, one of the most exciting talents of a new generation of diggers. Two different generations united by a shared appreciation for the unconventional.",
+  "lineup": "<artist id=\"798\">Onur Özer</artist> , <artist id=\"66679\">Gabbs</artist>",
+  "minimumAge": 18,
+  "venue": {
+   "name": "The Bassement",
+   "address": "C. de Galileo, 2628015 Madrid",
+   "area": {
+    "name": "Madrid"
+   }
+  },
+  "artists": [
+   {
+    "name": "Onur Özer",
+    "contentUrl": "/dj/onurozer",
+    "image": "https://static.ra.co/images/profiles/square/onurozer.jpg?dateUpdated=1673965645000"
+   },
+   {
+    "name": "Gabbs",
+    "contentUrl": "/dj/gabbs",
+    "image": "https://static.ra.co/images/profiles/square/gabbs.jpg?dateUpdated=1779356391133"
+   }
+  ],
+  "promoters": [
+   {
+    "name": "TheRootsEvent"
+   },
+   {
+    "name": "Jazzy club"
+   },
+   {
+    "name": "The Bassement Club"
+   }
+  ],
+  "tickets": [
+   {
+    "title": "Ticket - EARLY ENTRY hasta la 00H - 2nd Release",
+    "priceRetail": 13.55,
+    "validType": "VALID"
+   },
+   {
+    "title": "Ticket - GENERAL ACCESS",
+    "priceRetail": 20.35,
+    "validType": "VALID"
+   },
+   {
+    "title": "Ticket - BACKSTAGE",
+    "priceRetail": 56.5,
+    "validType": "VALID"
+   }
+  ]
+ }
+}
