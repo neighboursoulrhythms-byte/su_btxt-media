@@ -791,7 +791,7 @@
       ],
       "datos": "posts/2027-01-01/detroit_bcn/datos/FUENTES.md",
       "tema": "Techno de Detroit en Barcelona: Kevin Saunderson en Sala Bikini (19 de febrero de 2027) y Carl Craig feat. Mike Banks y Octave One en SOUNDIT, Plaza Monumental (20 de febrero). Con el archivo de The Loft (Razzmatazz) de 2009 y 2010.",
-      "note": "Viernes reel con canción de Instagram. Radar 1/1 señal 01 (Bikini 19/2 + SOUNDIT Opening 20/2). Dato propio: recuento de fechas en Barcelona por artista (Craig 58, Octave One 35, Saunderson 24, Banks 3) y archivo de The Loft (Craig vs Saunderson 20/2/2009; Craig feat. Banks 19/2/2010). 49,2 s, imágenes en movimiento (fotos de prensa, flyers que entran, vinilo girando). España.",
+      "note": "Viernes reel con canción de Instagram. Radar 1/1 señal 01 (Bikini 19/2 + SOUNDIT Opening 20/2). Dato propio: recuento de fechas en Barcelona por artista (Craig 58, Octave One 35, Saunderson 24, Banks 3) y archivo de The Loft (Craig vs Saunderson 20/2/2009; Craig feat. Banks 19/2/2010). 49,2 s, imágenes en movimiento (fotos de prensa, flyers que entran, vinilo girando). España. 1/1 19:30: Metricool ya lo tenía en «publishing» (notificación a la app de Diego), así que no se reintentó la música por API. Aviso a Diego enviado (push + .mp4 por chat). Pendiente comprobar el id en Instagram.",
       "metricool_id": "497353373",
       "metricool_uuid": "-8286589906404752441"
     }
