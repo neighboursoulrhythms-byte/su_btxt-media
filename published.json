@@ -1,799 +1,821 @@
 {
-  "1": {
-    "media_id": "17947055490091708",
-    "date": "2026-11-28"
-  },
-  "11": {
-    "media_id": "17892305043653131",
-    "date": "2026-11-28"
-  },
-  "4": {
-    "media_id": "18117901196331348",
-    "date": "2026-11-28"
-  },
-  "5": {
-    "media_id": "18000302268021000",
-    "date": "2026-11-28"
-  },
-  "2": {
-    "media_id": "17919487716521077",
-    "date": "2026-11-28"
-  },
-  "3": {
-    "media_id": "17897062569680808",
-    "date": "2026-11-28"
-  },
-  "6": {
-    "media_id": "18422428654080841",
-    "date": "2026-11-28"
-  },
-  "14": {
-    "media_id": "18117928067614899",
-    "date": "2026-11-28",
-    "tags": [
-      "@resident_advisor"
-    ]
-  },
-  "10": {
-    "media_id": "18085370042356773",
-    "date": "2026-11-28",
-    "collaborators": [
-      "glastofest"
-    ]
-  },
-  "16": {
-    "media_id": "18186045166435675",
-    "date": "2026-11-28",
-    "collaborators": [
-      "mostrabcn"
-    ],
-    "tags": [
-      "@resident_advisor"
-    ]
-  },
-  "oaks": {
-    "media_id": "17965413267000828",
-    "date": "2026-11-29",
-    "collaborators": [
-      "hectoroaks"
-    ]
-  },
-  "talabot": {
-    "media_id": "18020907371746891",
-    "date": "2026-11-29",
-    "collaborators": [
-      "john_talabot",
-      "ad93rec"
-    ]
-  },
-  "7": {
-    "media_id": "18131029654846280",
-    "date": "2026-11-29"
-  },
-  "8": {
-    "media_id": "17980700949173897",
-    "date": "2026-11-29"
-  },
-  "sonar": {
-    "status": "borrado por Diego 30/11 (versión pobre)",
-    "media_id_old": "18121286501090962"
-  },
-  "primavera": {
-    "metricool_id": 447402177,
-    "scheduled": "2026-12-02T13:00 Madrid",
-    "networks": [
-      "instagram",
-      "facebook"
-    ],
-    "note": "programado en Metricool; saltar el recordatorio del 2/12 13:00"
-  },
-  "sonar_completo": {
-    "metricool_id": 447802391,
-    "scheduled": "2026-11-30T15:15 Madrid",
-    "networks": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  "discogs2026": {
-    "metricool_id": 447879489,
-    "scheduled": "2026-11-30T19:30 Madrid",
-    "networks": [
-      "instagram",
-      "facebook"
-    ],
-    "tags": [
-      "@discogs",
-      "@thewhitestripes",
-      "@ledzeppelin",
-      "@pinkfloyd",
-      "@officialqueenmusic",
-      "@bandcamp"
-    ]
-  },
-  "gruta77": {
-    "metricool_id": 447902306,
-    "scheduled": "2026-11-30T21:30 Madrid",
-    "networks": [
-      "instagram",
-      "facebook"
-    ],
-    "tags": [
-      "@gruta_77",
-      "@mamaladilla",
-      "@elsenorquetemolesta"
-    ]
-  },
-  "ombra": {
-    "metricool_id": 449205708,
-    "scheduled": "2026-12-01T13:00 Madrid"
-  },
-  "mondo_puente": {
-    "metricool_id": 449249975,
-    "scheduled": "2026-12-01T18:00 Madrid"
-  },
-  "delano": {
-    "metricool_id": 449250044,
-    "scheduled": "2026-12-01T21:10 Madrid"
-  },
-  "oxygene50": {
-    "metricool_id": 449409081,
-    "scheduled": "2026-12-02T13:00 Madrid"
-  },
-  "story_mondo": {
-    "metricool_id": 449350989,
-    "scheduled": "2026-12-01T18:05 Madrid"
-  },
-  "story_delano": {
-    "metricool_id": 449351027,
-    "scheduled": "2026-12-01T21:15 Madrid"
-  },
-  "bandcamp_ext": {
-    "key": "bandcamp_ext",
-    "metricool_id": 449975026,
-    "uuid": "6821684591753579111",
-    "date": "2026-12-01T21:10:00+01:00",
-    "networks": [
-      "instagram",
-      "facebook"
-    ],
-    "media": "posts/bandcamp_ext/v2/s1-s4.jpg",
-    "tags": [
-      "tammo8000",
-      "bandcamp",
-      "djmagofficial"
-    ]
-  },
-  "oxygene_reel": {
-    "key": "oxygene_reel",
-    "metricool_id": 450011772,
-    "uuid": "5025397930436282317",
-    "date": "2026-12-03T18:00:00+01:00",
-    "type": "REEL",
-    "autoPublish": false,
-    "networks": [
-      "instagram",
-      "facebook"
-    ],
-    "media": "posts/oxygene/reel3/oxygene_reel_ig.mp4",
-    "tags": [
-      "jeanmicheljarre"
-    ],
-    "audio": "Diego lo añade al publicar (sugerido: Oxygène Part IV)"
-  },
-  "posts": [
-    {
-      "id": 458324024,
-      "slug": "soundsociety",
-      "date": "2026-12-07T20:46",
-      "format": "single",
-      "media": "posts/2026-12-07/soundsociety/v4/s1.jpg",
-      "status": "scheduled"
-    },
-    {
-      "id": 459122145,
-      "slug": "aerea",
-      "date": "2026-12-08T13:00",
-      "format": "single",
-      "media": "posts/2026-12-08/aerea/v3/s1.jpg"
-    },
-    {
-      "id": 459122366,
-      "slug": "burial_shy_occult",
-      "date": "2026-12-08T21:00",
-      "format": "reel",
-      "media": "posts/2026-12-08/burial/v2/burial_reel_ig.mp4",
-      "note": "autoPublish false: Diego añade música"
-    },
-    {
-      "id": "18111654287526255",
-      "slug": "kobosil_44_ifema",
-      "date": "2026-12-09T10:25",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-09/kobosil/s1-s4.jpg",
-      "tags": [
-        "kobosil",
-        "soyfffea"
-      ],
-      "note": "publicado al momento por petición de Diego; Metricool desconectado; sin Facebook"
-    },
-    {
-      "id": "18111992255308247",
-      "slug": "story_kobosil",
-      "date": "2026-12-09T10:26",
-      "format": "story",
-      "via": "windsor",
-      "media": "posts/2026-12-09/stories/st2_1305.jpg",
-      "tags": [
-        "kobosil"
-      ]
-    },
-    {
-      "slug": "carl_craig_suno_reel",
-      "status": "entregado a Diego para subir a mano con música",
-      "media": "posts/2026-12-09/reel/su_btxt_carl_craig_suno.mp4",
-      "copy": "posts/2026-12-09/reel/copy_carl_craig.txt"
-    },
-    {
-      "id": "18212380411371402",
-      "slug": "barcelona_esta_noche",
-      "date": "2026-12-12T11:33",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-12/barcelona/s1-s4.jpg",
-      "tags": [
-        "resident_advisor",
-        "future.666",
-        "hitchmusic",
-        "nahoomie"
-      ]
-    },
-    {
-      "id": "18111258965202948",
-      "slug": "domingo_sunday_service_villanos",
-      "date": "2026-12-12T11:34",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-12/domingo/s1-s3.jpg",
-      "tags": []
-    },
-    {
-      "slug": "basoa_bbk_2027",
-      "status": "publicado",
-      "media": "posts/2026-12-12/basoa/s1-s4.jpg",
-      "id": "17959537134037180",
-      "date": "2026-12-12T17:00",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "tags": [
-        "bilbaobbklive",
-        "olofdreijer",
-        "hiroko__yamamura",
-        "mikeservito",
-        "nicolaslutz__"
-      ]
-    },
-    {
-      "slug": "youtube_ia",
-      "status": "publicado",
-      "media": "posts/2026-12-12/ia/s1-s3.jpg",
-      "id": "18082906244769377",
-      "date": "2026-12-12T19:30",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "tags": [
-        "resident_advisor"
-      ]
-    },
-    {
-      "slug": "gta_vi",
-      "status": "publicado",
-      "media": "posts/2026-12-12/gta/s1-s4.jpg",
-      "id": "18416130604093612",
-      "date": "2026-12-12T21:30",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "tags": []
-    },
-    {
-      "slug": "pacho_bassement",
-      "status": "descartado por Diego 12/12"
-    },
-    {
-      "id": "18224637673356109",
-      "slug": "reel_stingray_anfang",
-      "date": "2026-12-14T13:38",
-      "format": "reel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-14/reel/su_btxt_stingray_anfang_audio.mp4",
-      "audio": "beat original sintetizado por su_btxt",
-      "tags": [
-        "dj_stingray_313",
-        "anfang.club",
-        "cadavra.club",
-        "isaramosx",
-        "resident_advisor"
-      ],
-      "note": "akatremul rechazado por Instagram como etiqueta"
-    },
-    {
-      "slug": "m40_records",
-      "status": "publicado",
-      "id": "18029657537868980",
-      "date": "2026-12-17T13:00",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-17/m40/s1-s4.jpg",
-      "caption": "posts/2026-12-17/captions/m40.txt",
-      "tags": [
-        "m40records",
-        "cadavra.club",
-        "stefanoandriezzi",
-        "pillen.mad"
-      ],
-      "note": "Slide 2 rehecha con marca lima y RA; closer D; precios revisados en RA 17/12 (grupo agotado, general 19,75 €)"
-    },
-    {
-      "slug": "premio_ruido",
-      "status": "publicado",
-      "id": "17962661298260959",
-      "date": "2026-12-14T19:30",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-14/ruido/s1-s3.jpg",
-      "tags": []
-    },
-    {
-      "slug": "leipzig_tanklager",
-      "status": "borrado por Diego en la app (15/12)",
-      "id": "18115814570091316",
-      "date": "2026-12-14T21:30",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "format": "single",
-      "media": "posts/2026-12-14/leipzig/s1.jpg",
-      "tags": []
-    },
-    {
-      "id": "18116800868247959",
-      "slug": "leipzig_v2",
-      "date": "2026-12-14T23:45",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-14/leipzig_v2/s1-s3.jpg",
-      "tags": [],
-      "status": "borrado por Diego en la app (15/12)"
-    },
-    {
-      "id": "18113970065227776",
-      "slug": "leipzig_v3",
-      "date": "2026-12-15",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-14/leipzig_v3/s1-s3.jpg",
-      "tags": []
-    },
-    {
-      "slug": "indice02_precio_noche",
-      "status": "en rehacer: versión anual 2026 (pedido Diego 15/12 00:20); la del finde NO se publica",
-      "media": "posts/2026-12-15/indice02/s1-s6.jpg",
-      "caption": "posts/2026-12-15/indice02/caption.txt",
-      "datos": "posts/2026-12-15/indice02/datos/fiestas_finde_18-20dic.csv"
-    },
-    {
-      "slug": "periodismo_musical_pam",
-      "status": "publicado",
-      "date": "2026-12-15T19:30",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-15/periodismo/s1-s6.jpg",
-      "caption": "posts/2026-12-15/captions/periodismo.txt",
-      "tags": [
-        "pam_periodistas"
-      ],
-      "note": "Martes: Índice Nº 02 anual pasa al miércoles 16/12 (Firecrawl sin créditos 15/12 por la mañana; el barrido anual no se pudo hacer)",
-      "id": "18406835296164670"
-    },
-    {
-      "slug": "indice02_nochevieja",
-      "status": "publicado",
-      "date": "2026-12-16T19:30",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-16/indice02_nochevieja/s1-s7.jpg",
-      "caption": "posts/2026-12-16/captions/indice02_nochevieja.txt",
-      "tags": [],
-      "datos": "posts/2026-12-16/indice02_nochevieja/datos/nochevieja_ra.csv",
-      "note": "Índice Nº 02 (semana 14-20/12). Versión anual 2026 aparcada: los créditos diarios de Firecrawl no dan para el barrido (ver posts/2026-12-15/indice02/datos/anual/PLAN.md). Moog Club como portada, sin etiqueta (handle no verificado).",
-      "id": "18229757734347035"
-    },
-    {
-      "slug": "la_agenda_17dic",
-      "status": "publicado",
-      "date": "2026-12-17T18:30",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-17/agenda/s1-s7.jpg",
-      "caption": "posts/2026-12-17/captions/agenda.txt",
-      "tags": [
-        "mykkiblanco",
-        "paramidaaa",
-        "roman_fluegel",
-        "marinaherlop",
-        "mindagainst",
-        "boysnoize",
-        "dennisferrerofficial"
-      ],
-      "note": "LA AGENDA 17-20/12: 14 fechas Madrid + 14 Barcelona (RA, listados del 17/12 y datos del 15/12). Portada Horse Meat Disco (Commons, CC BY-SA 4.0). Verificación de los eventos solo del 15/12 a las 10:30.",
-      "id": "18081880445775271"
-    },
-    {
-      "slug": "mulero_berghain",
-      "status": "publicado",
-      "date": "2026-12-18T19:30",
-      "format": "reel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-18/mulero_berghain/su_btxt_mulero_berghain_audio.mp4",
-      "caption": "posts/2026-12-18/captions/mulero_berghain.txt",
-      "audio": "beat original sintetizado por su_btxt",
-      "tags": [
-        "oscarmulerooficial"
-      ],
-      "datos": "posts/2026-12-18/mulero_berghain/datos/espanoles.csv",
-      "note": "Viernes reel. Datos propios sobre Klubnacht ID (consulta 18/12, JSON del 17/12): Mulero 18 apariciones en 17 noches, el español que más sale.",
-      "id": "18105542153550585"
-    },
-    {
-      "slug": "classic_malagueta",
-      "status": "publicado",
-      "date": "2026-12-19T13:00",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-19/classic_malagueta/s1-s6.jpg",
-      "caption": "posts/2026-12-19/captions/classic_malagueta.txt",
-      "tags": [
-        "classicmalagueta",
-        "feeltheagata",
-        "judithnaess"
-      ],
-      "trigger": "trig_01V32YUSm5WTaHKAFbQwn1Lt",
-      "note": "Sábado: carrusel de fotos. Nuevo club en Málaga (España). Datos de la presentación del club recogida por HIGHXTAR 18/12; fotos @judithnaess con crédito. Ojo: agregadores (taquilla/hoymalaga) listan conciertos como «Sala Marte» en C. San Nicolás 2; relación no aclarada, no se afirma nada de eso.",
-      "id": "18668053984018215"
-    },
-    {
-      "slug": "bunkers_despedida",
-      "status": "publicado",
-      "date": "2026-12-20T13:00",
-      "format": "reel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-20/bunkers/su_btxt_bunkers_audio.mp4",
-      "cover": "posts/2026-12-20/bunkers/cover.jpg",
-      "caption": "posts/2026-12-20/captions/bunkers.txt",
-      "audio": "beat original sintetizado por su_btxt",
-      "tags": [
-        "bunkers.collective",
-        "skyra4yt",
-        "mar.iona"
-      ],
-      "datos": "posts/2026-12-20/bunkers/datos/bunkers_ra_noches.csv",
-      "note": "Domingo reel (3.º de la semana). Bunkers Collective, 5 años y última noche 26/12 en Lasociaciøn. Datos propios de la API pública de RA (20/12): 25 fichas desde 02/12/2021, 12 en Lasociaciøn, 5 en Siroco, apuntados 41 -> 309. Handles: bunkers.collective (enlace del promotor en la ficha), skyra4yt y mar.iona (perfiles de artista en RA). Lasociaciøn sin handle verificado. Soundhall en Lasociaciøn (24/12) va solo como línea en LA AGENDA.",
-      "trigger": "trig_012dpjWrLS6nnqsGVXYjSFXJ",
-      "id": "18049528865826576"
-    },
-    {
-      "slug": "deskomunal_ultimo_concierto",
-      "status": "pendiente Diego",
-      "date": "2026-12-21T17:30",
-      "format": "reel",
-      "via": "Diego (a mano, con su música)",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-21/deskomunal/su_btxt_deskomunal_sin_musica.mp4",
-      "cover": "posts/2026-12-21/deskomunal/cover.jpg",
-      "caption": "posts/2026-12-21/captions/deskomunal.txt",
-      "audio": "lo pone Diego en Instagram",
-      "tags": [
-        "deskomunalcoop",
-        "anna.andreu_"
-      ],
-      "datos": "posts/2026-12-21/deskomunal/datos/FUENTES.md",
-      "trigger": "trig_01MHBu8wHYvL7h1Qx53QkHue",
-      "note": "Lunes reel. Adelantado a las 17:30 porque el concierto es a las 20:00. No decir que la sala desaparece: se va el equipo y buscan relevo. Metricool sigue desconectado (hay que reconectarlo). 21/12 17:30: NO publicado por la API; la regla nueva del PLAYBOOK (lun y vie, reel con la música de Diego) es posterior al recordatorio. Enviado a Diego con enlace, copy y tema. Comprobar el 22/12 con Windsor si salió y anotar el id. 28/12: comprobado con Windsor (media de los últimos 14 días): no aparece en la cuenta. Sigue pendiente Diego (ojo: la caché de Windsor tampoco devuelve los posts del 22 y 26/12, así que puede estar incompleta). 28/12: caducado (el texto dice «hoy» y el concierto fue el 21/12); no publicar salvo que Diego lo pida.",
-      "tema": "Concierto en Barcelona: Anna Andreu cierra La Deskomunal, la sala de Sants que ella misma estrenó en 2020. Salas de conciertos y música en directo en Barcelona."
-    },
-    {
-      "slug": "indice03_residentes",
-      "status": "publicado",
-      "date": "2026-12-22T19:30",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-22/indice03_residentes/s1-s7.jpg",
-      "caption": "posts/2026-12-22/captions/indice03_residentes.txt",
-      "tags": [
-        "mondo_disko",
-        "slowclub.bcn",
-        "navider.music"
-      ],
-      "datos": "posts/2026-12-22/indice03_residentes/datos/ranking_artistas.csv",
-      "trigger": "trig_01TdvDdcypqq3WGD3W1SsU5j",
-      "note": "Índice Nº 03 (semana 21-27/12). Barrido completo RA GraphQL 22/12: 1.107 registros, 1.062 fiestas válidas en Madrid, Barcelona, Valencia y Bilbao (1-31/12). Top: Navider 11 noches (Slow Club), Gerardo Niva 9 (Mondo). Fotos de RA (perfil de Niva, salas).",
-      "id": "18087188066734077"
-    },
-    {
-      "slug": "techno_hipnotico_beatport",
-      "status": "publicado",
-      "date": "2026-12-23T19:30",
-      "format": "reel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-23/techno_hipnotico/su_btxt_techno_hipnotico_audio.mp4",
-      "cover": "posts/2026-12-23/techno_hipnotico/cover.jpg",
-      "caption": "posts/2026-12-23/captions/techno_hipnotico.txt",
-      "audio": "tema libre: Colorcast – «The song that never ends» (CC BY 4.0), crédito en rótulo final",
-      "tags": [
-        "beatport"
-      ],
-      "datos": "posts/2026-12-23/techno_hipnotico/datos/FUENTES.md",
-      "tema": "Techno en España: los DJs españoles compran techno hipnótico en Beatport a 2,4 veces la media mundial y hard techno al doble. Techno frente a tech house en las fiestas de diciembre en Madrid y Barcelona.",
-      "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, Bunkers, fue base propia). Beatport Globetracking 2026 + recuento propio RA dic Madrid/Barcelona: techno 271 vs tech house 89 de 716 fiestas con género. Vídeo del banco de Diego sin identificar sala.",
-      "trigger": "trig_01UW3eE48xhh54od3hF7zQnr",
-      "id": "18135320905836729"
-    },
-    {
-      "slug": "la_agenda_24dic",
-      "status": "publicado",
-      "date": "2026-12-24T18:30",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-24/agenda/s1-s7.jpg",
-      "caption": "posts/2026-12-24/captions/agenda.txt",
-      "tags": [
-        "john_talabot",
-        "cadavra.club",
-        "anfang.club",
-        "freddyk3614"
-      ],
-      "datos": "posts/2026-12-24/agenda/datos/fiestas_24-27dic_ra.csv",
-      "note": "LA AGENDA 24-27/12: 26 fiestas (13 Madrid + FClub Sonseca, 13 Barcelona). RA GraphQL 24/12 ~08:10: 72 fiestas únicas Madrid y 66 Barcelona del 24 al 27 (sin duplicados ni canceladas). Fuera: Bunkers (publicado 20/12), Slow Club (Índice 03), NITRO (fecha dudosa), elrow/LOOP. Portada DVS1 (prensa RA).",
-      "trigger": "trig_01BKwVsYgrjNhRseVTKibJNj",
-      "id": "18185709124447202"
-    },
-    {
-      "slug": "jamesbrown_20",
-      "status": "pendiente Diego",
-      "date": "2026-12-25T19:30",
-      "format": "reel",
-      "via": "Diego (a mano, con su música)",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-25/jamesbrown/su_btxt_jamesbrown_sin_musica.mp4",
-      "cover": "posts/2026-12-25/jamesbrown/cover.jpg",
-      "caption": "posts/2026-12-25/captions/jamesbrown.txt",
-      "audio": "lo pone Diego en Instagram (sugerencia: «Funky Drummer»)",
-      "tags": [],
-      "datos": "posts/2026-12-25/jamesbrown/datos/FUENTES.md",
-      "tema": "Funk y samples: 20 años sin James Brown. El break de «Funky Drummer», tocado por Clyde Stubblefield y sampleado en 2.288 canciones, y el edit de Danny Krivit para DJs.",
-      "note": "Viernes reel con la música de Diego. Efeméride: 20 años de la muerte de James Brown (25/12/2006). Datos propios de WhoSampled (consulta 25/12) y créditos de Discogs. Internacional: la semana iba toda en España. Render sin música; aviso a Diego a las 19:30 por recordatorio. 25/12 19:30: aviso enviado a Diego (push con enlace, tema y copy + .mp4). Comprobar el lunes 28/12 con Windsor si salió y anotar el id. 28/12: comprobado con Windsor (media de los últimos 14 días): no aparece en la cuenta. Sigue pendiente Diego (ojo: la caché de Windsor tampoco devuelve los posts del 22 y 26/12, así que puede estar incompleta). 28/12 v2 (Diego): textos en pantalla desarrollados (PLAYBOOK §1b), rótulo final con el claim nuevo, 39,8 s. Reenviado por chat; se puede subir esta semana. 28/12 v3 (Diego): movimiento: 7\" de King girando a 45 rpm, LP saliendo de la funda, cortes y temblor de película; foto nueva Music Scene 1969 (Commons, dominio público).",
-      "trigger": "trig_01DShobDsEGv5ChmdPZ5GZ3d"
-    },
-    {
-      "slug": "blitz_caja",
-      "status": "publicado",
-      "date": "2026-12-26T13:00",
-      "format": "carousel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-26/blitz/s1-s7.jpg",
-      "caption": "posts/2026-12-26/captions/blitz.txt",
-      "tags": [
-        "blitz_music_club"
-      ],
-      "datos": "posts/2026-12-26/blitz/datos/FUENTES.md",
-      "trigger": "trig_01Y7WdAuqWqXQRWNBDzj1Y85",
-      "note": "Sábado: carrusel de fotos. BLITZ (Múnich) cerró en agosto, se desmontó y saca CHBDX001 (6x12\" en caja de madera, agotada); vuelve con NYD CRUISE XXX-TRA LARGE 1-3/1 en Prinzregentenstraße 1. Internacional (semana con 5 de 6 piezas España). Fuentes: blitz.club, RA GraphQL, Groove 25/12. Fotos: Simon Vorhammer (sala), BLITZ (fachada, caja).",
-      "id": "18068338571531657"
-    },
-    {
-      "slug": "atkins_infiniti",
-      "status": "publicado",
-      "date": "2026-12-27T13:00",
-      "format": "reel",
-      "via": "windsor",
-      "networks": [
-        "instagram"
-      ],
-      "media": "posts/2026-12-27/atkins_infiniti/su_btxt_atkins_infiniti_audio.mp4",
-      "cover": "posts/2026-12-27/atkins_infiniti/cover.jpg",
-      "caption": "posts/2026-12-27/captions/atkins_infiniti.txt",
-      "audio": "base propia engine/techno.py (dub, semilla 875731, 124,9 bpm)",
-      "tags": [
-        "tresorberlin"
-      ],
-      "datos": "posts/2026-12-27/atkins_infiniti/datos/FUENTES.md",
-      "tema": "Techno de Detroit: Juan Atkins, pionero del techno, y la reedición de «Infiniti Collection» en Tresor, que salió dos días antes de su muerte. «Game One», Moritz von Oswald y Model 500.",
-      "note": "Domingo reel con música nuestra (base propia; el anterior de mié/dom, 23/12, fue tema libre). Infiniti Collection (Tresor, 30/10/2026) y muerte de Juan Atkins (1/11/2026). Internacional (semana 4 de 7 España). Fotos de prensa RA, portada Tresor, galleta Discogs Tresor 48. techno.py arreglado: el registro mezclaba entradas de tema libre sin 'seed'.",
-      "trigger": "trig_01PJfhRYjeoTbTB4TT1dMABi",
-      "id": "18191020711424841"
-    },
-    {
-      "slug": "villanos_lapsus",
-      "status": "publicado",
-      "date": "2026-12-28T19:30",
-      "format": "reel",
-      "via": "Metricool (autoPublish false: Diego pone la música desde la app)",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "media": "posts/2026-12-28/villanos_lapsus/su_btxt_villanos_lapsus_sin_musica.mp4",
-      "cover": "posts/2026-12-28/villanos_lapsus/cover.jpg",
-      "caption": "posts/2026-12-28/captions/villanos_lapsus.txt",
-      "audio": "lo pone Diego en Instagram (sugerencia: algo de Phase Fatale o de DjRUM)",
-      "tags": [
-        "lapsus_barcelona",
-        "salavillanos"
-      ],
-      "datos": "posts/2026-12-28/villanos_lapsus/datos/FUENTES.md",
-      "tema": "Techno en Madrid: Lapsus, la plataforma barcelonesa de LAUT, se queda la dirección artística de Club Villanos (Sala Villanos). Llegan Phase Fatale, DjRUM, Mathew Jonson y Photek en enero de 2027.",
-      "note": "Lunes reel con la música de Diego. Noticia de la semana (radar 28/12, señal 01) + dato propio: barrido RA Madrid 2026, 56 noches firmadas por el propio club, Nacho Marco 10, DjRUM 414 apuntados (4.º del año en la sala). Render sin música. 28/12 v2 (Diego): textos en pantalla desarrollados (sin frases de 2-3 palabras) y slide con los 82 artistas de los carteles de 2026 en RA (datos/artistas_villanos_2026.txt), 54,4 s. Enviado también por chat. Aviso a Diego a las 19:30 por recordatorio. 28/12 v3 (Diego): imágenes en movimiento (cámara, luz que late a 124 bpm en las fotos de la sala, flyers que entran). 28/12 19:30: aviso enviado a Diego (push + Metricool app; el .mp4 v3 ya se le mandó por chat a las 19:12). 28/12 v4 (Diego, 20:30): vídeo real de Sala Villanos (banco: videos/villanos_2026-10-16_IMG_0749-0753, noche de Danilo Plessow, 16/10/2026) en 5 escenas; slide de DjRUM reescrita sin cifra y sin RA. 28/12 20:45: Metricool marca PUBLICADO en Instagram y Facebook (https://facebook.com/reel/1049192297553652) con la v3 (imágenes en movimiento, texto con «414 apuntados en RA»). La v4 con vídeo real queda lista en el repo; sustituirla exige borrar la publicada (pendiente de OK de Diego). 28/12 20:50: Diego dice que NO se ha publicado aún (Metricool marcaba PUBLISHED por error o por la notificación); lo sube él a mano con la v4. 30/12: en Instagram con id 18120936680146267 (comentarios del 28/12 a las 21:16 en adelante).",
-      "trigger": "trig_014JYNtV9tk7G3DaneYeBJeM",
-      "metricool_id": "490532679",
-      "metricool_uuid": "-5832506657781232464",
-      "facebook_id": "1049192297553652",
-      "id": "18120936680146267"
-    },
-    {
-      "slug": "indice04_cierre",
-      "status": "publicado",
-      "date": "2026-12-29T19:30",
-      "format": "carousel",
-      "via": "metricool (autoPublish true)",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "media": "posts/2026-12-29/indice04_cierre/s1-s8.jpg",
-      "caption": "posts/2026-12-29/captions/indice04_cierre.txt",
-      "tags": [
-        "speckaclub",
-        "thebassementclub",
-        "laboratorio_octogon",
-        "moog_barcelona"
-      ],
-      "datos": "posts/2026-12-29/indice04_cierre/datos/FUENTES.md",
-      "metricool_id": "491548613",
-      "metricool_uuid": "2782913409593331378",
-      "note": "Índice Nº 04 (semana 28/12-3/1). Barrido completo RA GraphQL 29/12 ~08:00: 1/10-28/12/2026 (3.514 registros, 2.572 noches de club) y mismo periodo 2025. Madrid: 561 de 1.066 a las 6:00 en punto; 137 a las 8:00 o más (Octogon 24, Lasociaciøn 20; 46 en ubicación por anunciar). Barcelona: 406 de 1.304 a las 3:00 o antes; 8 a las 8:00 o más. Nochevieja: Madrid 9 de 20, Barcelona 5 de 41. Fotos de sala de RA (Specka, berlinClub, The Bassement, Moog). 30/12: Metricool lo marca publicado en Facebook (https://facebook.com/122096378841570145/posts/122113800549570145) e Instagram (https://www.instagram.com/p/Dhiu3-uCFec/, aviso: no se pudieron poner todas las etiquetas; laboratorio_octogon quedó fuera)."
-    },
-    {
-      "slug": "rave_tapes",
-      "status": "programado",
-      "date": "2026-12-30T19:30",
-      "format": "reel",
-      "via": "metricool (autoPublish true)",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "media": "posts/2026-12-30/rave_tapes/su_btxt_rave_tapes_audio.mp4",
-      "cover": "posts/2026-12-30/rave_tapes/cover.jpg",
-      "caption": "posts/2026-12-30/captions/rave_tapes.txt",
-      "audio": "tema libre: Adhesion – «Perspex Storm... Zero Exponentiation ~nullity~» (CC BY 3.0), crédito en rótulo final",
-      "tags": [],
-      "datos": "posts/2026-12-30/rave_tapes/datos/FUENTES.md",
-      "tema": "Rave británico y jungle: 1.731 cintas de raves del Reino Unido de 1988 a 1995 (acid house, hardcore, jungle) en el Internet Archive, con Grooverider, Dreamscape y The Sanctuary de Milton Keynes. Medimos cómo sube el tempo de 126 a 174 bpm.",
-      "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, 27/12, fue base propia). Radar 30/12 señal 07. Datos propios: 1.731 grabaciones (IA, 5 ítems), mediana de tempo por año 126,5→174 bpm (1989-1995), The Sanctuary 387 vs Londres 159, Grooverider 94 noches. Internacional (semana: lun, mar y jue España). Flyers de la web de fans (escaneos Phatmedia). 40 s. Sin etiquetas: ningún handle verificado.",
-      "metricool_id": "493602609",
-      "metricool_uuid": "-6205456400825433431"
-    },
-    {
-      "slug": "la_agenda_31dic",
-      "status": "programado",
-      "date": "2026-12-31T13:00",
-      "format": "carousel",
-      "via": "metricool (autoPublish true)",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "media": "posts/2026-12-31/agenda/s1-s7.jpg",
-      "caption": "posts/2026-12-31/captions/agenda.txt",
-      "tags": [
-        "oscarmulerooficial",
-        "cadavra.club",
-        "thebassementclub",
-        "speckaclub"
-      ],
-      "datos": "posts/2026-12-31/agenda/datos/FUENTES.md",
-      "metricool_id": "495649655",
-      "metricool_uuid": "3787001187569847082",
-      "note": "LA AGENDA 31/12-3/1: 13 Madrid + 13 Barcelona, con estado de taquilla (RA GraphQL 31/12 07:59-08:10). 68 fiestas Madrid / 90 Barcelona; agotadas 5 y 10. Slide 6: Laster Residents Night 16/1 con 1.206 apuntados (siguiente en Madrid 119; BCN 801). Adelantada a las 13:00 por Nochevieja (planes de tarde y taquilla de la mañana). Portada Oscar Mulero (prensa RA)."
-    },
-    {
-      "slug": "detroit_bcn",
-      "status": "pendiente Diego",
-      "date": "2027-01-01T19:30",
-      "format": "reel",
-      "via": "Metricool (autoPublish false: la API de audio de Instagram dio error 500 dos veces; Buffer sin canales)",
-      "networks": [
-        "instagram",
-        "facebook"
-      ],
-      "media": "posts/2027-01-01/detroit_bcn/su_btxt_detroit_bcn_sin_musica.mp4",
-      "cover": "posts/2027-01-01/detroit_bcn/cover.jpg",
-      "caption": "posts/2027-01-01/captions/detroit_bcn.txt",
-      "audio": "lo pone Diego en Instagram (sugerencia: Inner City «Good Life»; el intento por API con esa búsqueda falló por error 500 del catálogo)",
-      "tags": [
-        "kevinsaunderson",
-        "octaveone",
-        "salabikinibarcelona"
-      ],
-      "datos": "posts/2027-01-01/detroit_bcn/datos/FUENTES.md",
-      "tema": "Techno de Detroit en Barcelona: Kevin Saunderson en Sala Bikini (19 de febrero de 2027) y Carl Craig feat. Mike Banks y Octave One en SOUNDIT, Plaza Monumental (20 de febrero). Con el archivo de The Loft (Razzmatazz) de 2009 y 2010.",
-      "note": "Viernes reel con canción de Instagram. Radar 1/1 señal 01 (Bikini 19/2 + SOUNDIT Opening 20/2). Dato propio: recuento de fechas en Barcelona por artista (Craig 58, Octave One 35, Saunderson 24, Banks 3) y archivo de The Loft (Craig vs Saunderson 20/2/2009; Craig feat. Banks 19/2/2010). 49,2 s, imágenes en movimiento (fotos de prensa, flyers que entran, vinilo girando). España. 1/1 19:30: Metricool ya lo tenía en «publishing» (notificación a la app de Diego), así que no se reintentó la música por API. Aviso a Diego enviado (push + .mp4 por chat). Pendiente comprobar el id en Instagram.",
-      "metricool_id": "497353373",
-      "metricool_uuid": "-8286589906404752441"
-    }
+ "1": {
+  "media_id": "17947055490091708",
+  "date": "2026-11-28"
+ },
+ "11": {
+  "media_id": "17892305043653131",
+  "date": "2026-11-28"
+ },
+ "4": {
+  "media_id": "18117901196331348",
+  "date": "2026-11-28"
+ },
+ "5": {
+  "media_id": "18000302268021000",
+  "date": "2026-11-28"
+ },
+ "2": {
+  "media_id": "17919487716521077",
+  "date": "2026-11-28"
+ },
+ "3": {
+  "media_id": "17897062569680808",
+  "date": "2026-11-28"
+ },
+ "6": {
+  "media_id": "18422428654080841",
+  "date": "2026-11-28"
+ },
+ "14": {
+  "media_id": "18117928067614899",
+  "date": "2026-11-28",
+  "tags": [
+   "@resident_advisor"
   ]
+ },
+ "10": {
+  "media_id": "18085370042356773",
+  "date": "2026-11-28",
+  "collaborators": [
+   "glastofest"
+  ]
+ },
+ "16": {
+  "media_id": "18186045166435675",
+  "date": "2026-11-28",
+  "collaborators": [
+   "mostrabcn"
+  ],
+  "tags": [
+   "@resident_advisor"
+  ]
+ },
+ "oaks": {
+  "media_id": "17965413267000828",
+  "date": "2026-11-29",
+  "collaborators": [
+   "hectoroaks"
+  ]
+ },
+ "talabot": {
+  "media_id": "18020907371746891",
+  "date": "2026-11-29",
+  "collaborators": [
+   "john_talabot",
+   "ad93rec"
+  ]
+ },
+ "7": {
+  "media_id": "18131029654846280",
+  "date": "2026-11-29"
+ },
+ "8": {
+  "media_id": "17980700949173897",
+  "date": "2026-11-29"
+ },
+ "sonar": {
+  "status": "borrado por Diego 30/11 (versión pobre)",
+  "media_id_old": "18121286501090962"
+ },
+ "primavera": {
+  "metricool_id": 447402177,
+  "scheduled": "2026-12-02T13:00 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "note": "programado en Metricool; saltar el recordatorio del 2/12 13:00"
+ },
+ "sonar_completo": {
+  "metricool_id": 447802391,
+  "scheduled": "2026-11-30T15:15 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ]
+ },
+ "discogs2026": {
+  "metricool_id": 447879489,
+  "scheduled": "2026-11-30T19:30 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "tags": [
+   "@discogs",
+   "@thewhitestripes",
+   "@ledzeppelin",
+   "@pinkfloyd",
+   "@officialqueenmusic",
+   "@bandcamp"
+  ]
+ },
+ "gruta77": {
+  "metricool_id": 447902306,
+  "scheduled": "2026-11-30T21:30 Madrid",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "tags": [
+   "@gruta_77",
+   "@mamaladilla",
+   "@elsenorquetemolesta"
+  ]
+ },
+ "ombra": {
+  "metricool_id": 449205708,
+  "scheduled": "2026-12-01T13:00 Madrid"
+ },
+ "mondo_puente": {
+  "metricool_id": 449249975,
+  "scheduled": "2026-12-01T18:00 Madrid"
+ },
+ "delano": {
+  "metricool_id": 449250044,
+  "scheduled": "2026-12-01T21:10 Madrid"
+ },
+ "oxygene50": {
+  "metricool_id": 449409081,
+  "scheduled": "2026-12-02T13:00 Madrid"
+ },
+ "story_mondo": {
+  "metricool_id": 449350989,
+  "scheduled": "2026-12-01T18:05 Madrid"
+ },
+ "story_delano": {
+  "metricool_id": 449351027,
+  "scheduled": "2026-12-01T21:15 Madrid"
+ },
+ "bandcamp_ext": {
+  "key": "bandcamp_ext",
+  "metricool_id": 449975026,
+  "uuid": "6821684591753579111",
+  "date": "2026-12-01T21:10:00+01:00",
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "media": "posts/bandcamp_ext/v2/s1-s4.jpg",
+  "tags": [
+   "tammo8000",
+   "bandcamp",
+   "djmagofficial"
+  ]
+ },
+ "oxygene_reel": {
+  "key": "oxygene_reel",
+  "metricool_id": 450011772,
+  "uuid": "5025397930436282317",
+  "date": "2026-12-03T18:00:00+01:00",
+  "type": "REEL",
+  "autoPublish": false,
+  "networks": [
+   "instagram",
+   "facebook"
+  ],
+  "media": "posts/oxygene/reel3/oxygene_reel_ig.mp4",
+  "tags": [
+   "jeanmicheljarre"
+  ],
+  "audio": "Diego lo añade al publicar (sugerido: Oxygène Part IV)"
+ },
+ "posts": [
+  {
+   "id": 458324024,
+   "slug": "soundsociety",
+   "date": "2026-12-07T20:46",
+   "format": "single",
+   "media": "posts/2026-12-07/soundsociety/v4/s1.jpg",
+   "status": "scheduled"
+  },
+  {
+   "id": 459122145,
+   "slug": "aerea",
+   "date": "2026-12-08T13:00",
+   "format": "single",
+   "media": "posts/2026-12-08/aerea/v3/s1.jpg"
+  },
+  {
+   "id": 459122366,
+   "slug": "burial_shy_occult",
+   "date": "2026-12-08T21:00",
+   "format": "reel",
+   "media": "posts/2026-12-08/burial/v2/burial_reel_ig.mp4",
+   "note": "autoPublish false: Diego añade música"
+  },
+  {
+   "id": "18111654287526255",
+   "slug": "kobosil_44_ifema",
+   "date": "2026-12-09T10:25",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-09/kobosil/s1-s4.jpg",
+   "tags": [
+    "kobosil",
+    "soyfffea"
+   ],
+   "note": "publicado al momento por petición de Diego; Metricool desconectado; sin Facebook"
+  },
+  {
+   "id": "18111992255308247",
+   "slug": "story_kobosil",
+   "date": "2026-12-09T10:26",
+   "format": "story",
+   "via": "windsor",
+   "media": "posts/2026-12-09/stories/st2_1305.jpg",
+   "tags": [
+    "kobosil"
+   ]
+  },
+  {
+   "slug": "carl_craig_suno_reel",
+   "status": "entregado a Diego para subir a mano con música",
+   "media": "posts/2026-12-09/reel/su_btxt_carl_craig_suno.mp4",
+   "copy": "posts/2026-12-09/reel/copy_carl_craig.txt"
+  },
+  {
+   "id": "18212380411371402",
+   "slug": "barcelona_esta_noche",
+   "date": "2026-12-12T11:33",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-12/barcelona/s1-s4.jpg",
+   "tags": [
+    "resident_advisor",
+    "future.666",
+    "hitchmusic",
+    "nahoomie"
+   ]
+  },
+  {
+   "id": "18111258965202948",
+   "slug": "domingo_sunday_service_villanos",
+   "date": "2026-12-12T11:34",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-12/domingo/s1-s3.jpg",
+   "tags": []
+  },
+  {
+   "slug": "basoa_bbk_2027",
+   "status": "publicado",
+   "media": "posts/2026-12-12/basoa/s1-s4.jpg",
+   "id": "17959537134037180",
+   "date": "2026-12-12T17:00",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "tags": [
+    "bilbaobbklive",
+    "olofdreijer",
+    "hiroko__yamamura",
+    "mikeservito",
+    "nicolaslutz__"
+   ]
+  },
+  {
+   "slug": "youtube_ia",
+   "status": "publicado",
+   "media": "posts/2026-12-12/ia/s1-s3.jpg",
+   "id": "18082906244769377",
+   "date": "2026-12-12T19:30",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "tags": [
+    "resident_advisor"
+   ]
+  },
+  {
+   "slug": "gta_vi",
+   "status": "publicado",
+   "media": "posts/2026-12-12/gta/s1-s4.jpg",
+   "id": "18416130604093612",
+   "date": "2026-12-12T21:30",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "tags": []
+  },
+  {
+   "slug": "pacho_bassement",
+   "status": "descartado por Diego 12/12"
+  },
+  {
+   "id": "18224637673356109",
+   "slug": "reel_stingray_anfang",
+   "date": "2026-12-14T13:38",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-14/reel/su_btxt_stingray_anfang_audio.mp4",
+   "audio": "beat original sintetizado por su_btxt",
+   "tags": [
+    "dj_stingray_313",
+    "anfang.club",
+    "cadavra.club",
+    "isaramosx",
+    "resident_advisor"
+   ],
+   "note": "akatremul rechazado por Instagram como etiqueta"
+  },
+  {
+   "slug": "m40_records",
+   "status": "publicado",
+   "id": "18029657537868980",
+   "date": "2026-12-17T13:00",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-17/m40/s1-s4.jpg",
+   "caption": "posts/2026-12-17/captions/m40.txt",
+   "tags": [
+    "m40records",
+    "cadavra.club",
+    "stefanoandriezzi",
+    "pillen.mad"
+   ],
+   "note": "Slide 2 rehecha con marca lima y RA; closer D; precios revisados en RA 17/12 (grupo agotado, general 19,75 €)"
+  },
+  {
+   "slug": "premio_ruido",
+   "status": "publicado",
+   "id": "17962661298260959",
+   "date": "2026-12-14T19:30",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-14/ruido/s1-s3.jpg",
+   "tags": []
+  },
+  {
+   "slug": "leipzig_tanklager",
+   "status": "borrado por Diego en la app (15/12)",
+   "id": "18115814570091316",
+   "date": "2026-12-14T21:30",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "format": "single",
+   "media": "posts/2026-12-14/leipzig/s1.jpg",
+   "tags": []
+  },
+  {
+   "id": "18116800868247959",
+   "slug": "leipzig_v2",
+   "date": "2026-12-14T23:45",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-14/leipzig_v2/s1-s3.jpg",
+   "tags": [],
+   "status": "borrado por Diego en la app (15/12)"
+  },
+  {
+   "id": "18113970065227776",
+   "slug": "leipzig_v3",
+   "date": "2026-12-15",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-14/leipzig_v3/s1-s3.jpg",
+   "tags": []
+  },
+  {
+   "slug": "indice02_precio_noche",
+   "status": "en rehacer: versión anual 2026 (pedido Diego 15/12 00:20); la del finde NO se publica",
+   "media": "posts/2026-12-15/indice02/s1-s6.jpg",
+   "caption": "posts/2026-12-15/indice02/caption.txt",
+   "datos": "posts/2026-12-15/indice02/datos/fiestas_finde_18-20dic.csv"
+  },
+  {
+   "slug": "periodismo_musical_pam",
+   "status": "publicado",
+   "date": "2026-12-15T19:30",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-15/periodismo/s1-s6.jpg",
+   "caption": "posts/2026-12-15/captions/periodismo.txt",
+   "tags": [
+    "pam_periodistas"
+   ],
+   "note": "Martes: Índice Nº 02 anual pasa al miércoles 16/12 (Firecrawl sin créditos 15/12 por la mañana; el barrido anual no se pudo hacer)",
+   "id": "18406835296164670"
+  },
+  {
+   "slug": "indice02_nochevieja",
+   "status": "publicado",
+   "date": "2026-12-16T19:30",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-16/indice02_nochevieja/s1-s7.jpg",
+   "caption": "posts/2026-12-16/captions/indice02_nochevieja.txt",
+   "tags": [],
+   "datos": "posts/2026-12-16/indice02_nochevieja/datos/nochevieja_ra.csv",
+   "note": "Índice Nº 02 (semana 14-20/12). Versión anual 2026 aparcada: los créditos diarios de Firecrawl no dan para el barrido (ver posts/2026-12-15/indice02/datos/anual/PLAN.md). Moog Club como portada, sin etiqueta (handle no verificado).",
+   "id": "18229757734347035"
+  },
+  {
+   "slug": "la_agenda_17dic",
+   "status": "publicado",
+   "date": "2026-12-17T18:30",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-17/agenda/s1-s7.jpg",
+   "caption": "posts/2026-12-17/captions/agenda.txt",
+   "tags": [
+    "mykkiblanco",
+    "paramidaaa",
+    "roman_fluegel",
+    "marinaherlop",
+    "mindagainst",
+    "boysnoize",
+    "dennisferrerofficial"
+   ],
+   "note": "LA AGENDA 17-20/12: 14 fechas Madrid + 14 Barcelona (RA, listados del 17/12 y datos del 15/12). Portada Horse Meat Disco (Commons, CC BY-SA 4.0). Verificación de los eventos solo del 15/12 a las 10:30.",
+   "id": "18081880445775271"
+  },
+  {
+   "slug": "mulero_berghain",
+   "status": "publicado",
+   "date": "2026-12-18T19:30",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-18/mulero_berghain/su_btxt_mulero_berghain_audio.mp4",
+   "caption": "posts/2026-12-18/captions/mulero_berghain.txt",
+   "audio": "beat original sintetizado por su_btxt",
+   "tags": [
+    "oscarmulerooficial"
+   ],
+   "datos": "posts/2026-12-18/mulero_berghain/datos/espanoles.csv",
+   "note": "Viernes reel. Datos propios sobre Klubnacht ID (consulta 18/12, JSON del 17/12): Mulero 18 apariciones en 17 noches, el español que más sale.",
+   "id": "18105542153550585"
+  },
+  {
+   "slug": "classic_malagueta",
+   "status": "publicado",
+   "date": "2026-12-19T13:00",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-19/classic_malagueta/s1-s6.jpg",
+   "caption": "posts/2026-12-19/captions/classic_malagueta.txt",
+   "tags": [
+    "classicmalagueta",
+    "feeltheagata",
+    "judithnaess"
+   ],
+   "trigger": "trig_01V32YUSm5WTaHKAFbQwn1Lt",
+   "note": "Sábado: carrusel de fotos. Nuevo club en Málaga (España). Datos de la presentación del club recogida por HIGHXTAR 18/12; fotos @judithnaess con crédito. Ojo: agregadores (taquilla/hoymalaga) listan conciertos como «Sala Marte» en C. San Nicolás 2; relación no aclarada, no se afirma nada de eso.",
+   "id": "18668053984018215"
+  },
+  {
+   "slug": "bunkers_despedida",
+   "status": "publicado",
+   "date": "2026-12-20T13:00",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-20/bunkers/su_btxt_bunkers_audio.mp4",
+   "cover": "posts/2026-12-20/bunkers/cover.jpg",
+   "caption": "posts/2026-12-20/captions/bunkers.txt",
+   "audio": "beat original sintetizado por su_btxt",
+   "tags": [
+    "bunkers.collective",
+    "skyra4yt",
+    "mar.iona"
+   ],
+   "datos": "posts/2026-12-20/bunkers/datos/bunkers_ra_noches.csv",
+   "note": "Domingo reel (3.º de la semana). Bunkers Collective, 5 años y última noche 26/12 en Lasociaciøn. Datos propios de la API pública de RA (20/12): 25 fichas desde 02/12/2021, 12 en Lasociaciøn, 5 en Siroco, apuntados 41 -> 309. Handles: bunkers.collective (enlace del promotor en la ficha), skyra4yt y mar.iona (perfiles de artista en RA). Lasociaciøn sin handle verificado. Soundhall en Lasociaciøn (24/12) va solo como línea en LA AGENDA.",
+   "trigger": "trig_012dpjWrLS6nnqsGVXYjSFXJ",
+   "id": "18049528865826576"
+  },
+  {
+   "slug": "deskomunal_ultimo_concierto",
+   "status": "pendiente Diego",
+   "date": "2026-12-21T17:30",
+   "format": "reel",
+   "via": "Diego (a mano, con su música)",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-21/deskomunal/su_btxt_deskomunal_sin_musica.mp4",
+   "cover": "posts/2026-12-21/deskomunal/cover.jpg",
+   "caption": "posts/2026-12-21/captions/deskomunal.txt",
+   "audio": "lo pone Diego en Instagram",
+   "tags": [
+    "deskomunalcoop",
+    "anna.andreu_"
+   ],
+   "datos": "posts/2026-12-21/deskomunal/datos/FUENTES.md",
+   "trigger": "trig_01MHBu8wHYvL7h1Qx53QkHue",
+   "note": "Lunes reel. Adelantado a las 17:30 porque el concierto es a las 20:00. No decir que la sala desaparece: se va el equipo y buscan relevo. Metricool sigue desconectado (hay que reconectarlo). 21/12 17:30: NO publicado por la API; la regla nueva del PLAYBOOK (lun y vie, reel con la música de Diego) es posterior al recordatorio. Enviado a Diego con enlace, copy y tema. Comprobar el 22/12 con Windsor si salió y anotar el id. 28/12: comprobado con Windsor (media de los últimos 14 días): no aparece en la cuenta. Sigue pendiente Diego (ojo: la caché de Windsor tampoco devuelve los posts del 22 y 26/12, así que puede estar incompleta). 28/12: caducado (el texto dice «hoy» y el concierto fue el 21/12); no publicar salvo que Diego lo pida.",
+   "tema": "Concierto en Barcelona: Anna Andreu cierra La Deskomunal, la sala de Sants que ella misma estrenó en 2020. Salas de conciertos y música en directo en Barcelona."
+  },
+  {
+   "slug": "indice03_residentes",
+   "status": "publicado",
+   "date": "2026-12-22T19:30",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-22/indice03_residentes/s1-s7.jpg",
+   "caption": "posts/2026-12-22/captions/indice03_residentes.txt",
+   "tags": [
+    "mondo_disko",
+    "slowclub.bcn",
+    "navider.music"
+   ],
+   "datos": "posts/2026-12-22/indice03_residentes/datos/ranking_artistas.csv",
+   "trigger": "trig_01TdvDdcypqq3WGD3W1SsU5j",
+   "note": "Índice Nº 03 (semana 21-27/12). Barrido completo RA GraphQL 22/12: 1.107 registros, 1.062 fiestas válidas en Madrid, Barcelona, Valencia y Bilbao (1-31/12). Top: Navider 11 noches (Slow Club), Gerardo Niva 9 (Mondo). Fotos de RA (perfil de Niva, salas).",
+   "id": "18087188066734077"
+  },
+  {
+   "slug": "techno_hipnotico_beatport",
+   "status": "publicado",
+   "date": "2026-12-23T19:30",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-23/techno_hipnotico/su_btxt_techno_hipnotico_audio.mp4",
+   "cover": "posts/2026-12-23/techno_hipnotico/cover.jpg",
+   "caption": "posts/2026-12-23/captions/techno_hipnotico.txt",
+   "audio": "tema libre: Colorcast – «The song that never ends» (CC BY 4.0), crédito en rótulo final",
+   "tags": [
+    "beatport"
+   ],
+   "datos": "posts/2026-12-23/techno_hipnotico/datos/FUENTES.md",
+   "tema": "Techno en España: los DJs españoles compran techno hipnótico en Beatport a 2,4 veces la media mundial y hard techno al doble. Techno frente a tech house en las fiestas de diciembre en Madrid y Barcelona.",
+   "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, Bunkers, fue base propia). Beatport Globetracking 2026 + recuento propio RA dic Madrid/Barcelona: techno 271 vs tech house 89 de 716 fiestas con género. Vídeo del banco de Diego sin identificar sala.",
+   "trigger": "trig_01UW3eE48xhh54od3hF7zQnr",
+   "id": "18135320905836729"
+  },
+  {
+   "slug": "la_agenda_24dic",
+   "status": "publicado",
+   "date": "2026-12-24T18:30",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-24/agenda/s1-s7.jpg",
+   "caption": "posts/2026-12-24/captions/agenda.txt",
+   "tags": [
+    "john_talabot",
+    "cadavra.club",
+    "anfang.club",
+    "freddyk3614"
+   ],
+   "datos": "posts/2026-12-24/agenda/datos/fiestas_24-27dic_ra.csv",
+   "note": "LA AGENDA 24-27/12: 26 fiestas (13 Madrid + FClub Sonseca, 13 Barcelona). RA GraphQL 24/12 ~08:10: 72 fiestas únicas Madrid y 66 Barcelona del 24 al 27 (sin duplicados ni canceladas). Fuera: Bunkers (publicado 20/12), Slow Club (Índice 03), NITRO (fecha dudosa), elrow/LOOP. Portada DVS1 (prensa RA).",
+   "trigger": "trig_01BKwVsYgrjNhRseVTKibJNj",
+   "id": "18185709124447202"
+  },
+  {
+   "slug": "jamesbrown_20",
+   "status": "pendiente Diego",
+   "date": "2026-12-25T19:30",
+   "format": "reel",
+   "via": "Diego (a mano, con su música)",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-25/jamesbrown/su_btxt_jamesbrown_sin_musica.mp4",
+   "cover": "posts/2026-12-25/jamesbrown/cover.jpg",
+   "caption": "posts/2026-12-25/captions/jamesbrown.txt",
+   "audio": "lo pone Diego en Instagram (sugerencia: «Funky Drummer»)",
+   "tags": [],
+   "datos": "posts/2026-12-25/jamesbrown/datos/FUENTES.md",
+   "tema": "Funk y samples: 20 años sin James Brown. El break de «Funky Drummer», tocado por Clyde Stubblefield y sampleado en 2.288 canciones, y el edit de Danny Krivit para DJs.",
+   "note": "Viernes reel con la música de Diego. Efeméride: 20 años de la muerte de James Brown (25/12/2006). Datos propios de WhoSampled (consulta 25/12) y créditos de Discogs. Internacional: la semana iba toda en España. Render sin música; aviso a Diego a las 19:30 por recordatorio. 25/12 19:30: aviso enviado a Diego (push con enlace, tema y copy + .mp4). Comprobar el lunes 28/12 con Windsor si salió y anotar el id. 28/12: comprobado con Windsor (media de los últimos 14 días): no aparece en la cuenta. Sigue pendiente Diego (ojo: la caché de Windsor tampoco devuelve los posts del 22 y 26/12, así que puede estar incompleta). 28/12 v2 (Diego): textos en pantalla desarrollados (PLAYBOOK §1b), rótulo final con el claim nuevo, 39,8 s. Reenviado por chat; se puede subir esta semana. 28/12 v3 (Diego): movimiento: 7\" de King girando a 45 rpm, LP saliendo de la funda, cortes y temblor de película; foto nueva Music Scene 1969 (Commons, dominio público).",
+   "trigger": "trig_01DShobDsEGv5ChmdPZ5GZ3d"
+  },
+  {
+   "slug": "blitz_caja",
+   "status": "publicado",
+   "date": "2026-12-26T13:00",
+   "format": "carousel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-26/blitz/s1-s7.jpg",
+   "caption": "posts/2026-12-26/captions/blitz.txt",
+   "tags": [
+    "blitz_music_club"
+   ],
+   "datos": "posts/2026-12-26/blitz/datos/FUENTES.md",
+   "trigger": "trig_01Y7WdAuqWqXQRWNBDzj1Y85",
+   "note": "Sábado: carrusel de fotos. BLITZ (Múnich) cerró en agosto, se desmontó y saca CHBDX001 (6x12\" en caja de madera, agotada); vuelve con NYD CRUISE XXX-TRA LARGE 1-3/1 en Prinzregentenstraße 1. Internacional (semana con 5 de 6 piezas España). Fuentes: blitz.club, RA GraphQL, Groove 25/12. Fotos: Simon Vorhammer (sala), BLITZ (fachada, caja).",
+   "id": "18068338571531657"
+  },
+  {
+   "slug": "atkins_infiniti",
+   "status": "publicado",
+   "date": "2026-12-27T13:00",
+   "format": "reel",
+   "via": "windsor",
+   "networks": [
+    "instagram"
+   ],
+   "media": "posts/2026-12-27/atkins_infiniti/su_btxt_atkins_infiniti_audio.mp4",
+   "cover": "posts/2026-12-27/atkins_infiniti/cover.jpg",
+   "caption": "posts/2026-12-27/captions/atkins_infiniti.txt",
+   "audio": "base propia engine/techno.py (dub, semilla 875731, 124,9 bpm)",
+   "tags": [
+    "tresorberlin"
+   ],
+   "datos": "posts/2026-12-27/atkins_infiniti/datos/FUENTES.md",
+   "tema": "Techno de Detroit: Juan Atkins, pionero del techno, y la reedición de «Infiniti Collection» en Tresor, que salió dos días antes de su muerte. «Game One», Moritz von Oswald y Model 500.",
+   "note": "Domingo reel con música nuestra (base propia; el anterior de mié/dom, 23/12, fue tema libre). Infiniti Collection (Tresor, 30/10/2026) y muerte de Juan Atkins (1/11/2026). Internacional (semana 4 de 7 España). Fotos de prensa RA, portada Tresor, galleta Discogs Tresor 48. techno.py arreglado: el registro mezclaba entradas de tema libre sin 'seed'.",
+   "trigger": "trig_01PJfhRYjeoTbTB4TT1dMABi",
+   "id": "18191020711424841"
+  },
+  {
+   "slug": "villanos_lapsus",
+   "status": "publicado",
+   "date": "2026-12-28T19:30",
+   "format": "reel",
+   "via": "Metricool (autoPublish false: Diego pone la música desde la app)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2026-12-28/villanos_lapsus/su_btxt_villanos_lapsus_sin_musica.mp4",
+   "cover": "posts/2026-12-28/villanos_lapsus/cover.jpg",
+   "caption": "posts/2026-12-28/captions/villanos_lapsus.txt",
+   "audio": "lo pone Diego en Instagram (sugerencia: algo de Phase Fatale o de DjRUM)",
+   "tags": [
+    "lapsus_barcelona",
+    "salavillanos"
+   ],
+   "datos": "posts/2026-12-28/villanos_lapsus/datos/FUENTES.md",
+   "tema": "Techno en Madrid: Lapsus, la plataforma barcelonesa de LAUT, se queda la dirección artística de Club Villanos (Sala Villanos). Llegan Phase Fatale, DjRUM, Mathew Jonson y Photek en enero de 2027.",
+   "note": "Lunes reel con la música de Diego. Noticia de la semana (radar 28/12, señal 01) + dato propio: barrido RA Madrid 2026, 56 noches firmadas por el propio club, Nacho Marco 10, DjRUM 414 apuntados (4.º del año en la sala). Render sin música. 28/12 v2 (Diego): textos en pantalla desarrollados (sin frases de 2-3 palabras) y slide con los 82 artistas de los carteles de 2026 en RA (datos/artistas_villanos_2026.txt), 54,4 s. Enviado también por chat. Aviso a Diego a las 19:30 por recordatorio. 28/12 v3 (Diego): imágenes en movimiento (cámara, luz que late a 124 bpm en las fotos de la sala, flyers que entran). 28/12 19:30: aviso enviado a Diego (push + Metricool app; el .mp4 v3 ya se le mandó por chat a las 19:12). 28/12 v4 (Diego, 20:30): vídeo real de Sala Villanos (banco: videos/villanos_2026-10-16_IMG_0749-0753, noche de Danilo Plessow, 16/10/2026) en 5 escenas; slide de DjRUM reescrita sin cifra y sin RA. 28/12 20:45: Metricool marca PUBLICADO en Instagram y Facebook (https://facebook.com/reel/1049192297553652) con la v3 (imágenes en movimiento, texto con «414 apuntados en RA»). La v4 con vídeo real queda lista en el repo; sustituirla exige borrar la publicada (pendiente de OK de Diego). 28/12 20:50: Diego dice que NO se ha publicado aún (Metricool marcaba PUBLISHED por error o por la notificación); lo sube él a mano con la v4. 30/12: en Instagram con id 18120936680146267 (comentarios del 28/12 a las 21:16 en adelante).",
+   "trigger": "trig_014JYNtV9tk7G3DaneYeBJeM",
+   "metricool_id": "490532679",
+   "metricool_uuid": "-5832506657781232464",
+   "facebook_id": "1049192297553652",
+   "id": "18120936680146267"
+  },
+  {
+   "slug": "indice04_cierre",
+   "status": "publicado",
+   "date": "2026-12-29T19:30",
+   "format": "carousel",
+   "via": "metricool (autoPublish true)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2026-12-29/indice04_cierre/s1-s8.jpg",
+   "caption": "posts/2026-12-29/captions/indice04_cierre.txt",
+   "tags": [
+    "speckaclub",
+    "thebassementclub",
+    "laboratorio_octogon",
+    "moog_barcelona"
+   ],
+   "datos": "posts/2026-12-29/indice04_cierre/datos/FUENTES.md",
+   "metricool_id": "491548613",
+   "metricool_uuid": "2782913409593331378",
+   "note": "Índice Nº 04 (semana 28/12-3/1). Barrido completo RA GraphQL 29/12 ~08:00: 1/10-28/12/2026 (3.514 registros, 2.572 noches de club) y mismo periodo 2025. Madrid: 561 de 1.066 a las 6:00 en punto; 137 a las 8:00 o más (Octogon 24, Lasociaciøn 20; 46 en ubicación por anunciar). Barcelona: 406 de 1.304 a las 3:00 o antes; 8 a las 8:00 o más. Nochevieja: Madrid 9 de 20, Barcelona 5 de 41. Fotos de sala de RA (Specka, berlinClub, The Bassement, Moog). 30/12: Metricool lo marca publicado en Facebook (https://facebook.com/122096378841570145/posts/122113800549570145) e Instagram (https://www.instagram.com/p/Dhiu3-uCFec/, aviso: no se pudieron poner todas las etiquetas; laboratorio_octogon quedó fuera)."
+  },
+  {
+   "slug": "rave_tapes",
+   "status": "programado",
+   "date": "2026-12-30T19:30",
+   "format": "reel",
+   "via": "metricool (autoPublish true)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2026-12-30/rave_tapes/su_btxt_rave_tapes_audio.mp4",
+   "cover": "posts/2026-12-30/rave_tapes/cover.jpg",
+   "caption": "posts/2026-12-30/captions/rave_tapes.txt",
+   "audio": "tema libre: Adhesion – «Perspex Storm... Zero Exponentiation ~nullity~» (CC BY 3.0), crédito en rótulo final",
+   "tags": [],
+   "datos": "posts/2026-12-30/rave_tapes/datos/FUENTES.md",
+   "tema": "Rave británico y jungle: 1.731 cintas de raves del Reino Unido de 1988 a 1995 (acid house, hardcore, jungle) en el Internet Archive, con Grooverider, Dreamscape y The Sanctuary de Milton Keynes. Medimos cómo sube el tempo de 126 a 174 bpm.",
+   "note": "Miércoles reel con música nuestra (tema libre; el anterior de mié/dom, 27/12, fue base propia). Radar 30/12 señal 07. Datos propios: 1.731 grabaciones (IA, 5 ítems), mediana de tempo por año 126,5→174 bpm (1989-1995), The Sanctuary 387 vs Londres 159, Grooverider 94 noches. Internacional (semana: lun, mar y jue España). Flyers de la web de fans (escaneos Phatmedia). 40 s. Sin etiquetas: ningún handle verificado.",
+   "metricool_id": "493602609",
+   "metricool_uuid": "-6205456400825433431"
+  },
+  {
+   "slug": "la_agenda_31dic",
+   "status": "programado",
+   "date": "2026-12-31T13:00",
+   "format": "carousel",
+   "via": "metricool (autoPublish true)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2026-12-31/agenda/s1-s7.jpg",
+   "caption": "posts/2026-12-31/captions/agenda.txt",
+   "tags": [
+    "oscarmulerooficial",
+    "cadavra.club",
+    "thebassementclub",
+    "speckaclub"
+   ],
+   "datos": "posts/2026-12-31/agenda/datos/FUENTES.md",
+   "metricool_id": "495649655",
+   "metricool_uuid": "3787001187569847082",
+   "note": "LA AGENDA 31/12-3/1: 13 Madrid + 13 Barcelona, con estado de taquilla (RA GraphQL 31/12 07:59-08:10). 68 fiestas Madrid / 90 Barcelona; agotadas 5 y 10. Slide 6: Laster Residents Night 16/1 con 1.206 apuntados (siguiente en Madrid 119; BCN 801). Adelantada a las 13:00 por Nochevieja (planes de tarde y taquilla de la mañana). Portada Oscar Mulero (prensa RA)."
+  },
+  {
+   "slug": "detroit_bcn",
+   "status": "pendiente Diego",
+   "date": "2027-01-01T19:30",
+   "format": "reel",
+   "via": "Metricool (autoPublish false: la API de audio de Instagram dio error 500 dos veces; Buffer sin canales)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2027-01-01/detroit_bcn/su_btxt_detroit_bcn_sin_musica.mp4",
+   "cover": "posts/2027-01-01/detroit_bcn/cover.jpg",
+   "caption": "posts/2027-01-01/captions/detroit_bcn.txt",
+   "audio": "lo pone Diego en Instagram (sugerencia: Inner City «Good Life»; el intento por API con esa búsqueda falló por error 500 del catálogo)",
+   "tags": [
+    "kevinsaunderson",
+    "octaveone",
+    "salabikinibarcelona"
+   ],
+   "datos": "posts/2027-01-01/detroit_bcn/datos/FUENTES.md",
+   "tema": "Techno de Detroit en Barcelona: Kevin Saunderson en Sala Bikini (19 de febrero de 2027) y Carl Craig feat. Mike Banks y Octave One en SOUNDIT, Plaza Monumental (20 de febrero). Con el archivo de The Loft (Razzmatazz) de 2009 y 2010.",
+   "note": "Viernes reel con canción de Instagram. Radar 1/1 señal 01 (Bikini 19/2 + SOUNDIT Opening 20/2). Dato propio: recuento de fechas en Barcelona por artista (Craig 58, Octave One 35, Saunderson 24, Banks 3) y archivo de The Loft (Craig vs Saunderson 20/2/2009; Craig feat. Banks 19/2/2010). 49,2 s, imágenes en movimiento (fotos de prensa, flyers que entran, vinilo girando). España. 1/1 19:30: Metricool ya lo tenía en «publishing» (notificación a la app de Diego), así que no se reintentó la música por API. Aviso a Diego enviado (push + .mp4 por chat). Pendiente comprobar el id en Instagram.",
+   "metricool_id": "497353373",
+   "metricool_uuid": "-8286589906404752441"
+  },
+  {
+   "slug": "semantica20",
+   "status": "programado",
+   "date": "2027-01-02T13:00",
+   "format": "carousel",
+   "via": "metricool (autoPublish true)",
+   "networks": [
+    "instagram",
+    "facebook"
+   ],
+   "media": "posts/2027-01-02/semantica20/s1-s6.jpg",
+   "caption": "posts/2027-01-02/captions/semantica20.txt",
+   "tags": [
+    "dj_nobu_ft",
+    "artmadridclub",
+    "razzmatazzclubs"
+   ],
+   "datos": "posts/2027-01-02/semantica20/datos/FUENTES.md",
+   "note": "Sábado: carrusel de fotos. Radar 2/1 señal 01. Semantica 20 años: Nobu en EKHO (ART Madrid, 22/1) y HUMAN Room 2 Razzmatazz con Svreca (23/1). Dato propio: recuento del Bandcamp (241 refs SEMANTICA, nº 210, Svreca en 24); serie 10.I-10.X del blanco al negro (Nobu en 10.IX «Spell»); recopilatorio 200A. España.",
+   "metricool_id": "499001980",
+   "metricool_uuid": "-6288886343603567867"
+  }
+ ]
 }
